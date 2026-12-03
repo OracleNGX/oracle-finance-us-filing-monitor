@@ -1,13 +1,31 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0"><channel>
 <title>Oracle Finance — NGX Corporate Disclosures</title>
-<link>https://ngxwebsite-dc69c46e9b-hxcxhmabe6aubmg9.a03.azurefd.net/exchange/data/corporate-disclosures/</link>
-<description>Company disclosures published by Nigerian Exchange Group.</description>
-<lastBuildDate>Thu, 26 Nov 2026 18:01:07 +0000</lastBuildDate>
+<link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
+<description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
+<lastBuildDate>Thu, 03 Dec 2026 15:56:45 +0000</lastBuildDate>
 <item>
-<title>NGX disclosure | Offer Documents</title>
-<link>https://ngxgroup.com/exchange/trade/offer-documents/</link>
-<description></description>
-<pubDate>2026-11-26</pubDate>
+<title>NIGERIA REAL ESTATE INVESTMENT TRUST FUND (NREIT) | NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_Q3_2026_Distribution.pdf</link>
+<description>Corporate Actions | ISIN: NGCHDNREIT00</description>
+<pubDate>Thu, 03 Dec 2026 15:39:37 +0000</pubDate>
+</item>
+<item>
+<title>NIGERIA REAL ESTATE INVESTMENT TRUST FUND (NREIT) | NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/NREIT_-_Completion_of_Series_6_Offer.pdf</link>
+<description>Corporate Actions | ISIN: NGCHDNREIT00</description>
+<pubDate>Thu, 03 Dec 2026 14:55:27 +0000</pubDate>
+</item>
+<item>
+<title>TRIPPLE GEE AND COMPANY PLC. (TRIPPLEG) | TRIPPLE GEE AND COMPANY PLC.- NOTICE OF ANNUAL GENERAL MEETING (AGM) -</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48482_TRIPPLE_GEE_AND_COMPANY_PLC.-_NOTICES_OF_ANNUAL_GENERAL_MEETING_(AGM)_-__ANNUAL_GENERAL_MEETING_(AGM)_DECEMBER_2026.pdf</link>
+<description>Annual General Meeting (AGM) | ISIN: NGTRIPPLEG04</description>
+<pubDate>Thu, 03 Dec 2026 14:56:09 +0000</pubDate>
+</item>
+<item>
+<title>SUNU ASSURANCES NIGERIA PLC (SUNUASSUR) | SUNU ASSURANCES NIGERIA PLC- NOTICE OF BOARD MEETING (BM)</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48480_SUNU_ASSURANCES_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf</link>
+<description>Board Meeting (BM) | ISIN: NGSUNUASSUR6</description>
+<pubDate>Thu, 03 Dec 2026 15:40:29 +0000</pubDate>
 </item>
 </channel></rss>
