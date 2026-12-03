@@ -83,6 +83,10 @@ def classify(title, description):
         return "Board & governance"
     if form == "8-K":
         return "Material developments"
+    if form == "6-K":
+        return "Foreign issuer disclosures"
+    if form in {"SC13D", "SC13G", "13D", "13G"}:
+        return "Ownership & control disclosures"
     if numeric_form in {"3", "4", "5"}:
         return "Insider transactions"
 
