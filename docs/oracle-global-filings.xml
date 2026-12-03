@@ -3,7 +3,7 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Thu, 03 Dec 2026 16:29:54 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 16:34:57 +0000</lastBuildDate>
 <item>
 <title>[US] JOUT | 4 | 4 - JOHNSON OUTDOORS INC (0000788329) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/788329/000104216726000070/0001042167-26-000070-index.htm</link>
@@ -18,7 +18,7 @@
 <description>Board Meeting (BM) | ISIN: NGSUNUASSUR6</description>
 <pubDate>Thu, 03 Dec 2026 15:40:29 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Board &amp; governance</classification>
 </item>
 <item>
 <title>[Nigeria / NGX] NIGERIA REAL ESTATE INVESTMENT TRUST FUND (NREIT) | NIGERIA REAL ESTATE INVESTMENT TRUST FUND - Q3 2026 DISTRIBUTION</title>
@@ -34,7 +34,7 @@
 <description>Annual General Meeting (AGM) | ISIN: NGTRIPPLEG04</description>
 <pubDate>Thu, 03 Dec 2026 14:56:09 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Board &amp; governance</classification>
 </item>
 <item>
 <title>[Nigeria / NGX] NIGERIA REAL ESTATE INVESTMENT TRUST FUND (NREIT) | NIGERIA REAL ESTATE INVESTMENT TRUST FUND - SUCCESSFUL COMPLETION OF SERIES 6 OFFER</title>
@@ -1810,7 +1810,7 @@
 <description>Corporate Actions | ISIN: NGDANGREF000</description>
 <pubDate>Wed, 02 Dec 2026 14:50:51 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Dividends &amp; corporate actions</classification>
 </item>
 <item>
 <title>[Nigeria / NGX] VFD Group Plc (VFDGROUP) | VFD GROUP PLC DIRECTORSDEALINGS</title>
@@ -1826,7 +1826,7 @@
 <description>Completion Board Meeting (CBM) | ISIN: NGMCNICHOLS7</description>
 <pubDate>Wed, 02 Dec 2026 13:35:06 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Board &amp; governance</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PEW-WT | 8-K | 8-K - GrabAGun Digital Holdings Inc. (0002051380) (Filer)</title>
@@ -2138,7 +2138,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 11:11:35 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | STXS | 4 | 4 - Stereotaxis, Inc. (0001289340) (Issuer)</title>
@@ -2154,7 +2154,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 11:10:22 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | JEM | 6-K | 6-K - 707 Cayman Holdings Ltd. (0002018222) (Filer)</title>
@@ -2186,7 +2186,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 11:09:05 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[China] 301323 | 新莱福 | 中信证券股份有限公司关于广州新莱福新材料股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之独立财务顾问报告（注册稿）</title>
@@ -3042,7 +3042,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 22:28:34 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | VHUB | 8-K | 8-K - VenHub Global, Inc. (0001972234) (Filer)</title>
@@ -3146,7 +3146,7 @@
 <description>Financial Statements | ISIN: NGDANGREF000</description>
 <pubDate>Tue, 01 Dec 2026 21:47:38 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Financial results</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ETON | 5 | 144 - Eton Pharmaceuticals, Inc. (0001710340) (Subject)</title>
@@ -3218,7 +3218,7 @@
 <description>Annual General Meeting (AGM) | ISIN: NGSOVRENINS5</description>
 <pubDate>Tue, 01 Dec 2026 16:31:31 +0000</pubDate>
 <category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Board &amp; governance</classification>
 </item>
 <item>
 <title>[China] 300087 | ST荃银 | 股权投资管理制度</title>
@@ -7522,7 +7522,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 21:31:17 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | NAAS | 3 | F-3 - NaaS Technology Inc. (0001712178) (Filer)</title>
@@ -7930,7 +7930,7 @@
 <description>()</description>
 <pubDate>Thu, 26 Nov 2026 02:51:14 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Mergers &amp; acquisitions</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
