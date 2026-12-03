@@ -15,7 +15,7 @@ API = "https://doclib.ngxgroup.com/_api/Web/Lists/GetByTitle('XFinancial_News')/
 API_HOST = "doclib.ngxgroup.com"
 # NGX's published page script requests 500 records; retain a hard ceiling for safe runs.
 PAGE_SIZE = 500
-MAX_PAGES = 20
+MAX_PAGES = 100
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceNGXMonitor/3.0; +mailto:officialoraclefinance@gmail.com)",
     "Accept": "application/json;odata=verbose",
@@ -27,7 +27,7 @@ SESSION.headers.update(HEADERS)
 
 
 def clean(value):
-    return re.sub(r"\\s+", " ", str(value or "")).strip()
+    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
 def iso_datetime(value):
@@ -246,37 +246,47 @@ def email_alert(items):
 
 
 def main():
-    print("Starting Oracle Finance NGX monitor v3 (official SharePoint API)...")
+    print("Starting Oracle Finance NGX monitor v4 (official SharePoint API)...")
     records = fetch_disclosures()
     seen = load_seen()
-    previous_feed = oldfeed()
-
-    # One-time bootstrap: seed older history without generating a large backlog.
-    # Disclosures submitted today remain eligible for the first live alert.
-    bootstrap = len(seen) <= 2 and not previous_feed
-    today = datetime.now(timezone.utc).date()
-    if bootstrap:
-        for item in records:
-            submitted_dt = iso_datetime(item["submitted"])
-            if submitted_dt and submitted_dt.date() < today:
-                seen.add(record_key(item))
-        print("Initial baseline established for older NGX records; today's disclosures remain alert-eligible.")
-
-    fresh = []
+    now = datetime.now(timezone.utc)
+    # A rolling 48-hour window catches recent filings while preventing a historical
+    # first-run backlog. Re-baseline any older records discovered on later pages.
+    cutoff = now.timestamp() - (48 * 60 * 60)
+    recent = []
+    historical_count = 0
+    recent_keys = set()
     for item in records:
         key = record_key(item)
-        if key not in seen:
+        modified_dt = iso_datetime(item["modified"])
+        if modified_dt and modified_dt.timestamp() >= cutoff:
+            recent.append(item)
+            recent_keys.add(key)
+        else:
             seen.add(key)
-            fresh.append(item)
+            historical_count += 1
 
-    STATE.write_text(json.dumps(sorted(seen)[-30000:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    writefeed(fresh)
+    # Earlier runs may have incorrectly marked today's records as already seen.
+    # Reconsider only records inside the rolling window once; Telegram's own
+    # link-level state prevents duplicate delivery of links already sent.
+    seen.difference_update(recent_keys)
+    fresh = []
+    for item in recent:
+        key = record_key(item)
+        if key not in seen:
+            fresh.append(item)
+            seen.add(key)
+
+    STATE.write_text(json.dumps(sorted(seen)[-50000:], ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    writefeed(sorted(fresh, key=lambda x: iso_datetime(x["modified"]) or datetime.min.replace(tzinfo=timezone.utc), reverse=True))
     print(f"Verified issuer documents retrieved: {len(records)}")
+    print(f"Historical disclosures baselined (outside 48-hour window): {historical_count}")
+    print(f"Disclosures inside 48-hour monitoring window: {len(recent)}")
     if fresh:
-        print(f"New or updated disclosures: {len(fresh)}")
+        print(f"New or updated disclosures in monitoring window: {len(fresh)}")
         email_alert(fresh)
     else:
-        print("No new or updated disclosures.")
+        print("No new or updated disclosures in the 48-hour monitoring window.")
     print(f"Completed. NGX RSS: {FEED}")
 
 
