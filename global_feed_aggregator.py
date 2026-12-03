@@ -54,10 +54,31 @@ CLASSIFICATION_RULES = [
 ]
 
 def classify(title, description):
-    text = (str(title or "") + " " + str(description or "")).lower()
+    raw_title = str(title or "")
+    text = (raw_title + " " + str(description or "")).lower()
+
+    # SEC filing forms are useful classification signals when RSS titles
+    # contain little subject detail. Specific event text takes precedence.
+    form_match = re.search(
+        r"(?<![A-Z0-9])(10-K|10-Q|20-F|40-F|S-1|S-3|S-4|F-1|F-3|DEF\s*14A|DEFA14A|8-K|6-K|SC\s*13D|SC\s*13G|13D|13G)(?![A-Z0-9])",
+        raw_title,
+        re.I,
+    )
+    form = re.sub(r"\s+", "", form_match.group(1)).upper() if form_match else ""
+
     for label, patterns in PRIORITY_RULES:
         if any(re.search(pattern, text, re.I) for pattern in patterns):
             return label
+
+    if form in {"10-K", "10-Q", "20-F", "40-F"}:
+        return "Financial results"
+    if form in {"S-1", "S-3", "S-4", "F-1", "F-3"}:
+        return "Capital raising & offers"
+    if form in {"DEF14A", "DEFA14A"}:
+        return "Board & governance"
+    if form == "8-K":
+        return "Material developments"
+
     for label, patterns in CLASSIFICATION_RULES:
         if any(re.search(pattern, text, re.I) for pattern in patterns):
             return label
