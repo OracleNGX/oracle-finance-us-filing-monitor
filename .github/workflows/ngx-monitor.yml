@@ -46,6 +46,7 @@ jobs:
           git add docs/oracle-ngx-filings.xml data/ngx_seen.json data/ngx_baseline_v4.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Oracle Finance NGX disclosures feed"
+            git pull --rebase origin main
             git push origin HEAD:main
           else
             echo "No changes to publish."
