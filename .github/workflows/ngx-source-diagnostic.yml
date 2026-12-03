@@ -1,0 +1,23 @@
+name: Oracle Finance NGX source diagnostics
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: Inspect official NGX disclosure pages and scripts
+        run: python ngx_source_diagnostic.py
+      - name: Upload diagnostic report
+        uses: actions/upload-artifact@v4
+        with:
+          name: ngx-source-diagnostic
+          path: ngx-source-diagnostic.txt
+          if-no-files-found: error
