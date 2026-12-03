@@ -43,7 +43,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/oracle-ngx-filings.xml data/ngx_seen.json
+          git add docs/oracle-ngx-filings.xml data/ngx_seen.json data/ngx_baseline_v4.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Oracle Finance NGX disclosures feed"
             git push origin HEAD:main
