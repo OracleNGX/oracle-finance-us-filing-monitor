@@ -18,7 +18,7 @@ OUT=DOCS/"oracle-global-filings.xml"
 
 def classify(title, description):
  text = (str(title or '') + ' ' + str(description or '')).lower()
- rules = [('Dividends & corporate actions', r'\\b(dividend|bonus issue|share split|buyback|share repurchase|payment date|book closure)\\b'), ('Capital raising & offers', r'\\b(rights issue|public offer|private placement|prospectus|capital raise)\\b'), ('Board & governance', r'\\b(appointment|resignation|director|board|chairman|company secretary|agm|egm)\\b'), ('Mergers & acquisitions', r'\\b(merger|acquisition|takeover|scheme of arrangement|disposal)\\b'), ('Financial results', r'\\b(financial results|audited|unaudited|quarterly results|annual results|earnings|revenue|profit|loss)\\b'), ('Material developments', r'\\b(material information|litigation|court|sanction|suspension|default|insolvency)\\b')]
+ rules = [('Dividends & corporate actions', r'\b(dividend|bonus issue|share split|buyback|share repurchase|payment date|book closure)\b'), ('Capital raising & offers', r'\b(rights issue|public offer|private placement|prospectus|capital raise)\b'), ('Board & governance', r'\b(appointment|resignation|director|board|chairman|company secretary|agm|egm)\b'), ('Mergers & acquisitions', r'\b(merger|acquisition|takeover|scheme of arrangement|disposal)\b'), ('Financial results', r'\b(financial results|audited|unaudited|quarterly results|annual results|earnings|revenue|profit|loss)\b'), ('Material developments', r'\b(material information|litigation|court|sanction|suspension|default|insolvency)\b')]
  for label, pattern in rules:
   if re.search(pattern, text, re.I): return label
  return 'Regulatory & other'
