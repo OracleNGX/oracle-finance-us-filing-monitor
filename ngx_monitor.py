@@ -11,6 +11,7 @@ import requests
 BASE = Path(__file__).resolve().parent
 DATA, DOCS = BASE / "data", BASE / "docs"
 STATE, FEED = DATA / "ngx_seen.json", DOCS / "oracle-ngx-filings.xml"
+BASELINE_MARKER = DATA / "ngx_baseline_v4.json"
 API = "https://doclib.ngxgroup.com/_api/Web/Lists/GetByTitle('XFinancial_News')/items/"
 API_HOST = "doclib.ngxgroup.com"
 # NGX's published page script requests 500 records; retain a hard ceiling for safe runs.
@@ -266,10 +267,14 @@ def main():
             seen.add(key)
             historical_count += 1
 
-    # Earlier runs may have incorrectly marked today's records as already seen.
-    # Reconsider only records inside the rolling window once; Telegram's own
-    # link-level state prevents duplicate delivery of links already sent.
-    seen.difference_update(recent_keys)
+    # One-time migration: earlier runs may have marked recent records as seen
+    # while importing historical data. Reconsider those recent keys only once.
+    if not BASELINE_MARKER.exists():
+        seen.difference_update(recent_keys)
+        BASELINE_MARKER.write_text(
+            json.dumps({"version": 4, "created_at": now.isoformat(), "window_hours": 48}, indent=2) + "\n",
+            encoding="utf-8",
+        )
     fresh = []
     for item in recent:
         key = record_key(item)
@@ -277,7 +282,7 @@ def main():
             fresh.append(item)
             seen.add(key)
 
-    STATE.write_text(json.dumps(sorted(seen)[-50000:], ensure_ascii=False, indent=2) + "\\n", encoding="utf-8")
+    STATE.write_text(json.dumps(sorted(seen)[-50000:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     writefeed(sorted(fresh, key=lambda x: iso_datetime(x["modified"]) or datetime.min.replace(tzinfo=timezone.utc), reverse=True))
     print(f"Verified issuer documents retrieved: {len(records)}")
     print(f"Historical disclosures baselined (outside 48-hour window): {historical_count}")
