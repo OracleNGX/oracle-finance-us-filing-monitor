@@ -44,5 +44,18 @@ try:
 except Exception as e:
     add("FATAL ERROR", repr(e))
 
+# Test the exact SharePoint REST endpoint embedded in NGX's official page.
+api = "https://doclib.ngxgroup.com/_api/Web/Lists/GetByTitle('XFinancial_News')/items/"
+params = {
+    "$select": "URL,Modified,Created,CompanyName,CompanySymbol,InternationSecIN,Type_of_Submission",
+    "$orderby": "Created desc",
+    "$top": "10",
+}
+try:
+    ar = s.get(api, params=params, headers={"Accept": "application/json;odata=verbose"}, timeout=45)
+    add("OFFICIAL NGX DISCLOSURE API", f"STATUS={ar.status_code} FINAL={ar.url} TYPE={ar.headers.get('content-type')} LENGTH={len(ar.text)}\\n{ar.text[:30000]}")
+except Exception as e:
+    add("OFFICIAL NGX DISCLOSURE API ERROR", repr(e))
+
 Path("ngx-source-diagnostic.txt").write_text("\n".join(out), encoding="utf-8")
 print("Expanded NGX source diagnostic completed.")
