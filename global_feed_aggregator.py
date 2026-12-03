@@ -22,7 +22,7 @@ OUT=DOCS/"oracle-global-filings.xml"
 PRIORITY_RULES = [
     ("Material developments", [
         r"\b(share unlock|lock-up expiration|lockup expiration|unlocking of shares|shares becoming tradable)\b",
-        r"解除限售|限售股上市流通|股份解禁|股票解禁|解禁",
+        r"解除限售|限售股上市流通|股份解禁|股票解禁|解禁|首次公开发行前已发行[^。；]*上市流通|上市流通提示性公告",
     ]),
 ]
 
