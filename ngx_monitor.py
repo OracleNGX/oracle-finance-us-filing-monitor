@@ -1,111 +1,283 @@
-import os,json,hashlib,smtplib,html,re
+#!/usr/bin/env python3
+"""Oracle Finance NGX monitor using NGX's official SharePoint disclosures API."""
+import os, json, hashlib, smtplib, html, re, time
 from pathlib import Path
-from datetime import datetime,timezone
+from datetime import datetime, timezone
 from email.message import EmailMessage
 from email.utils import format_datetime
-from urllib.parse import urljoin,urlparse
-from bs4 import BeautifulSoup
+from urllib.parse import urlparse
 import requests
 
-BASE=Path(__file__).resolve().parent
-DATA,DOCS=BASE/"data",BASE/"docs"
-STATE,FEED=DATA/"ngx_seen.json",DOCS/"oracle-ngx-filings.xml"
-SOURCE="https://ngxwebsite-dc69c46e9b-hxcxhmabe6aubmg9.a03.azurefd.net/exchange/data/corporate-disclosures/"
-ALT="https://www.ngxgroup.com/exchange/data/corporate-disclosures/"
-HEADERS={"User-Agent":"Mozilla/5.0 (compatible; OracleFinanceNGXMonitor/2.0; +mailto:officialoraclefinance@gmail.com)","Accept":"text/html,application/xhtml+xml"}
-DATA.mkdir(exist_ok=True); DOCS.mkdir(exist_ok=True)
-S=requests.Session(); S.headers.update(HEADERS)
-def clean(x): return re.sub(r"\s+"," ",str(x or "")).strip()
-def doclink(u): 
- u=u.lower(); return ".pdf" in u or "doclib.ngxgroup.com" in u or "financial_newsdocs" in u or "newsdocs" in u
-def parse(soup,url):
- out=[]
- for table in soup.find_all("table"):
-  rows=table.find_all("tr")
-  if len(rows)<2: continue
-  hrow=next((r for r in rows if r.find("th")),rows[0])
-  hs=[clean(c.get_text(" ",strip=True)).lower() for c in hrow.find_all(["th","td"])]
-  ci=next((i for i,h in enumerate(hs) if "company" in h or "issuer" in h),None)
-  ti=next((i for i,h in enumerate(hs) if any(k in h for k in ("disclosure","announcement","filing"))),None)
-  di=next((i for i,h in enumerate(hs) if "date" in h),None)
-  if None in (ci,ti,di): continue
-  for row in rows:
-   if row is hrow: continue
-   cs=row.find_all(["td","th"])
-   if max(ci,ti,di)>=len(cs): continue
-   a=cs[ti].find("a",href=True) or row.find("a",href=True)
-   co=clean(cs[ci].get_text(" ",strip=True)); title=clean(cs[ti].get_text(" ",strip=True)); date=clean(cs[di].get_text(" ",strip=True))
-   if co and title and date and a:
-    link=urljoin(url,a["href"])
-    if doclink(link): out.append({"company":co,"title":title,"submitted":date,"link":link})
- if not out:
-  for a in soup.find_all("a",href=True):
-   link=urljoin(url,a["href"]); label=clean(a.get_text(" ",strip=True))
-   if not doclink(link) or not label or label.lower() in {"download","read more","offer documents"}: continue
-   context=clean(a.parent.parent.parent.get_text(" ",strip=True)) if a.parent and a.parent.parent and a.parent.parent.parent else label
-   date=re.search(r"(\d{4}-\d{2}-\d{2}|\d{1,2}[/-]\d{1,2}[/-]\d{2,4}|[A-Za-z]{3,9} \d{1,2},? \d{4})",context)
-   out.append({"company":"NGX issuer","title":context[:500] if context else label,"submitted":date.group(0) if date else datetime.now(timezone.utc).strftime("%Y-%m-%d"),"link":link})
- return out
+BASE = Path(__file__).resolve().parent
+DATA, DOCS = BASE / "data", BASE / "docs"
+STATE, FEED = DATA / "ngx_seen.json", DOCS / "oracle-ngx-filings.xml"
+API = "https://doclib.ngxgroup.com/_api/Web/Lists/GetByTitle('XFinancial_News')/items/"
+API_HOST = "doclib.ngxgroup.com"
+PAGE_SIZE = 100
+MAX_PAGES = 10
+HEADERS = {
+    "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceNGXMonitor/3.0; +mailto:officialoraclefinance@gmail.com)",
+    "Accept": "application/json;odata=verbose",
+}
+DATA.mkdir(exist_ok=True)
+DOCS.mkdir(exist_ok=True)
+SESSION = requests.Session()
+SESSION.headers.update(HEADERS)
+
+
+def clean(value):
+    return re.sub(r"\\s+", " ", str(value or "")).strip()
+
+
+def iso_datetime(value):
+    if not value:
+        return None
+    try:
+        dt = datetime.fromisoformat(str(value).replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        return dt.astimezone(timezone.utc)
+    except (TypeError, ValueError):
+        return None
+
+
+def rss_date(value):
+    dt = iso_datetime(value)
+    return format_datetime(dt) if dt else format_datetime(datetime.now(timezone.utc))
+
+
+def valid_document_url(value):
+    try:
+        parsed = urlparse(value)
+        return (
+            parsed.scheme == "https"
+            and parsed.hostname == API_HOST
+            and parsed.path.lower().startswith("/financial_newsdocs/")
+            and parsed.path.lower().endswith((".pdf", ".doc", ".docx", ".xls", ".xlsx"))
+        )
+    except Exception:
+        return False
+
+
 def fetch_disclosures():
- errors=[]
- for base in (SOURCE,ALT):
-  records=[]; queue=[base]; visited=set()
-  for _ in range(4):
-   if not queue: break
-   u=queue.pop(0)
-   if u in visited: continue
-   visited.add(u)
-   try:
-    r=S.get(u,timeout=40); r.raise_for_status(); soup=BeautifulSoup(r.text,"html.parser")
-    records+=parse(soup,r.url)
-    for a in soup.find_all("a",href=True):
-     label=clean(a.get_text(" ",strip=True)).lower(); nxt=urljoin(r.url,a["href"])
-     if (label in {"next","2","3","older"} or "page=" in nxt.lower()) and urlparse(nxt).netloc==urlparse(r.url).netloc and nxt not in visited: queue.append(nxt)
-   except Exception as e: errors.append(f"{u}: {e}")
-  unique=[]; links=set()
-  for x in records:
-   if x["link"] not in links and doclink(x["link"]): links.add(x["link"]); unique.append(x)
-  if unique: print(f"Source: {base}; pages checked: {len(visited)}"); return unique
- raise RuntimeError("No verifiable NGX filing-document records extracted; generic links were rejected. "+" | ".join(errors[-3:]))
+    params = {
+        "$select": "URL,Modified,Created,CompanyName,CompanySymbol,InternationSecIN,Type_of_Submission",
+        "$orderby": "Created desc",
+        "$top": str(PAGE_SIZE),
+    }
+    next_url = API
+    records, visited = [], set()
+
+    for page in range(MAX_PAGES):
+        if next_url in visited:
+            break
+        parsed = urlparse(next_url)
+        if parsed.scheme != "https" or parsed.hostname != API_HOST:
+            raise RuntimeError(f"NGX API returned an unexpected pagination host: {parsed.hostname}")
+        visited.add(next_url)
+
+        last_error = None
+        response = None
+        for attempt in range(3):
+            try:
+                response = SESSION.get(
+                    next_url,
+                    params=params if page == 0 else None,
+                    timeout=(15, 45),
+                )
+                response.raise_for_status()
+                break
+            except requests.RequestException as exc:
+                last_error = exc
+                if attempt < 2:
+                    time.sleep(2 ** attempt)
+        if response is None or not response.ok:
+            raise RuntimeError(f"Official NGX API request failed: {last_error}")
+
+        try:
+            payload = response.json()
+            rows = payload.get("d", {}).get("results", [])
+        except (ValueError, AttributeError) as exc:
+            raise RuntimeError(f"Official NGX API returned invalid JSON: {exc}") from exc
+        if not isinstance(rows, list):
+            raise RuntimeError("Official NGX API response did not contain a results list.")
+
+        for row in rows:
+            url_field = row.get("URL") or {}
+            link = clean(url_field.get("Url") if isinstance(url_field, dict) else "")
+            title = clean(url_field.get("Description") if isinstance(url_field, dict) else "")
+            company = clean(row.get("CompanyName"))
+            symbol = clean(row.get("CompanySymbol"))
+            submitted = clean(row.get("Created"))
+            modified = clean(row.get("Modified"))
+            submission_type = clean(row.get("Type_of_Submission"))
+            isin = clean(row.get("InternationSecIN"))
+
+            if not (company and title and link and submitted and valid_document_url(link)):
+                continue
+            records.append({
+                "company": company,
+                "symbol": symbol,
+                "title": title,
+                "type": submission_type,
+                "isin": isin,
+                "submitted": submitted,
+                "modified": modified or submitted,
+                "link": link,
+            })
+
+        next_url = payload.get("d", {}).get("__next")
+        if not next_url:
+            break
+    else:
+        print(f"Reached safety limit of {MAX_PAGES} API pages.")
+
+    unique, links = [], set()
+    for item in records:
+        if item["link"] not in links:
+            links.add(item["link"])
+            unique.append(item)
+    if not unique:
+        raise RuntimeError("Official NGX API returned no valid issuer filing documents.")
+    print(f"Official NGX SharePoint API: {len(unique)} valid disclosures across {len(visited)} page(s).")
+    return unique
+
+
+def record_key(item):
+    fields = (item["company"], item["title"], item["modified"], item["link"])
+    return hashlib.sha256("|".join(fields).encode("utf-8")).hexdigest()
+
+
 def load_seen():
- try:
-  v=json.loads(STATE.read_text()); return v if isinstance(v,list) else []
- except (OSError,json.JSONDecodeError): return []
+    try:
+        value = json.loads(STATE.read_text(encoding="utf-8"))
+        return set(value) if isinstance(value, list) else set()
+    except (OSError, json.JSONDecodeError):
+        return set()
+
+
 def oldfeed():
- if not FEED.exists(): return []
- import xml.etree.ElementTree as ET
- try: root=ET.fromstring(FEED.read_text())
- except (OSError,ET.ParseError): return []
- return [{"company":"","title":n.findtext("title",""),"submitted":n.findtext("pubDate",""),"link":n.findtext("link","")} for n in root.findall("./channel/item")]
+    if not FEED.exists():
+        return []
+    import xml.etree.ElementTree as ET
+    try:
+        root = ET.fromstring(FEED.read_text(encoding="utf-8"))
+    except (OSError, ET.ParseError):
+        return []
+    items = []
+    for node in root.findall("./channel/item"):
+        link = clean(node.findtext("link"))
+        if not valid_document_url(link):
+            continue
+        title = clean(node.findtext("title"))
+        desc = clean(node.findtext("description"))
+        pubdate = clean(node.findtext("pubDate"))
+        items.append({"title": title, "link": link, "description": desc, "pubDate": pubdate})
+    return items
+
+
 def writefeed(items):
- allitems=[]; seen=set()
- for x in items+oldfeed():
-  if x.get("link") and x["link"] not in seen: seen.add(x["link"]); allitems.append(x)
- now=format_datetime(datetime.now(timezone.utc))
- lines=['<?xml version="1.0" encoding="UTF-8"?>','<rss version="2.0"><channel>','<title>Oracle Finance — NGX Corporate Disclosures</title>',f'<link>{html.escape(SOURCE)}</link>','<description>NGX issuer filing documents.</description>',f'<lastBuildDate>{html.escape(now)}</lastBuildDate>']
- for x in allitems[:500]:
-  title=f'{x.get("company","")} | {x.get("title","")}'.strip(" |")
-  lines+=['<item>',f'<title>{html.escape(title,quote=True)}</title>',f'<link>{html.escape(x["link"],quote=True)}</link>',f'<description>{html.escape(x.get("company",""),quote=True)}</description>',f'<pubDate>{html.escape(x.get("submitted") or now,quote=True)}</pubDate>','</item>']
- lines+=['</channel></rss>']; FEED.write_text("\n".join(lines),encoding="utf-8")
+    merged, seen_links = [], set()
+    for item in items:
+        link = item["link"]
+        if link and link not in seen_links:
+            seen_links.add(link)
+            merged.append({
+                "title": f'{item["company"]} ({item["symbol"]}) | {item["title"]}' if item["symbol"] else f'{item["company"]} | {item["title"]}',
+                "link": link,
+                "description": f'{item["type"]} | ISIN: {item["isin"]}' if item["isin"] else item["type"],
+                "pubDate": rss_date(item["modified"]),
+            })
+    for item in oldfeed():
+        if item["link"] not in seen_links:
+            seen_links.add(item["link"])
+            merged.append(item)
+
+    now = format_datetime(datetime.now(timezone.utc))
+    lines = [
+        '<?xml version="1.0" encoding="UTF-8"?>',
+        '<rss version="2.0"><channel>',
+        '<title>Oracle Finance — NGX Corporate Disclosures</title>',
+        '<link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>',
+        '<description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>',
+        f'<lastBuildDate>{html.escape(now)}</lastBuildDate>',
+    ]
+    for item in merged[:500]:
+        lines.extend([
+            '<item>',
+            f'<title>{html.escape(item["title"], quote=True)}</title>',
+            f'<link>{html.escape(item["link"], quote=True)}</link>',
+            f'<description>{html.escape(item["description"], quote=True)}</description>',
+            f'<pubDate>{html.escape(item["pubDate"], quote=True)}</pubDate>',
+            '</item>',
+        ])
+    lines.extend(['</channel></rss>'])
+    FEED.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    print(f"NGX RSS feed updated with {min(len(merged), 500)} verified items.")
+
+
 def email_alert(items):
- user=os.getenv("SMTP_USER","").strip(); pwd=os.getenv("SMTP_APP_PASSWORD","").strip(); to=os.getenv("ALERT_TO","").strip()
- if not(user and pwd and to): print("WARNING: SMTP settings missing; email skipped."); return
- m=EmailMessage(); m["Subject"]=f"[ORACLE FINANCE NGX DISCLOSURES] {len(items)} new filing(s)"; m["From"]=user;m["To"]=to
- lines=["ORACLE FINANCE — NEW NGX CORPORATE DISCLOSURES","Source: Nigerian Exchange Group","",f"New disclosures: {len(items)}",""]
- for x in items: lines.extend([x["company"],x["title"],f'Date submitted: {x["submitted"]}',x["link"],""])
- m.set_content("\n".join(lines))
- with smtplib.SMTP_SSL(os.getenv("SMTP_HOST","smtp.gmail.com"),int(os.getenv("SMTP_PORT","465")),timeout=30) as s: s.login(user,pwd);s.send_message(m)
- print("NGX disclosure email sent.")
+    user = os.getenv("SMTP_USER", "").strip()
+    password = os.getenv("SMTP_APP_PASSWORD", "").strip()
+    recipient = os.getenv("ALERT_TO", "").strip()
+    if not (user and password and recipient):
+        print("WARNING: SMTP settings missing; email skipped.")
+        return
+    message = EmailMessage()
+    message["Subject"] = f"[ORACLE FINANCE NGX DISCLOSURES] {len(items)} new filing(s)"
+    message["From"], message["To"] = user, recipient
+    body = ["ORACLE FINANCE — NEW NGX CORPORATE DISCLOSURES", "Source: Official Nigerian Exchange Group API", "", f"New or updated disclosures: {len(items)}", ""]
+    for item in items:
+        body.extend([
+            item["company"] + (f' ({item["symbol"]})' if item["symbol"] else ""),
+            item["title"],
+            f'Type: {item["type"] or "Not specified"}',
+            f'Date submitted: {item["submitted"]}',
+            f'Last modified: {item["modified"]}',
+            item["link"],
+            "",
+        ])
+    message.set_content("\n".join(body))
+    with smtplib.SMTP_SSL(os.getenv("SMTP_HOST", "smtp.gmail.com"), int(os.getenv("SMTP_PORT", "465")), timeout=30) as server:
+        server.login(user, password)
+        server.send_message(message)
+    print("NGX disclosure email sent.")
+
+
 def main():
- print("Starting Oracle Finance NGX monitor v2...")
- records=fetch_disclosures(); print(f"Verified document records retrieved: {len(records)}")
- seen=set(load_seen()); fresh=[]
- for x in records:
-  key=hashlib.sha256("|".join(x[k] for k in ("company","title","submitted","link")).encode()).hexdigest()
-  if key not in seen: seen.add(key);fresh.append(x)
- STATE.write_text(json.dumps(list(seen)[-30000:],ensure_ascii=False,indent=2),encoding="utf-8")
- writefeed(fresh)
- if fresh: email_alert(fresh)
- else: print("No new disclosures.")
- print(f"Completed. New disclosures: {len(fresh)}. RSS: {FEED}")
-if __name__=="__main__": main()
+    print("Starting Oracle Finance NGX monitor v3 (official SharePoint API)...")
+    records = fetch_disclosures()
+    seen = load_seen()
+    previous_feed = oldfeed()
+
+    # One-time bootstrap: seed older history without generating a large backlog.
+    # Disclosures submitted today remain eligible for the first live alert.
+    bootstrap = len(seen) <= 2 and not previous_feed
+    today = datetime.now(timezone.utc).date()
+    if bootstrap:
+        for item in records:
+            submitted_dt = iso_datetime(item["submitted"])
+            if submitted_dt and submitted_dt.date() < today:
+                seen.add(record_key(item))
+        print("Initial baseline established for older NGX records; today's disclosures remain alert-eligible.")
+
+    fresh = []
+    for item in records:
+        key = record_key(item)
+        if key not in seen:
+            seen.add(key)
+            fresh.append(item)
+
+    STATE.write_text(json.dumps(sorted(seen)[-30000:], ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    writefeed(fresh)
+    print(f"Verified issuer documents retrieved: {len(records)}")
+    if fresh:
+        print(f"New or updated disclosures: {len(fresh)}")
+        email_alert(fresh)
+    else:
+        print("No new or updated disclosures.")
+    print(f"Completed. NGX RSS: {FEED}")
+
+
+if __name__ == "__main__":
+    main()
