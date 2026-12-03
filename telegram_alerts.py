@@ -22,7 +22,8 @@ for node in root.findall("./channel/item"):
     classification=(node.findtext("classification") or "Regulatory & other").strip()
     priority=(node.findtext("priority") or "P4").strip()
     priority_label=(node.findtext("priorityLabel") or "Routine").strip()
-    if title and link: items.append({"title":title,"link":link,"date":date,"classification":classification,"priority":priority,"priority_label":priority_label})
+    market=(node.findtext("category") or "Other market").strip()
+    if title and link: items.append({"title":title,"link":link,"date":date,"classification":classification,"priority":priority,"priority_label":priority_label,"market":market})
 items=items[:1000]
 ids=[x["link"] for x in items]
 
@@ -45,7 +46,9 @@ new.sort(key=lambda x: priority_rank.get(x["priority"], 4))
 batch=new[:15]
 delivered=[]
 for item in reversed(batch):
-    msg="📊 <b>Oracle Finance — New Filing</b>\n\n🚦 <b>Priority:</b> "+html.escape(item["priority"]+" — "+item["priority_label"])+"\n🏷 <b>Category:</b> "+html.escape(item["classification"])+"\n\n"+html.escape(item["title"])
+    market_headers={"US":("🇺🇸","U.S. MARKET"),"China":("🇨🇳","CHINA MARKET"),"Nigeria / NGX":("🇳🇬","NGX MARKET")}
+    market_emoji,market_label=market_headers.get(item["market"],("🌐",item["market"].upper()+" MARKET"))
+    msg=market_emoji+" <b>Oracle Finance — "+html.escape(market_label)+" ALERT</b>\n\n🚦 <b>Priority:</b> "+html.escape(item["priority"]+" — "+item["priority_label"])+"\n🏷 <b>Category:</b> "+html.escape(item["classification"])+"\n\n"+html.escape(item["title"])
     if item["date"]: msg+="\n\n🗓 "+html.escape(item["date"])
     msg+="\n\n<a href='"+html.escape(item["link"],quote=True)+"'>View filing</a>"
     data=urllib.parse.urlencode({"chat_id":chat,"text":msg,"parse_mode":"HTML","disable_web_page_preview":"true"}).encode()
@@ -58,6 +61,15 @@ for item in reversed(batch):
     updated=list(previous.union(delivered))
     STATE.write_text(json.dumps(updated[-5000:],indent=2)+"\n",encoding="utf-8")
 if delivered:
+    delivered_set=set(delivered)
+    delivered_by_market={}
+    queued_by_market={}
+    for item in new:
+        target=delivered_by_market if item["link"] in delivered_set else queued_by_market
+        target[item["market"]]=target.get(item["market"],0)+1
     print(f"Sent {len(delivered)} Telegram alert(s). {len(new)-len(delivered)} remain queued if still in the feed.")
+    print("Delivered by market: "+json.dumps(delivered_by_market,ensure_ascii=False,sort_keys=True))
+    if queued_by_market:
+        print("Still queued by market: "+json.dumps(queued_by_market,ensure_ascii=False,sort_keys=True))
 else:
     print("No new filing items to alert.")
