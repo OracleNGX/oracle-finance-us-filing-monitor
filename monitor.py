@@ -274,11 +274,20 @@ def load_existing_rss_items():
     items = []
 
     for entry in parsed.entries:
+        # Existing RSS titles are already fully formatted. Do not label them
+        # "Previously published" and prepend that label again on every run.
+        title = str(entry.get("title", "SEC filing") or "SEC filing").strip()
+        title = re.sub(
+            r"^(?:Previously published\\s*\\|\\s*)+",
+            "",
+            title,
+            flags=re.IGNORECASE,
+        ).strip(" |")
         items.append({
-            "title": entry.get("title", "SEC filing"),
+            "title": title or "SEC filing",
             "link": entry.get("link", ""),
             "date": entry.get("published", ""),
-            "form": "Previously published",
+            "form": "",
             "ticker": "",
             "name": "",
             "exchange": "",
