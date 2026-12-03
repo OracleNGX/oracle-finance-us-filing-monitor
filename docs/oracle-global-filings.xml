@@ -3,7 +3,7 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Thu, 03 Dec 2026 17:24:24 +0000</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 17:27:14 +0000</lastBuildDate>
 <item>
 <title>[US] JOUT | 4 | 4 - JOHNSON OUTDOORS INC (0000788329) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/788329/000104216726000070/0001042167-26-000070-index.htm</link>
@@ -74,7 +74,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 13:45:01 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | UL | 6-K | 6-K - UNILEVER PLC (0000217410) (Filer)</title>
@@ -82,7 +82,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 13:41:32 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | IMNN | 8-K | 8-K - Imunon, Inc. (0000749647) (Filer)</title>
@@ -130,7 +130,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 13:36:13 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | GPRE | 5 | 4 - Green Plains Inc. (0001309402) (Issuer)</title>
@@ -314,7 +314,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:50:26 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | LE | 8-K | 8-K - LANDS&#x27; END, INC. (0000799288) (Filer)</title>
@@ -330,7 +330,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:47:02 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 300398 | 飞凯材料 | 关于回购股份用于注销并减少注册资本暨通知债权人的公告</title>
@@ -370,7 +370,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:39:57 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 300394 | 天孚通信 | 关于选举第六届董事会职工代表董事的公告</title>
@@ -442,7 +442,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:35:38 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | OWLS | 4 | 4 - OBOOK HOLDINGS INC. (0002025416) (Issuer)</title>
@@ -458,7 +458,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:31:22 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | VOD | 6-K | 6-K - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Filer)</title>
@@ -466,7 +466,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:30:36 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | PARR | 8-K | 8-K - PAR PACIFIC HOLDINGS, INC. (0000821483) (Filer)</title>
@@ -562,7 +562,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:20:59 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | JEM | 6-K | 6-K - 707 Cayman Holdings Ltd. (0002018222) (Filer)</title>
@@ -570,7 +570,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 11:20:08 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 301200 | 大族数控 | H股公告-截至2026年11月30日止月份之股份发行人的证券变动月报表</title>
@@ -1026,7 +1026,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 02:33:12 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | LARK | 4 | 4 - LANDMARK BANCORP INC (0001141688) (Issuer)</title>
@@ -1042,7 +1042,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 02:31:00 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | CTRI | 4 | 4 - Centuri Holdings, Inc. (0001981599) (Issuer)</title>
@@ -1066,7 +1066,7 @@
 <description>()</description>
 <pubDate>Thu, 03 Dec 2026 02:29:24 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | DOUG | 3 | 3 - Douglas Elliman Inc. (0001878897) (Issuer)</title>
@@ -1338,7 +1338,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 23:30:46 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ETHB | 13G/A | SCHEDULE 13G/A - iShares Staked Ethereum Trust ETF (0002099103) (Subject)</title>
@@ -1346,7 +1346,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 23:30:45 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | MQ | 4 | 4 - Marqeta, Inc. (0001522540) (Issuer)</title>
@@ -1850,7 +1850,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 13:23:26 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ACCS | 5 | 4 - ACCESS Newswire Inc. (0000843006) (Issuer)</title>
@@ -1914,7 +1914,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 13:02:18 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SFD | 8-K | 8-K - SMITHFIELD FOODS INC (0000091388) (Filer)</title>
@@ -2130,7 +2130,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 11:12:33 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | MEVOW | 4 | 4 - M Evo Global Acquisition Corp II (0002087361) (Issuer)</title>
@@ -2162,7 +2162,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 11:09:59 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ELTK | 4 | 4 - ELTEK LTD (0001024672) (Issuer)</title>
@@ -2602,7 +2602,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:52:38 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CTEV | 5 | 144 - Claritev Corp (0001793229) (Subject)</title>
@@ -2674,7 +2674,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:44:14 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | EONR-WT | 4 | 4 - EON Resources Inc. (0001842556) (Issuer)</title>
@@ -2706,7 +2706,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:26:33 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | RLYB | 13D/A | SCHEDULE 13D/A - Avenzo Therapeutics, Inc. (0001739410) (Subject)</title>
@@ -2714,7 +2714,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:08:39 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | MXF | 13D/A | SCHEDULE 13D/A - MEXICO FUND INC (0000065433) (Subject)</title>
@@ -2722,7 +2722,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:08:07 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | OXLCZ | 13D | SCHEDULE 13D - Oxford Lane Capital Corp. (0001495222) (Subject)</title>
@@ -2730,7 +2730,7 @@
 <description>()</description>
 <pubDate>Wed, 02 Dec 2026 02:07:53 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SBRA | 4 | 4 - Sabra Health Care REIT, Inc. (0001492298) (Issuer)</title>
@@ -3010,7 +3010,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 23:51:33 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | MXF | 4 | 4 - MEXICO FUND INC (0000065433) (Issuer)</title>
@@ -3106,7 +3106,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 22:25:06 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ASPI | 5 | 144 - ASP Isotopes Inc. (0001921865) (Subject)</title>
@@ -3130,7 +3130,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 22:24:28 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[Nigeria / NGX] DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE (DANGREF) | DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - CORPORATE ANNOUNCEMENT</title>
@@ -3178,7 +3178,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 18:28:42 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | MKSI | 4 | 144 - MKS INC (0001049502) (Subject)</title>
@@ -3474,7 +3474,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 14:47:08 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | VTEX | 4 | 4 - VTEX (0001793663) (Issuer)</title>
@@ -3538,7 +3538,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:36:00 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | BOLD | 8-K | 8-K - Boundless Bio, Inc. (0001782303) (Filer)</title>
@@ -3562,7 +3562,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:32:32 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SRJN | 8-K | 8-K - SPIRE INC (0001126956) (Filer)</title>
@@ -3650,7 +3650,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:24:30 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | AURE | 6-K | 6-K - Aurelion Inc. (0001765850) (Filer)</title>
@@ -3658,7 +3658,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:22:56 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ACB | 6-K | 6-K - AURORA CANNABIS INC (0001683541) (Filer)</title>
@@ -3666,7 +3666,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:21:20 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PHOE | 3 | F-3 - Phoenix Asia Holdings Ltd (0002035709) (Filer)</title>
@@ -3682,7 +3682,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:15:50 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 300925 | 法本信息 | 关于股票交易异常波动的公告</title>
@@ -3714,7 +3714,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:10:33 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PUK | 6-K | 6-K - PRUDENTIAL PLC (0001116578) (Filer)</title>
@@ -3722,7 +3722,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:10:16 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | EQBK | 8-K | 8-K - EQUITY BANCSHARES INC (0001227500) (Filer)</title>
@@ -3802,7 +3802,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:05:03 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | INSP | 8-K | 8-K - Inspire Medical Systems, Inc. (0001609550) (Filer)</title>
@@ -3826,7 +3826,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:01:37 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 300624 | 万兴科技 | 关于回购公司股份的进展公告</title>
@@ -3850,7 +3850,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 12:00:01 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | XE | 8-K | 8-K - X-Energy, Inc. (0002088896) (Filer)</title>
@@ -3866,7 +3866,7 @@
 <description>()</description>
 <pubDate>Tue, 01 Dec 2026 11:59:04 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 301252 | 同星科技 | 2026年第三次临时股东会决议公告</title>
@@ -4722,7 +4722,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 22:45:19 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | QLYS | 4 | 4 - QUALYS, INC. (0001107843) (Issuer)</title>
@@ -4818,7 +4818,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 22:30:48 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | BARK | 4 | 4 - Bark, Inc. (0001819574) (Issuer)</title>
@@ -4946,7 +4946,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 19:41:06 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CET | 4 | 4 - CENTRAL SECURITIES CORP (0000018748) (Issuer)</title>
@@ -5290,7 +5290,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 15:41:27 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ZDGE | DEF 14A | DEF 14A - Zedge, Inc. (0001667313) (Filer)</title>
@@ -5306,7 +5306,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 15:38:08 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SMWB | 4 | 4 - SIMILARWEB LTD. (0001842731) (Issuer)</title>
@@ -5330,7 +5330,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 14:40:53 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | NMTC | 8-K | 8-K - NEUROONE MEDICAL TECHNOLOGIES Corp (0001500198) (Filer)</title>
@@ -5354,7 +5354,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:16:51 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | FIP | 8-K | 8-K - FTAI Infrastructure Inc. (0001899883) (Filer)</title>
@@ -5378,7 +5378,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:14:38 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CB | 4 | 144 - Chubb Ltd (0000896159) (Subject)</title>
@@ -5402,7 +5402,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:12:07 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | TARA | 8-K | 8-K - Protara Therapeutics, Inc. (0001359931) (Filer)</title>
@@ -5426,7 +5426,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:08:14 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | GAU | 6-K | 6-K - Galiano Gold Inc. (0001377757) (Filer)</title>
@@ -5434,7 +5434,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:08:12 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | DFDVW | 8-K | 8-K - DeFi Development Corp. (0001805526) (Filer)</title>
@@ -5450,7 +5450,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:06:40 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | DT | 8-K | 8-K - Dynatrace, Inc. (0001773383) (Filer)</title>
@@ -5474,7 +5474,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:05:01 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ENLV | 6-K | 6-K - Enlivex Ltd. (0001596812) (Filer)</title>
@@ -5482,7 +5482,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 13:03:22 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ADAG | 4 | 4 - Adagene Inc. (0001818838) (Issuer)</title>
@@ -5634,7 +5634,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:06:33 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | NBIS | 5 | 144 - Nebius Group N.V. (0001513845) (Subject)</title>
@@ -5650,7 +5650,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:05:07 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PHAT | 8-K | 8-K - Phathom Pharmaceuticals, Inc. (0001783183) (Filer)</title>
@@ -5666,7 +5666,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:04:37 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CANF | 6-K | 6-K - Can-Fite BioPharma Ltd. (0001536196) (Filer)</title>
@@ -5674,7 +5674,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:03:22 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CORZZ | 8-K | 8-K - Core Scientific, Inc./tx (0001839341) (Filer)</title>
@@ -5690,7 +5690,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:01:02 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | TGHL | 6-K | 6-K - GrowHub Ltd (0002024114) (Filer)</title>
@@ -5698,7 +5698,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:43 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | AIOT | 8-K | 8-K - Powerfleet, Inc. (0001774170) (Filer)</title>
@@ -5714,7 +5714,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:36 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | GDTC | 4 | 4 - CytoMed Therapeutics Ltd (0001873093) (Issuer)</title>
@@ -5730,7 +5730,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:27 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | OKYO | 6-K | 6-K - OKYO Pharma Ltd (0001849296) (Filer)</title>
@@ -5738,7 +5738,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:27 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PESI | 4 | 4 - PERMA FIX ENVIRONMENTAL SERVICES INC (0000891532) (Issuer)</title>
@@ -5754,7 +5754,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:26 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | LOTWW | 6-K | 6-K - Lotus Technology Inc. (0001962746) (Filer)</title>
@@ -5762,7 +5762,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:25 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SLGL | 6-K | 6-K - Sol-Gel Technologies Ltd. (0001684693) (Filer)</title>
@@ -5770,7 +5770,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:24 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | TCRX | 8-K | 8-K - TScan Therapeutics, Inc. (0001783328) (Filer)</title>
@@ -5786,7 +5786,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 12:00:10 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | LOOP | 8-K | 8-K - Loop Industries, Inc. (0001504678) (Filer)</title>
@@ -5818,7 +5818,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 11:59:47 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | CTRN | 8-K | 8-K - Citi Trends Inc (0001318484) (Filer)</title>
@@ -5834,7 +5834,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 11:55:26 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | VIST | 6-K | 6-K - Vista Energy, S.A.B. de C.V. (0001762506) (Filer)</title>
@@ -5842,7 +5842,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 11:55:02 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | HLN | 6-K | 6-K - Haleon plc (0001900304) (Filer)</title>
@@ -5850,7 +5850,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 11:52:36 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SRJN | 8-K | 8-K - SPIRE INC (0001126956) (Filer)</title>
@@ -5866,7 +5866,7 @@
 <description>()</description>
 <pubDate>Mon, 30 Nov 2026 11:51:59 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[China] 300615 | 欣天科技 | 关于累计诉讼、仲裁案件情况的公告</title>
@@ -7042,7 +7042,7 @@
 <description>()</description>
 <pubDate>Sat, 28 Nov 2026 02:58:24 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | JEF | 4 | 4 - Jefferies Financial Group Inc. (0000096223) (Issuer)</title>
@@ -7122,7 +7122,7 @@
 <description>()</description>
 <pubDate>Sat, 28 Nov 2026 01:59:56 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | VESI | 3 | 3 - Vesicor Therapeutics Holdings, Inc. (0002000775) (Issuer)</title>
@@ -7746,7 +7746,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 15:43:54 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | AIOK | 4 | 4 - AI OKTO Corp. (0002095591) (Issuer)</title>
@@ -7786,7 +7786,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 13:57:19 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | OWLS | 5 | 4 - OBOOK HOLDINGS INC. (0002025416) (Issuer)</title>
@@ -7850,7 +7850,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 13:44:17 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | PETS | 8-K | 8-K - PETMED EXPRESS INC (0001040130) (Filer)</title>
@@ -7874,7 +7874,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 12:40:00 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SIFY | 6-K | 6-K - SIFY TECHNOLOGIES LTD (0001094324) (Filer)</title>
@@ -7882,7 +7882,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 11:36:40 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ONEG | 6-K | 6-K - OneConstruction Group Ltd (0002030834) (Filer)</title>
@@ -7890,7 +7890,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 11:35:11 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | KT | 6-K | 6-K - KT CORP (0000892450) (Filer)</title>
@@ -7898,7 +7898,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 11:31:59 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | AREC | 10-Q | 10-Q - American Resources Corp (0001590715) (Filer)</title>
@@ -7914,7 +7914,7 @@
 <description>()</description>
 <pubDate>Fri, 27 Nov 2026 11:27:48 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Foreign issuer disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ALTI | 13D/A | SCHEDULE 13D/A - AlTi Global, Inc. (0001838615) (Subject)</title>
@@ -7922,7 +7922,7 @@
 <description>()</description>
 <pubDate>Thu, 26 Nov 2026 02:52:44 +0000</pubDate>
 <category>US</category>
-<classification>Regulatory &amp; other</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | SSACW | 13G/A | SCHEDULE 13G/A - SPACSphere Acquisition Corp. (0002081300) (Subject)</title>
@@ -7930,7 +7930,7 @@
 <description>()</description>
 <pubDate>Thu, 26 Nov 2026 02:51:14 +0000</pubDate>
 <category>US</category>
-<classification>Mergers &amp; acquisitions</classification>
+<classification>Ownership &amp; control disclosures</classification>
 </item>
 <item>
 <title>[US] Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | Previously published | ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
