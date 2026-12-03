@@ -261,8 +261,8 @@ def escape_xml(value):
     return html.escape(str(value or ""), quote=True)
 
 
-def load_existing_rss_items():
-    """Preserve previously published feed entries."""
+def load_existing_rss_items(issuers):
+    """Preserve prior feed entries and enrich them from the SEC issuer directory."""
     if not OUTPUT_FILE.exists():
         return []
 
@@ -274,31 +274,46 @@ def load_existing_rss_items():
     items = []
 
     for entry in parsed.entries:
-        # Existing RSS titles are already fully formatted. Do not label them
-        # "Previously published" and prepend that label again on every run.
+        link = str(entry.get("link", "") or "").strip()
         title = str(entry.get("title", "SEC filing") or "SEC filing").strip()
         title = re.sub(
-            r"^(?:Previously published\s*\|\s*)+",
+            r"^(?:Previously published\\s*\\|\\s*)+",
             "",
             title,
             flags=re.IGNORECASE,
         ).strip(" |")
+
+        cik = extract_cik({"link": link})
+        issuer = issuers.get(cik, {})
+
+        # Recover metadata from older formatted titles where available.
+        prefix = re.match(r"^\\s*[^|]+\\|\\s*([^|]+)\\|\\s*(.*)$", title)
+        form = ""
+        if prefix:
+            candidate_form = prefix.group(1).strip().upper()
+            if candidate_form in WATCH_FORMS:
+                form = candidate_form
+                title = prefix.group(2).strip()
+
+        if not form:
+            form = extract_form({"title": title})
+
         items.append({
             "title": title or "SEC filing",
-            "link": entry.get("link", ""),
+            "link": link,
             "date": entry.get("published", ""),
-            "form": "",
-            "ticker": "",
-            "name": "",
-            "exchange": "",
+            "form": form,
+            "ticker": issuer.get("ticker", ""),
+            "name": issuer.get("name", ""),
+            "exchange": issuer.get("exchange", ""),
         })
 
     return items
 
 
-def write_rss_feed(new_items):
+def write_rss_feed(new_items, issuers):
     """Write a valid RSS 2.0 feed, keeping recent items first."""
-    old_items = load_existing_rss_items()
+    old_items = load_existing_rss_items(issuers)
 
     combined = []
     seen_links = set()
@@ -338,10 +353,19 @@ def write_rss_feed(new_items):
             f"{item.get('title', 'SEC filing')}"
         ).strip(" |")
 
-        description = (
-            f"{item.get('name', '')} "
-            f"({item.get('exchange', '')})"
-        ).strip()
+        issuer_name = item.get("name", "").strip()
+        ticker = item.get("ticker", "").strip()
+        exchange = item.get("exchange", "").strip()
+        form = item.get("form", "").strip()
+
+        issuer_identity = issuer_name or ticker or "SEC-mapped issuer"
+        market_identity = " / ".join(value for value in [ticker, exchange] if value)
+        description_parts = [f"Issuer: {issuer_identity}"]
+        if market_identity:
+            description_parts.append(f"Listing: {market_identity}")
+        if form:
+            description_parts.append(f"Filing type: SEC Form {form}")
+        description = ". ".join(description_parts) + "."
 
         xml.extend([
             "<item>",
@@ -460,7 +484,7 @@ def main():
         encoding="utf-8",
     )
 
-    write_rss_feed(fresh_items)
+    write_rss_feed(fresh_items, issuers)
 
     if fresh_items:
         try:
