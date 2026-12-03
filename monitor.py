@@ -278,7 +278,7 @@ def load_existing_rss_items():
         # "Previously published" and prepend that label again on every run.
         title = str(entry.get("title", "SEC filing") or "SEC filing").strip()
         title = re.sub(
-            r"^(?:Previously published\\s*\\|\\s*)+",
+            r"^(?:Previously published\s*\|\s*)+",
             "",
             title,
             flags=re.IGNORECASE,
