@@ -95,6 +95,15 @@ def classify(title, description):
             return label
     return "Regulatory & other"
 
+def priority_for(classification):
+    if classification in {"Dividends & corporate actions", "Material developments", "Mergers & acquisitions"}:
+        return ("P1", "High impact")
+    if classification in {"Financial results", "Capital raising & offers"}:
+        return ("P2", "Significant")
+    if classification in {"Insider transactions", "Board & governance", "Ownership & control disclosures", "Foreign issuer disclosures"}:
+        return ("P3", "Monitoring")
+    return ("P4", "Routine")
+
 def read_items(market, filename):
  path=DOCS/filename
  if not path.exists():
@@ -111,7 +120,9 @@ def read_items(market, filename):
   date=(node.findtext("pubDate") or "").strip()
   desc=(node.findtext("description") or "").strip()
   if not title or not link: continue
-  out.append({"market":market,"title":title,"link":link,"date":date,"desc":desc,"classification":classify(title, desc)})
+  classification=classify(title, desc)
+  priority,priority_label=priority_for(classification)
+  out.append({"market":market,"title":title,"link":link,"date":date,"desc":desc,"classification":classification,"priority":priority,"priority_label":priority_label})
  return out
 
 def date_key(item):
@@ -145,6 +156,8 @@ for item in unique:
  if item["date"]: lines.append(f'<pubDate>{escape(item["date"])}</pubDate>')
  lines.append(f'<category>{escape(item["market"])}</category>')
  lines.append(f'<classification>{escape(item["classification"])}</classification>')
+ lines.append(f'<priority>{escape(item["priority"])}</priority>')
+ lines.append(f'<priorityLabel>{escape(item["priority_label"])}</priorityLabel>')
  lines.append('</item>')
 lines.extend(['</channel></rss>'])
 OUT.write_text("\n".join(lines)+"\n",encoding="utf-8")
