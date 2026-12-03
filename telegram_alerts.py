@@ -20,7 +20,9 @@ for node in root.findall("./channel/item"):
     link=(node.findtext("link") or "").strip()
     date=(node.findtext("pubDate") or "").strip()
     classification=(node.findtext("classification") or "Regulatory & other").strip()
-    if title and link: items.append({"title":title,"link":link,"date":date,"classification":classification})
+    priority=(node.findtext("priority") or "P4").strip()
+    priority_label=(node.findtext("priorityLabel") or "Routine").strip()
+    if title and link: items.append({"title":title,"link":link,"date":date,"classification":classification,"priority":priority,"priority_label":priority_label})
 items=items[:1000]
 ids=[x["link"] for x in items]
 
@@ -36,11 +38,14 @@ except (OSError,json.JSONDecodeError,ValueError) as e:
     raise SystemExit(f"Alert state file is unreadable; stopping to prevent duplicate alerts: {e}")
 previous=set(prior)
 new=[x for x in items if x["link"] not in previous]
+# The feed is newest-first; stable sorting moves higher-impact tiers ahead of routine items.
+priority_rank={"P1":1,"P2":2,"P3":3,"P4":4}
+new.sort(key=lambda x: priority_rank.get(x["priority"], 4))
 # Limit each run, but do not mark undelivered items as sent; they remain eligible next cycle.
 batch=new[:15]
 delivered=[]
 for item in reversed(batch):
-    msg="📊 <b>Oracle Finance — New Filing</b>\n\n🏷 <b>Category:</b> "+html.escape(item["classification"])+"\n\n"+html.escape(item["title"])
+    msg="📊 <b>Oracle Finance — New Filing</b>\n\n🚦 <b>Priority:</b> "+html.escape(item["priority"]+" — "+item["priority_label"])+"\n🏷 <b>Category:</b> "+html.escape(item["classification"])+"\n\n"+html.escape(item["title"])
     if item["date"]: msg+="\n\n🗓 "+html.escape(item["date"])
     msg+="\n\n<a href='"+html.escape(item["link"],quote=True)+"'>View filing</a>"
     data=urllib.parse.urlencode({"chat_id":chat,"text":msg,"parse_mode":"HTML","disable_web_page_preview":"true"}).encode()
