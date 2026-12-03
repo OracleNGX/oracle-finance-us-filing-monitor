@@ -16,38 +16,48 @@ SOURCES=[
 ]
 OUT=DOCS/"oracle-global-filings.xml"
 
-# Rules are intentionally title/description based. CNINFO titles are commonly
-# Chinese-only, while NGX descriptions often use broad labels such as
-# "Corporate Actions". Keep the fallback when the available text is insufficient.
+# Rules use only source-feed titles and descriptions. Specific event patterns
+# take precedence over broad filing vocabulary to reduce false positives.
+# CNINFO titles are commonly Chinese-only; NGX descriptions may be broad labels.
+PRIORITY_RULES = [
+    ("Material developments", [
+        r"\b(share unlock|lock-up expiration|lockup expiration|unlocking of shares|shares becoming tradable)\b",
+        r"解除限售|限售股上市流通|股份解禁|股票解禁|解禁",
+    ]),
+]
+
 CLASSIFICATION_RULES = [
     ("Dividends & corporate actions", [
-        r"\b(dividend|cash dividend|distribution|bonus issue|share split|buyback|share repurchase|repurchase of shares|payment date|book closure|corporate actions?)\b",
+        r"\b(dividend|cash dividend|distribution|bonus issue|share split|buyback|share repurchase|repurchase of shares|payment date|book closure)\b",
         r"分红|派息|利润分配|现金分红|股息|送股|转增|除权除息|股权登记日|回购股份|股份回购|回购股票|回购",
     ]),
+    ("Mergers & acquisitions", [
+        r"\b(merger|acquisition|takeover|scheme of arrangement|business combination|asset purchase|disposal)\b",
+        r"重大资产重组|资产重组|重组报告书|并购|收购|购买资产|资产出售|吸收合并|合并",
+    ]),
     ("Capital raising & offers", [
-        r"\b(rights issue|public offer|private placement|prospectus|capital raise|fundraising|bond issuance|convertible bond|notes offering|coupon rate)\b",
+        r"\b(rights issue|public offer|private placement|prospectus|capital raise|fundraising|bond issuance|convertible bond|notes offering|coupon rate|completion of (the )?(series [0-9]+ )?offer|successful completion of (the )?(series [0-9]+ )?offer|series [0-9]+ offer)\b",
         r"配股|配售|公开发行|非公开发行|定向发行|定向增发|增发|募集资金|募资|可转换公司债券|可转债|公司债券|债券发行|债券|票面利率|发行股份",
     ]),
     ("Board & governance", [
         r"\b(appointment|resignation|director|board|chairman|company secretary|agm|egm|annual general meeting|extraordinary general meeting)\b",
         r"董事会|监事会|股东大会|股东会|董事|监事|高级管理人员|任职|聘任|选举|辞职|解聘|换届|股东会决议",
     ]),
-    ("Mergers & acquisitions", [
-        r"\b(merger|acquisition|takeover|scheme of arrangement|business combination|asset purchase|disposal)\b",
-        r"重大资产重组|资产重组|重组报告书|并购|收购|购买资产|资产出售|吸收合并|合并",
-    ]),
     ("Financial results", [
-        r"\b(financial results|audited|unaudited|quarterly results|annual results|earnings|revenue|profit|loss|annual report|interim report)\b",
+        r"\b(financial results|audited|unaudited|quarterly results|annual results|earnings|revenue|profit|loss|annual report|interim report|financial statements)\b",
         r"年度报告|年报|半年度报告|半年报|季度报告|季报|一季报|三季报|财务报告|财务报表|业绩预告|业绩快报|经营业绩",
     ]),
     ("Material developments", [
-        r"\b(material information|litigation|court|sanction|suspension|default|insolvency|share unlock|lock-up expiration|regulatory inquiry)\b",
-        r"诉讼|仲裁|法院|处罚|监管措施|问询函|关注函|立案调查|风险警示|暂停上市|终止上市|违约|破产|解禁|解除限售|限售股上市流通|担保|重大事项",
+        r"\b(material information|litigation|court|sanction|suspension|default|insolvency|regulatory inquiry|guarantee)\b",
+        r"诉讼|仲裁|法院|处罚|监管措施|问询函|关注函|立案调查|风险警示|暂停上市|终止上市|违约|破产|担保|重大事项",
     ]),
 ]
 
 def classify(title, description):
     text = (str(title or "") + " " + str(description or "")).lower()
+    for label, patterns in PRIORITY_RULES:
+        if any(re.search(pattern, text, re.I) for pattern in patterns):
+            return label
     for label, patterns in CLASSIFICATION_RULES:
         if any(re.search(pattern, text, re.I) for pattern in patterns):
             return label
