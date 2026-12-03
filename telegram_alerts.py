@@ -19,7 +19,8 @@ for node in root.findall("./channel/item"):
     title=(node.findtext("title") or "").strip()
     link=(node.findtext("link") or "").strip()
     date=(node.findtext("pubDate") or "").strip()
-    if title and link: items.append({"title":title,"link":link,"date":date})
+    classification=(node.findtext("classification") or "Regulatory & other").strip()
+    if title and link: items.append({"title":title,"link":link,"date":date,"classification":classification})
 items=items[:1000]
 ids=[x["link"] for x in items]
 
@@ -39,7 +40,7 @@ new=[x for x in items if x["link"] not in previous]
 batch=new[:15]
 delivered=[]
 for item in reversed(batch):
-    msg="📊 <b>Oracle Finance — New Filing</b>\n\n"+html.escape(item["title"])
+    msg="📊 <b>Oracle Finance — New Filing</b>\n\n🏷 <b>Category:</b> "+html.escape(item["classification"])+"\n\n"+html.escape(item["title"])
     if item["date"]: msg+="\n\n🗓 "+html.escape(item["date"])
     msg+="\n\n<a href='"+html.escape(item["link"],quote=True)+"'>View filing</a>"
     data=urllib.parse.urlencode({"chat_id":chat,"text":msg,"parse_mode":"HTML","disable_web_page_preview":"true"}).encode()
