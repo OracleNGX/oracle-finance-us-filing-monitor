@@ -5,6 +5,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 import html
+import re
 
 BASE=Path(__file__).resolve().parent
 DOCS=BASE/"docs"
@@ -14,6 +15,13 @@ SOURCES=[
  ("Nigeria / NGX","oracle-ngx-filings.xml"),
 ]
 OUT=DOCS/"oracle-global-filings.xml"
+
+def classify(title, description):
+ text = (str(title or '') + ' ' + str(description or '')).lower()
+ rules = [('Dividends & corporate actions', r'\\b(dividend|bonus issue|share split|buyback|share repurchase|payment date|book closure)\\b'), ('Capital raising & offers', r'\\b(rights issue|public offer|private placement|prospectus|capital raise)\\b'), ('Board & governance', r'\\b(appointment|resignation|director|board|chairman|company secretary|agm|egm)\\b'), ('Mergers & acquisitions', r'\\b(merger|acquisition|takeover|scheme of arrangement|disposal)\\b'), ('Financial results', r'\\b(financial results|audited|unaudited|quarterly results|annual results|earnings|revenue|profit|loss)\\b'), ('Material developments', r'\\b(material information|litigation|court|sanction|suspension|default|insolvency)\\b')]
+ for label, pattern in rules:
+  if re.search(pattern, text, re.I): return label
+ return 'Regulatory & other'
 
 def read_items(market, filename):
  path=DOCS/filename
@@ -31,7 +39,7 @@ def read_items(market, filename):
   date=(node.findtext("pubDate") or "").strip()
   desc=(node.findtext("description") or "").strip()
   if not title or not link: continue
-  out.append({"market":market,"title":title,"link":link,"date":date,"desc":desc})
+  out.append({"market":market,"title":title,"link":link,"date":date,"desc":desc,"classification":classify(title, desc)})
  return out
 
 def date_key(item):
@@ -64,6 +72,7 @@ for item in unique:
  lines.append(f'<description>{escape(item["desc"])}</description>')
  if item["date"]: lines.append(f'<pubDate>{escape(item["date"])}</pubDate>')
  lines.append(f'<category>{escape(item["market"])}</category>')
+ lines.append(f'<classification>{escape(item["classification"])}</classification>')
  lines.append('</item>')
 lines.extend(['</channel></rss>'])
 OUT.write_text("\n".join(lines)+"\n",encoding="utf-8")
