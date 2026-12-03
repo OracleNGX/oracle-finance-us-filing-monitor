@@ -13,8 +13,9 @@ DATA, DOCS = BASE / "data", BASE / "docs"
 STATE, FEED = DATA / "ngx_seen.json", DOCS / "oracle-ngx-filings.xml"
 API = "https://doclib.ngxgroup.com/_api/Web/Lists/GetByTitle('XFinancial_News')/items/"
 API_HOST = "doclib.ngxgroup.com"
-PAGE_SIZE = 100
-MAX_PAGES = 10
+# NGX's published page script requests 500 records; retain a hard ceiling for safe runs.
+PAGE_SIZE = 500
+MAX_PAGES = 20
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceNGXMonitor/3.0; +mailto:officialoraclefinance@gmail.com)",
     "Accept": "application/json;odata=verbose",
