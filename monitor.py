@@ -463,7 +463,15 @@ def main():
     write_rss_feed(fresh_items)
 
     if fresh_items:
-        send_email(fresh_items)
+        try:
+            send_email(fresh_items)
+        except Exception as exc:
+            # Email is a secondary delivery channel. A temporary SMTP failure
+            # must not prevent the updated RSS feed and state from being published.
+            print(
+                "WARNING: Email delivery failed; continuing with RSS publication. "
+                f"Error: {type(exc).__name__}: {exc}"
+            )
     else:
         print("No new matched filings found in this feed check.")
 
