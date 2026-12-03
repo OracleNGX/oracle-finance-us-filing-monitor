@@ -277,7 +277,7 @@ def load_existing_rss_items(issuers):
         link = str(entry.get("link", "") or "").strip()
         title = str(entry.get("title", "SEC filing") or "SEC filing").strip()
         title = re.sub(
-            r"^(?:Previously published\\s*\\|\\s*)+",
+            r"^(?:Previously published\s*\|\s*)+",
             "",
             title,
             flags=re.IGNORECASE,
@@ -287,7 +287,7 @@ def load_existing_rss_items(issuers):
         issuer = issuers.get(cik, {})
 
         # Recover metadata from older formatted titles where available.
-        prefix = re.match(r"^\\s*[^|]+\\|\\s*([^|]+)\\|\\s*(.*)$", title)
+        prefix = re.match(r"^\s*[^|]+\|\s*([^|]+)\|\s*(.*)$", title)
         form = ""
         if prefix:
             candidate_form = prefix.group(1).strip().upper()
