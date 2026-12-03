@@ -44,5 +44,5 @@ try:
 except Exception as e:
     add("FATAL ERROR", repr(e))
 
-Path("ngx-source-diagnostic-v2.txt").write_text("\n".join(out), encoding="utf-8")
+Path("ngx-source-diagnostic.txt").write_text("\n".join(out), encoding="utf-8")
 print("Expanded NGX source diagnostic completed.")
