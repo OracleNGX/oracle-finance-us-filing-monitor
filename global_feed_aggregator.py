@@ -66,6 +66,11 @@ def classify(title, description):
     )
     form = re.sub(r"\s+", "", form_match.group(1)).upper() if form_match else ""
 
+    # SEC ownership filings use numeric form labels in the pipe-delimited
+    # accession title (for example: TICKER | 4 | 4 - COMPANY).
+    numeric_form_match = re.search(r"\|\s*(3|4|5)\s*\|", raw_title)
+    numeric_form = numeric_form_match.group(1) if numeric_form_match else ""
+
     for label, patterns in PRIORITY_RULES:
         if any(re.search(pattern, text, re.I) for pattern in patterns):
             return label
@@ -78,6 +83,8 @@ def classify(title, description):
         return "Board & governance"
     if form == "8-K":
         return "Material developments"
+    if numeric_form in {"3", "4", "5"}:
+        return "Insider transactions"
 
     for label, patterns in CLASSIFICATION_RULES:
         if any(re.search(pattern, text, re.I) for pattern in patterns):
