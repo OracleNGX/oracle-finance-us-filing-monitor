@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Send Telegram alerts for newly added items in the unified Oracle Finance RSS."""
-import os, json, html, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import os, json, html, time, urllib.request, urllib.parse, urllib.error, xml.etree.ElementTree as ET
 from pathlib import Path
 
 BASE=Path(__file__).resolve().parent
@@ -27,6 +27,29 @@ for node in root.findall("./channel/item"):
 items=items[:1000]
 ids=[x["link"] for x in items]
 
+def send_telegram_message(data):
+    url="https://api.telegram.org/bot"+token+"/sendMessage"
+    retry_delays=(2,4,8)
+    for attempt in range(len(retry_delays)+1):
+        req=urllib.request.Request(url,data=data)
+        try:
+            with urllib.request.urlopen(req,timeout=30) as response:
+                result=json.loads(response.read().decode())
+            if not result.get("ok"):
+                raise RuntimeError("Telegram API rejected a message.")
+            return result
+        except urllib.error.HTTPError as e:
+            if e.code not in (429,500,502,503,504) or attempt==len(retry_delays):
+                raise
+            delay=retry_delays[attempt]
+            print(f"Telegram returned HTTP {e.code}; retrying in {delay}s (attempt {attempt+2}/4).")
+        except (urllib.error.URLError,TimeoutError,ConnectionError) as e:
+            if attempt==len(retry_delays):
+                raise
+            delay=retry_delays[attempt]
+            print(f"Telegram connection failed: {e}; retrying in {delay}s (attempt {attempt+2}/4).")
+        time.sleep(delay)
+
 if not STATE.exists():
     STATE.write_text(json.dumps(ids,indent=2)+"\n",encoding="utf-8")
     print(f"Baseline initialized with {len(ids)} feed items; no Telegram alert sent.")
@@ -52,10 +75,7 @@ for item in reversed(batch):
     if item["date"]: msg+="\n\n🗓 "+html.escape(item["date"])
     msg+="\n\n<a href='"+html.escape(item["link"],quote=True)+"'>View filing</a>"
     data=urllib.parse.urlencode({"chat_id":chat,"text":msg,"parse_mode":"HTML","disable_web_page_preview":"true"}).encode()
-    req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=data)
-    with urllib.request.urlopen(req,timeout=20) as response:
-        result=json.loads(response.read().decode())
-        if not result.get("ok"): raise RuntimeError("Telegram API rejected a message.")
+    send_telegram_message(data)
     delivered.append(item["link"])
     # Persist after each successful send, so a failure midway won't resend delivered items.
     updated=list(previous.union(delivered))
