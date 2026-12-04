@@ -3,7 +3,307 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Fri, 04 Dec 2026 07:55:02 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 08:55:47 +0000</lastBuildDate>
+<item>
+<title>[China] 301581 | 黄山谷捷 | 国元证券股份有限公司关于黄山谷捷股份有限公司2026年度持续督导定期现场检查报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707645.PDF</link>
+<description>黄山谷捷</description>
+<pubDate>Fri, 04 Dec 2026 08:38:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300398 | 飞凯材料 | 关于取得金融机构股票回购专项贷款承诺书的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707644.PDF</link>
+<description>飞凯材料</description>
+<pubDate>Fri, 04 Dec 2026 08:38:10 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301098 | 金埔园林 | 关于回购公司股份方案的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707549.PDF</link>
+<description>金埔园林</description>
+<pubDate>Fri, 04 Dec 2026 08:36:10 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301098 | 金埔园林 | 第五届董事会第四十三次会议决议公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707524.PDF</link>
+<description>金埔园林</description>
+<pubDate>Fri, 04 Dec 2026 08:36:10 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300594 | ST朗进 | 山东朗进科技股份有限公司关于公司副总经理辞职的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707675.PDF</link>
+<description>ST朗进</description>
+<pubDate>Fri, 04 Dec 2026 08:34:10 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300889 | 爱克股份 | 关于变更独立财务顾问主办人的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707674.PDF</link>
+<description>爱克股份</description>
+<pubDate>Fri, 04 Dec 2026 08:34:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300697 | 电工合金 | 关于预计触发转股价格向下修正条件的提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707632.PDF</link>
+<description>电工合金</description>
+<pubDate>Fri, 04 Dec 2026 08:28:08 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002926 | 华西证券 | 2024年面向专业投资者公开发行公司债券(第四期)2026年付息公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707598.PDF</link>
+<description>华西证券</description>
+<pubDate>Fri, 04 Dec 2026 08:26:08 +0000</pubDate>
+<category>China</category>
+<classification>Capital raising &amp; offers</classification>
+<priority>P2</priority>
+<priorityLabel>Significant</priorityLabel>
+</item>
+<item>
+<title>[China] 301569 | 联亚药业 | 关于获得药品注册证书的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707576.PDF</link>
+<description>联亚药业</description>
+<pubDate>Fri, 04 Dec 2026 08:20:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 301071 | 力量钻石 | 关于回购公司股份事项前十名股东和前十名无限售条件股东持股情况的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707575.PDF</link>
+<description>力量钻石</description>
+<pubDate>Fri, 04 Dec 2026 08:20:10 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301071 | 力量钻石 | 关于取得金融机构股票回购专项贷款承诺函的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707574.PDF</link>
+<description>力量钻石</description>
+<pubDate>Fri, 04 Dec 2026 08:20:10 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300393 | 中来股份 | 关于为控股子公司提供担保的进展公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707578.PDF</link>
+<description>中来股份</description>
+<pubDate>Fri, 04 Dec 2026 08:20:08 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301512 | 智信精密 | 关于董事会延期换届的提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707577.PDF</link>
+<description>智信精密</description>
+<pubDate>Fri, 04 Dec 2026 08:20:08 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 301071 | 力量钻石 | 回购报告书</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707573.PDF</link>
+<description>力量钻石</description>
+<pubDate>Fri, 04 Dec 2026 08:20:08 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301056 | 森赫股份 | 关于更换持续督导保荐代表人的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707551.PDF</link>
+<description>森赫股份</description>
+<pubDate>Fri, 04 Dec 2026 08:16:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 上海荣正企业咨询服务（集团）股份有限公司关于公司2024年限制性股票激励计划作废部分限制性股票、调整授予价格及第一个归属期归属条件成就相关事项之独立财务顾问报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707371.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:26 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 广东精诚粤衡律师事务所关于公司作废2024年部分第二类限制性股票、调整2024年限制性股票激励计划授予价格、2024年限制性股票激励计划第一个归属期归属条件成就的法律意见书</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707370.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:26 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 珠海光库科技股份有限公司董事会薪酬与考核委员会关于2024 年限制性股票激励计划相关事项的核查意见</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707369.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:26 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 关于调整2024年限制性股票激励计划授予价格的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707368.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:26 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 关于作废部分第二类限制性股票的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707367.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:25 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 关于2024年限制性股票激励计划第一个归属期归属条件成就的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707366.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:25 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300620 | 光库科技 | 第四届董事会第三十三次会议决议公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707365.PDF</link>
+<description>光库科技</description>
+<pubDate>Fri, 04 Dec 2026 08:14:25 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 301017 | 漱玉平民 | 关于为全资子公司开展融资租赁业务提供担保的进展公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707550.PDF</link>
+<description>漱玉平民</description>
+<pubDate>Fri, 04 Dec 2026 08:14:10 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301017 | 漱玉平民 | 关于持股5%以上股东部分股份解除质押的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707523.PDF</link>
+<description>漱玉平民</description>
+<pubDate>Fri, 04 Dec 2026 08:14:08 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 301017 | 漱玉平民 | 关于控股股东、实际控制人部分股份质押的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707522.PDF</link>
+<description>漱玉平民</description>
+<pubDate>Fri, 04 Dec 2026 08:14:08 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300862 | 蓝盾光电 | 安徽蓝盾光电子股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）（申报稿）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707530.PDF</link>
+<description>蓝盾光电</description>
+<pubDate>Fri, 04 Dec 2026 08:10:10 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300862 | 蓝盾光电 | 关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）修订说明的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707529.PDF</link>
+<description>蓝盾光电</description>
+<pubDate>Fri, 04 Dec 2026 08:10:10 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300862 | 蓝盾光电 | 华泰联合证券有限责任公司关于安徽蓝盾光电子股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之独立财务顾问报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707526.PDF</link>
+<description>蓝盾光电</description>
+<pubDate>Fri, 04 Dec 2026 08:10:10 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300862 | 蓝盾光电 | 关于发行股份购买资产并募集配套资金申请文件获得深圳证券交易所受理的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707525.PDF</link>
+<description>蓝盾光电</description>
+<pubDate>Fri, 04 Dec 2026 08:10:10 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300862 | 蓝盾光电 | 安徽蓝盾光电子股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（草案）摘要（修订稿）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707528.PDF</link>
+<description>蓝盾光电</description>
+<pubDate>Fri, 04 Dec 2026 08:10:08 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
 <item>
 <title>[China] 301639 | 优邦科技 | 申万宏源证券承销保荐有限责任公司关于公司首次公开发行股票并在创业板上市的上市保荐书（更正后）</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225707292.PDF</link>
@@ -285,7 +585,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | SCHEDULE 13D/A - StepStone Group Inc. (0001796022) (Subject)</title>
+<title>[US] STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | STEP | 13D/A | SCHEDULE 13D/A - StepStone Group Inc. (0001796022) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1796022/000119312526487533/0001193125-26-487533-index.htm</link>
 <description>Issuer: StepStone Group Inc.. Listing: STEP / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 04 Dec 2026 02:18:34 +0000</pubDate>
@@ -305,7 +605,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | 4/A - Better Home &amp; Finance Holding Co (0001835856) (Issuer)</title>
+<title>[US] BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | BETRW | 4/A | 4/A - Better Home &amp; Finance Holding Co (0001835856) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1835856/000129760226000041/0001297602-26-000041-index.htm</link>
 <description>Issuer: Better Home &amp; Finance Holding Co. Listing: BETRW / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Fri, 04 Dec 2026 02:17:20 +0000</pubDate>
@@ -575,7 +875,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SCHEDULE 13D/A - Superplanet, Inc. (0001621672) (Subject)</title>
+<title>[US] SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SLE | 13D/A | SCHEDULE 13D/A - Superplanet, Inc. (0001621672) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1621672/000143774926038847/0001437749-26-038847-index.htm</link>
 <description>Issuer: Super League Enterprise, Inc.. Listing: SLE / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 03 Dec 2026 22:18:17 +0000</pubDate>
@@ -2475,7 +2775,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | SCHEDULE 13D/A - ImmunityBio, Inc. (0001326110) (Subject)</title>
+<title>[US] IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | IBRX | 13D/A | SCHEDULE 13D/A - ImmunityBio, Inc. (0001326110) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1326110/000119312526485721/0001193125-26-485721-index.htm</link>
 <description>Issuer: ImmunityBio, Inc.. Listing: IBRX / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 03 Dec 2026 02:33:12 +0000</pubDate>
@@ -2495,7 +2795,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | SCHEDULE 13D/A - Centuri Holdings, Inc. (0001981599) (Subject)</title>
+<title>[US] CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | CTRI | 13D/A | SCHEDULE 13D/A - Centuri Holdings, Inc. (0001981599) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1981599/000153949726003146/0001539497-26-003146-index.htm</link>
 <description>Issuer: Centuri Holdings, Inc.. Listing: CTRI / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 03 Dec 2026 02:31:00 +0000</pubDate>
@@ -2525,7 +2825,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | SCHEDULE 13D/A - SOUTHEAST AIRPORT GROUP (0001123452) (Subject)</title>
+<title>[US] ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | ASR | 13D/A | SCHEDULE 13D/A - SOUTHEAST AIRPORT GROUP (0001123452) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1123452/000114036126046708/0001140361-26-046708-index.htm</link>
 <description>Issuer: SOUTHEAST AIRPORT GROUP. Listing: ASR / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 03 Dec 2026 02:29:24 +0000</pubDate>
@@ -2875,7 +3175,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | SCHEDULE 13G/A - iShares Staked Ethereum Trust ETF (0002099103) (Subject)</title>
+<title>[US] ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | ETHB | 13G/A | SCHEDULE 13G/A - iShares Staked Ethereum Trust ETF (0002099103) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2099103/000205211326001203/0002052113-26-001203-index.htm</link>
 <description>Issuer: iShares Staked Ethereum Trust ETF. Listing: ETHB / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Wed, 02 Dec 2026 23:30:45 +0000</pubDate>
@@ -3445,14 +3745,14 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] 4 | 4 | 25-NSE - PERMIAN BASIN ROYALTY TRUST (0000319654) (Subject)</title>
+<title>[US] 4 | 25-NSE - PERMIAN BASIN ROYALTY TRUST (0000319654) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/319654/000087666126000983/0000876661-26-000983-index.htm</link>
 <description>Issuer: SEC-mapped issuer. Filing type: SEC Form 4.</description>
 <pubDate>Wed, 02 Dec 2026 15:32:21 +0000</pubDate>
 <category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
 </item>
 <item>
 <title>[Nigeria / NGX] DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE (DANGREF) | DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - DIVIDEND ANNOUNCEMENT</title>
@@ -4445,7 +4745,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | SCHEDULE 13D/A - BLACKBAUD INC (0001280058) (Subject)</title>
+<title>[US] BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | BLKB | 13D/A | SCHEDULE 13D/A - BLACKBAUD INC (0001280058) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1280058/000090514826005195/0000905148-26-005195-index.htm</link>
 <description>Issuer: BLACKBAUD INC. Listing: BLKB / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 02 Dec 2026 02:52:38 +0000</pubDate>
@@ -4515,7 +4815,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | 3/A - Quantum Space, Inc. (0002145371) (Issuer)</title>
+<title>[US] QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | QSPC-WT | 3/A | 3/A - Quantum Space, Inc. (0002145371) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2145371/000121390026125660/0001213900-26-125660-index.htm</link>
 <description>Issuer: Quantum Space, Inc.. Listing: QSPC-WT / NYSE. Filing type: SEC Form 3/A.</description>
 <pubDate>Wed, 02 Dec 2026 02:44:42 +0000</pubDate>
@@ -4575,7 +4875,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | SCHEDULE 13D/A - Tempest Therapeutics, Inc. (0001544227) (Subject)</title>
+<title>[US] TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | TPST | 13D/A | SCHEDULE 13D/A - Tempest Therapeutics, Inc. (0001544227) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1544227/000121390026125648/0001213900-26-125648-index.htm</link>
 <description>Issuer: Tempest Therapeutics, Inc.. Listing: TPST / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 02 Dec 2026 02:26:33 +0000</pubDate>
@@ -4585,7 +4885,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | SCHEDULE 13D/A - Avenzo Therapeutics, Inc. (0001739410) (Subject)</title>
+<title>[US] RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | RLYB | 13D/A | SCHEDULE 13D/A - Avenzo Therapeutics, Inc. (0001739410) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1739410/000101297526001132/0001012975-26-001132-index.htm</link>
 <description>Issuer: Avenzo Therapeutics, Inc.. Listing: RLYB / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 02 Dec 2026 02:08:39 +0000</pubDate>
@@ -4595,7 +4895,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | SCHEDULE 13D/A - MEXICO FUND INC (0000065433) (Subject)</title>
+<title>[US] MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | MXF | 13D/A | SCHEDULE 13D/A - MEXICO FUND INC (0000065433) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/65433/000106299326006365/0001062993-26-006365-index.htm</link>
 <description>Issuer: MEXICO FUND INC. Listing: MXF / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 02 Dec 2026 02:08:07 +0000</pubDate>
@@ -4785,7 +5085,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | 4/A - CEMEX SAB DE CV (0001076378) (Issuer)</title>
+<title>[US] CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | CX | 4/A | 4/A - CEMEX SAB DE CV (0001076378) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1076378/000201830726000007/0002018307-26-000007-index.htm</link>
 <description>Issuer: CEMEX SAB DE CV. Listing: CX / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 02 Dec 2026 00:04:49 +0000</pubDate>
@@ -4955,7 +5255,7 @@
 <priorityLabel>Significant</priorityLabel>
 </item>
 <item>
-<title>[US] ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | SCHEDULE 13D/A - ZeroStack Corp. (0001790169) (Subject)</title>
+<title>[US] ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | ZSTK | 13D/A | SCHEDULE 13D/A - ZeroStack Corp. (0001790169) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1790169/000091228226001590/0000912282-26-001590-index.htm</link>
 <description>Issuer: ZeroStack Corp.. Listing: ZSTK / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Tue, 01 Dec 2026 23:51:33 +0000</pubDate>
@@ -5075,7 +5375,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SCHEDULE 13D/A - Seer, Inc. (0001726445) (Subject)</title>
+<title>[US] SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SEER | 13D/A | SCHEDULE 13D/A - Seer, Inc. (0001726445) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1726445/000092189526003273/0000921895-26-003273-index.htm</link>
 <description>Issuer: Seer, Inc.. Listing: SEER / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Tue, 01 Dec 2026 22:25:06 +0000</pubDate>
@@ -6615,7 +6915,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | 4/A - Loop Industries, Inc. (0001504678) (Issuer)</title>
+<title>[US] LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | LOOP | 4/A | 4/A - Loop Industries, Inc. (0001504678) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1504678/000173354726000006/0001733547-26-000006-index.htm</link>
 <description>Issuer: Loop Industries, Inc.. Listing: LOOP / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Tue, 01 Dec 2026 02:55:04 +0000</pubDate>
@@ -7935,7 +8235,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | S-1/A - GeoVax Labs, Inc. (0000832489) (Filer)</title>
+<title>[US] GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | GOVX | S-1/A | S-1/A - GeoVax Labs, Inc. (0000832489) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/832489/000118518526005677/0001185185-26-005677-index.htm</link>
 <description>Issuer: GeoVax Labs, Inc.. Listing: GOVX / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Mon, 30 Nov 2026 13:14:14 +0000</pubDate>
@@ -8385,7 +8685,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | SCHEDULE 13D/A - CytoMed Therapeutics Ltd (0001873093) (Subject)</title>
+<title>[US] GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | GDTC | 13D/A | SCHEDULE 13D/A - CytoMed Therapeutics Ltd (0001873093) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1873093/000149315226054568/0001493152-26-054568-index.htm</link>
 <description>Issuer: CytoMed Therapeutics Ltd. Listing: GDTC / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 30 Nov 2026 12:00:26 +0000</pubDate>
@@ -9415,307 +9715,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[China] 300352 | ST信源 | 2026年第三次临时股东会决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695834.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:58:09 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 300138 | 晨光生物 | 关于收购子公司少数股东股权并完成工商变更登记的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695815.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:56:11 +0000</pubDate>
-<category>China</category>
-<classification>Mergers &amp; acquisitions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300138 | 晨光生物 | 关于持股5%以上股东部分股份质押延期的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695814.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:56:09 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300979 | 华利集团 | 关于对外投资的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695830.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:54:47 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 301058 | 中粮科工 | 第三届董事会第十七次会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695827.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:54:43 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 301058 | 中粮科工 | 关于全资子公司签订《国有土地上房屋征收补偿安置协议书》的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695826.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:54:43 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 301487 | 盟固利 | 关于调整募集资金投资项目拟投入募集资金金额的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695825.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 08:54:40 +0000</pubDate>
-<category>China</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 300221 | 银禧科技 | 关于回购股份事项前十名股东和前十名无限售条件股东持股情况的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695450.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:56:11 +0000</pubDate>
-<category>China</category>
-<classification>Dividends &amp; corporate actions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300848 | 美瑞新材 | 关于使用部分闲置自有资金购买理财产品的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695425.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:54:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300848 | 美瑞新材 | 关于使用部分闲置募集资金进行现金管理的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695426.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:54:10 +0000</pubDate>
-<category>China</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 300622 | 博士眼镜 | 关于证券事务代表辞职的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695423.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:50:11 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 300969 | 恒帅股份 | 关于使用部分闲置募集资金进行现金管理到期赎回的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695344.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:48:09 +0000</pubDate>
-<category>China</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 301211 | 亨迪药业 | 关于硫酸阿托品注射液获得药品注册证书的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695332.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:46:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300683 | 海特生物 | 关于参股公司中眸医疗签署ZM-02眼用注射液项目授权许可协议的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695330.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:46:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300966 | 共同药业 | 关于共同转债预计触发转股价格向下修正条件的提示性公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695331.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:46:10 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 301486 | 致尚科技 | 关于公司完成工商变更登记的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695343.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:44:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 301126 | 达嘉维康 | 关于对外担保的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695325.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:44:11 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300183 | 东软载波 | 关于完成工商变更登记、换发营业执照的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695326.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:44:10 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300753 | 爱朋医疗 | 关于补缴税款的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695328.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:42:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300498 | 温氏股份 | 关于控股子公司收到全国中小企业股份转让系统同意挂牌函的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695327.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:42:11 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300975 | 商络电子 | 关于公司担保情况的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695323.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:42:11 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300429 | 强力新材 | 关于为全资子公司提供担保的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695329.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:42:09 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300210 | 森远股份 | 关于控股股东部分股份解除质押的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695324.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 07:42:09 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 000952 | 广济药业 | 关于取得维生素B6注射液药品注册证书的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695291.pdf</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 03:49:41 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 002527 | 新时达 | 关于收到《刑事裁定书》的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695285.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 03:40:23 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 002184 | 海得控制 | 关于放弃参股子公司优先认购权暨关联交易的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695283.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 03:36:39 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 002184 | 海得控制 | 关于召开2026年第一次临时股东会的通知</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695282.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 03:36:39 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 002184 | 海得控制 | 第九届董事会第三次临时会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695281.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 03:36:39 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 300352 | ST信源 | 关于公司控股子公司涉及诉讼事项的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695266.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 00:00:51 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 001314 | 亿道信息 | 国泰海通证券股份有限公司关于深圳市亿道信息股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易之独立财务顾问报告（上会稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225695261.PDF</link>
-<description></description>
-<pubDate>Sun, 29 Nov 2026 23:50:41 +0000</pubDate>
-<category>China</category>
-<classification>Mergers &amp; acquisitions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | SCHEDULE 13D/A - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Subject)</title>
+<title>[US] CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | CMP | 13D/A | SCHEDULE 13D/A - COMPASS MINERALS INTERNATIONAL INC (0001227654) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1227654/000119312526480531/0001193125-26-480531-index.htm</link>
 <description>Issuer: COMPASS MINERALS INTERNATIONAL INC. Listing: CMP / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Sat, 28 Nov 2026 02:58:24 +0000</pubDate>
@@ -9815,7 +9815,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | SCHEDULE 13D/A - Xerox Holdings Corp (0001770450) (Subject)</title>
+<title>[US] XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | XRXDW | 13D/A | SCHEDULE 13D/A - Xerox Holdings Corp (0001770450) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1770450/000149315226054525/0001493152-26-054525-index.htm</link>
 <description>Issuer: Xerox Holdings Corp. Listing: XRXDW / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Sat, 28 Nov 2026 01:59:56 +0000</pubDate>
