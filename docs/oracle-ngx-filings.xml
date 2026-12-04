@@ -3,7 +3,13 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Fri, 04 Dec 2026 16:31:04 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 17:31:21 +0000</lastBuildDate>
+<item>
+<title>AXA Mansard Insurance Plc (MANSARD) | AXA MANSARD INSURANCE PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf</link>
+<description>EarningForcast | ISIN: NGGTASSURE05</description>
+<pubDate>Fri, 04 Dec 2026 16:40:04 +0000</pubDate>
+</item>
 <item>
 <title>SOVEREIGN TRUST INSURANCE PLC (SOVRENINS) | SOVEREIGN TRUST INSURANCE PLC EARNINGFORCAST</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf</link>
@@ -2997,11 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insider-_Modupe_Kadri.pdf</link>
 <description>DirectorsDealings | ISIN: NGMTNN000002</description>
 <pubDate>Tue, 16 Jun 2026 22:25:06 +0000</pubDate>
-</item>
-<item>
-<title>ZENITH BANK PLC (ZENITHBANK) | ZENITH BANK PLC DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Directors_Share_Trading_Mr_Kennedy_Okwudili_June16.pdf</link>
-<description>DirectorsDealings | ISIN: NGZENITHBNK9</description>
-<pubDate>Tue, 16 Jun 2026 21:05:06 +0000</pubDate>
 </item>
 </channel></rss>
