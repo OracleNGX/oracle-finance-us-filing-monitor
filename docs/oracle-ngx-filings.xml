@@ -3,7 +3,19 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Fri, 04 Dec 2026 15:21:33 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 16:31:04 +0000</lastBuildDate>
+<item>
+<title>SOVEREIGN TRUST INSURANCE PLC (SOVRENINS) | SOVEREIGN TRUST INSURANCE PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORECAST_FOR_THE_Q4_2026.pdf</link>
+<description>EarningForcast | ISIN: NGSOVRENINS5</description>
+<pubDate>Fri, 04 Dec 2026 15:40:10 +0000</pubDate>
+</item>
+<item>
+<title>SOVEREIGN TRUST INSURANCE PLC (SOVRENINS) | SOVEREIGN TRUST INSURANCE PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/158_PROFIT_FORCAST_FOR_THE_Q3_2026.pdf</link>
+<description>EarningForcast | ISIN: NGSOVRENINS5</description>
+<pubDate>Fri, 04 Dec 2026 15:40:06 +0000</pubDate>
+</item>
 <item>
 <title>AVA CAPITAL PLC (AVACAP) | AVA CAPITAL PLC DIRECTORSDEALINGS</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/261_Insider_Share_Dealing_-_Omojaro_Oluwasegun_Yinka.pdf</link>
@@ -2991,17 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Directors_Share_Trading_Mr_Kennedy_Okwudili_June16.pdf</link>
 <description>DirectorsDealings | ISIN: NGZENITHBNK9</description>
 <pubDate>Tue, 16 Jun 2026 21:05:06 +0000</pubDate>
-</item>
-<item>
-<title>UAC OF NIGERIA PLC. (UACN) | UAC OF NIGERIA PLC. DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/173_Share_Dealing_-_Dalio.pdf</link>
-<description>DirectorsDealings | ISIN: NGUACN000006</description>
-<pubDate>Tue, 16 Jun 2026 18:20:02 +0000</pubDate>
-</item>
-<item>
-<title>FIRST HOLDCO PLC (FIRSTHOLDCO) | FIRST HOLDCO PLC DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/65_Notification_of_Insider_Dealing_-_Anil_Dua_-_June_16_2026.pdf</link>
-<description>DirectorsDealings | ISIN: NGFBNH000009</description>
-<pubDate>Tue, 16 Jun 2026 17:45:02 +0000</pubDate>
 </item>
 </channel></rss>
