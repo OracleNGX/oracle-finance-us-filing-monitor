@@ -3,7 +3,7 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Fri, 04 Dec 2026 14:05:12 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 15:14:42 +0000</lastBuildDate>
 <item>
 <title>[US] PECEW | 8-K | 8-K - Peace Acquisition Corp. (0002088626) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2088626/000149315226055344/0001493152-26-055344-index.htm</link>
@@ -85,6 +85,56 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
+<title>[China] 300682 | 朗新科技 | 2026年度限制性股票激励计划实施考核管理办法</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710301.pdf</link>
+<description>朗新科技</description>
+<pubDate>Fri, 04 Dec 2026 13:53:51 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300682 | 朗新科技 | 北京市君合律师事务所关于朗新科技集团股份有限公司2026年限制性股票激励计划（草案）的法律意见书</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710300.pdf</link>
+<description>朗新科技</description>
+<pubDate>Fri, 04 Dec 2026 13:53:51 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300682 | 朗新科技 | 朗新科技2026年度限制性股票激励计划（草案）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710299.pdf</link>
+<description>朗新科技</description>
+<pubDate>Fri, 04 Dec 2026 13:53:51 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300682 | 朗新科技 | 朗新科技2026年度限制性股票激励计划（草案）摘要</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710298.pdf</link>
+<description>朗新科技</description>
+<pubDate>Fri, 04 Dec 2026 13:53:51 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300682 | 朗新科技 | 上海荣正企业咨询服务（集团）股份有限公司关于朗新科技集团股份有限公司2026年度限制性股票激励计划（草案）之独立财务顾问报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710297.pdf</link>
+<description>朗新科技</description>
+<pubDate>Fri, 04 Dec 2026 13:53:51 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
 <title>[US] MOLN | 6-K | 6-K - MOLECULAR PARTNERS AG (0001745114) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1745114/000117184326007903/0001171843-26-007903-index.htm</link>
 <description>Issuer: MOLECULAR PARTNERS AG. Listing: MOLN / NASDAQ. Filing type: SEC Form 6-K.</description>
@@ -127,7 +177,7 @@
 <item>
 <title>[China] 300147 | *ST香雪 | 关于公司召开第一次债权人会议的提示性公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710184.PDF</link>
-<description>*ST香雪</description>
+<description></description>
 <pubDate>Fri, 04 Dec 2026 12:46:10 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -137,7 +187,7 @@
 <item>
 <title>[China] 300147 | *ST香雪 | 广州市香雪制药股份有限公司重整计划（草案）之经营方案</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710183.PDF</link>
-<description>*ST香雪</description>
+<description></description>
 <pubDate>Fri, 04 Dec 2026 12:46:08 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -147,7 +197,7 @@
 <item>
 <title>[China] 300147 | *ST香雪 | 广州市香雪制药股份有限公司重整计划（草案）</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710182.PDF</link>
-<description>*ST香雪</description>
+<description></description>
 <pubDate>Fri, 04 Dec 2026 12:46:08 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -177,7 +227,7 @@
 <item>
 <title>[China] 301062 | 上海艾录 | 第五届董事会第七次会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710145.PDF</link>
-<description>上海艾录</description>
+<description></description>
 <pubDate>Fri, 04 Dec 2026 12:32:10 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -187,7 +237,7 @@
 <item>
 <title>[China] 301062 | 上海艾录 | 关于购买股权资产暨签署《投资协议》的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-04/1225710144.PDF</link>
-<description>上海艾录</description>
+<description></description>
 <pubDate>Fri, 04 Dec 2026 12:32:10 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -9845,16 +9895,6 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[China] 300044 | *ST赛为 | 关于股票交易严重异常波动暨退市风险的提示性公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-11-30/1225697899.PDF</link>
-<description></description>
-<pubDate>Mon, 30 Nov 2026 12:10:09 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
 <title>[US] HON | 8-K | 8-K - HONEYWELL INTERNATIONAL INC (0000773840) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm</link>
 <description>Issuer: HONEYWELL INTERNATIONAL INC. Listing: HON / NASDAQ. Filing type: SEC Form 8-K.</description>
@@ -9963,45 +10003,5 @@
 <classification>Material developments</classification>
 <priority>P1</priority>
 <priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] RAYA | 6-K | 6-K - Erayak Power Solution Group Inc. (0001825875) (Filer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1825875/000118518526005672/0001185185-26-005672-index.htm</link>
-<description>Issuer: Erayak Power Solution Group Inc.. Listing: RAYA / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 30 Nov 2026 12:00:36 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] GDTC | 4 | 4 - CytoMed Therapeutics Ltd (0001873093) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1873093/000149315226054569/0001493152-26-054569-index.htm</link>
-<description>Issuer: CytoMed Therapeutics Ltd. Listing: GDTC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Mon, 30 Nov 2026 12:00:29 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BANL | 6-K | 6-K - CBL International Ltd (0001914805) (Filer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1914805/000149315226054570/0001493152-26-054570-index.htm</link>
-<description>Issuer: CBL International Ltd. Listing: BANL / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 30 Nov 2026 12:00:27 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] OKYO | 6-K | 6-K - OKYO Pharma Ltd (0001849296) (Filer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1849296/000149315226054571/0001493152-26-054571-index.htm</link>
-<description>Issuer: OKYO Pharma Ltd. Listing: OKYO / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 30 Nov 2026 12:00:27 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
 </item>
 </channel></rss>
