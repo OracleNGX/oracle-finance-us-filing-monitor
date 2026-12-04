@@ -3,7 +3,13 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Fri, 04 Dec 2026 18:28:14 +0000</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 19:41:45 +0000</lastBuildDate>
+<item>
+<title>ZENITH BANK PLC (ZENITHBANK) | ZENITH BANK PLC DIRECTORSDEALINGS</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/198_ZBPLC_Share_Dealing_ZSPF_Dec_4_2026.pdf</link>
+<description>DirectorsDealings | ISIN: NGZENITHBNK9</description>
+<pubDate>Fri, 04 Dec 2026 18:45:04 +0000</pubDate>
+</item>
 <item>
 <title>AXA Mansard Insurance Plc (MANSARD) | AXA MANSARD INSURANCE PLC EARNINGFORCAST</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf</link>
@@ -2997,11 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insider-_Anthony_Aigbe.pdf</link>
 <description>DirectorsDealings | ISIN: NGMTNN000002</description>
 <pubDate>Tue, 16 Jun 2026 22:30:05 +0000</pubDate>
-</item>
-<item>
-<title>MTN Nigeria Communications Plc (MTNN) | MTN NIGERIA COMMUNICATIONS PLC DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/215_Notification_of_Share_Dealing_by_Insider-_Modupe_Kadri.pdf</link>
-<description>DirectorsDealings | ISIN: NGMTNN000002</description>
-<pubDate>Tue, 16 Jun 2026 22:25:06 +0000</pubDate>
 </item>
 </channel></rss>
