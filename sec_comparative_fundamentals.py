@@ -73,7 +73,7 @@ def duration_pair(records, form):
 def instant_pair(records, form):
     eligible = []
     for r in records:
-        if r.get("form") not in ("10-Q", "10-K") or r.get("val") is None or not r.get("filed"):
+        if r.get("form") != form or r.get("val") is None or not r.get("filed"):
             continue
         end = parse_day(r.get("end"))
         if end and not r.get("start"):
