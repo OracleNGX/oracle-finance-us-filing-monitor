@@ -9,7 +9,7 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -19,9 +19,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install discovery dependencies
-        run: pip install "requests>=2.31,<3" "beautifulsoup4>=4.12,<5"
-      - name: Discover official NGX listed-company universe
+      - name: Install PDF discovery dependencies
+        run: pip install "requests>=2.31,<3" "pdfplumber>=0.11,<1"
+      - name: Discover official NGX listed-equities register
         run: python ngx_issuer_universe.py
       - name: Send discovery result to Financial Intelligence bot
         env:
@@ -29,7 +29,7 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: |
           python - <<'PY'
-          import os, urllib.parse, urllib.request
+          import os, urllib.parse, urllib.request, json
           from pathlib import Path
           text = Path("docs/weekly/ngx-issuer-universe-discovery.md").read_text(encoding="utf-8")
           token = "".join(os.environ.get("TELEGRAM_BOT_TOKEN", "").split())
@@ -39,7 +39,6 @@ jobs:
           payload = urllib.parse.urlencode({"chat_id": chat, "text": text[:3900], "disable_web_page_preview": "true"}).encode()
           request = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=payload)
           with urllib.request.urlopen(request, timeout=30) as response:
-              import json
               result = json.loads(response.read().decode())
           if not result.get("ok"):
               raise SystemExit("Telegram rejected the issuer-universe discovery report.")
