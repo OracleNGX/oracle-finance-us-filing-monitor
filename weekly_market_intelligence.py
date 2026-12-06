@@ -52,7 +52,7 @@ def load_items():
     return items
 
 def clip(value, limit):
-    value = re.sub(r"\\s+", " ", value).strip()
+    value = re.sub(r"\s+", " ", value).strip()
     return value if len(value) <= limit else value[:limit-1].rstrip() + "…"
 
 def event_dates(item, now, end):
@@ -147,7 +147,7 @@ def send_telegram(text):
     if not token or not chat:
         raise SystemExit("Telegram secrets are missing.")
     # Convert Markdown links to visible URLs; Telegram sends this as plain text.
-    text = re.sub(r"\\[([^\\]]+)\\]\\((https?://[^)]+)\\)", r"\\1 — \\2", text)
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"\1 — \2", text)
     text = text.replace("**", "").replace("## ", "").replace("# ", "")
     # Telegram message limit is 4096 characters; split on line boundaries.
     chunks, current = [], ""
