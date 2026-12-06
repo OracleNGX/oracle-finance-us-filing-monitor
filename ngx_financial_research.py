@@ -9,6 +9,7 @@ from datetime import datetime
 from zoneinfo import ZoneInfo
 from urllib.parse import urlparse
 import html, json, os, re, time, urllib.request, urllib.error
+from email.utils import parsedate_to_datetime
 import xml.etree.ElementTree as ET
 from pypdf import PdfReader
 
@@ -79,18 +80,36 @@ def main():
         if not re.search(r"financial statement|financial statements|annual report|interim report", title + " " + desc, re.I):
             continue
         candidates.append((title, desc, link, clean(node.findtext("pubDate"))))
+    latest = {}
+    for record in candidates:
+        title, desc, link, pubdate = record
+        prefix = clean(title.split("|", 1)[0])
+        match = re.search(r"\\(([A-Z0-9.&-]{2,20})\\)", prefix)
+        issuer = match.group(1).upper() if match else re.sub(r"[^A-Z0-9]+", "", prefix.upper())
+        try:
+            published = parsedate_to_datetime(pubdate)
+            if published.tzinfo is None:
+                published = published.replace(tzinfo=ZoneInfo("UTC"))
+        except Exception:
+            published = datetime.min.replace(tzinfo=ZoneInfo("UTC"))
+        previous = latest.get(issuer)
+        if previous is None or published > previous[0]:
+            latest[issuer] = (published, record)
+    selected = [x[1] for x in sorted(latest.values(), key=lambda x: x[0], reverse=True)[:MAX_REPORTS]]
     lines = [
         "# ORACLE FINANCE | NGX FINANCIAL STATEMENT RESEARCH",
         f"Generated: {datetime.now(LAGOS).strftime('%d %b %Y, %H:%M WAT')}",
         "",
         "## Scope and evidence standard",
-        "This first-stage engine retrieves PDF financial statements from the official NGX document library and extracts exact source lines for key financial-statement items. Each excerpt remains linked to its original document.",
+        "This engine selects the newest financial-statement filing per issuer from the current NGX feed, then extracts key statement lines from official NGX PDFs.",
+        "",
+        f"Eligible feed documents: {len(candidates)}; distinct issuers: {len(latest)}; selected latest issuer filings: {len(selected)} (maximum {MAX_REPORTS}).",
         "",
         "**No automated growth rates are published in this phase.** NGX PDFs can present multiple periods, cumulative and standalone quarters, currencies and scales in the same table. A number is not comparable until the column heading, reporting duration, currency and unit are confirmed.",
         ""
     ]
     processed = 0
-    for title, desc, link, pubdate in candidates[:MAX_REPORTS]:
+    for title, desc, link, pubdate in selected:
         lines += [f"## {title}", f"NGX feed date: {pubdate or 'not stated'}", f"Disclosure type: {desc or 'not stated'}", f"Original NGX document: {link}", ""]
         try:
             data = get_pdf(link)
@@ -124,14 +143,16 @@ def main():
         "",
         "## Controls and limitations",
         "- Only HTTPS PDF links on doclib.ngxgroup.com under /Financial_NewsDocs/ are accepted.",
-        "- Maximum 8 documents per run; maximum 18 MB and 60 pages inspected per document.",
+        "- The newest dated financial-statement PDF per issuer is selected from the current feed; maximum 8 issuers per run.",
+        "- A Q2 filing may contain both interim-quarter and year-to-date figures. The engine does not infer or calculate quarter-only values from cumulative figures.",
+        "- Maximum 18 MB and 60 pages inspected per document.",
         "- Extracted lines retain PDF page numbers. PDFs over 60 pages are explicitly flagged as incomplete.",
         "- Text extraction may omit table layout, scanned pages, column headings or footnotes; page-level visual verification remains mandatory.",
         "- No currency conversion, period inference, unit inference, growth calculation or investment conclusion is made.",
         "- No figure may be published as a comparative metric until reporting period, group/company basis, audit status, currency, scale and column alignment are verified against the source PDF.",
         "- Ambiguous or incomplete records must be labelled NOT VERIFIED and excluded from calculations and editorial conclusions.",
         "",
-        f"Documents successfully processed: {processed} of {min(len(candidates), MAX_REPORTS)} selected.",
+        f"Documents successfully processed: {processed} of {len(selected)} selected issuer filing(s).",
         "",
         "**ORACLE FINANCE**",
         "*Beyond the headlines. Into the intelligence.*",
