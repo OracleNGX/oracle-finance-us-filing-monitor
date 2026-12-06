@@ -1,5 +1,5 @@
 # ORACLE FINANCE | COMPARATIVE U.S. FUNDAMENTALS
-Generated: 06 Dec 2026, 08:34 WAT
+Generated: 06 Dec 2026, 08:41 WAT
 
 ## Research scope
 SEC Company Facts standard US-GAAP tags for issuers identified in the current Oracle Finance global filing feed. The engine selects the latest comparable quarterly (10-Q) or annual (10-K) period available for each metric and searches for a matching period approximately one year earlier.
