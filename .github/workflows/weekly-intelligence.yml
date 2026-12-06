@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate weekly reporting and SEC research engines
-        run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py
+        run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py ngx_financial_research.py
       - name: Build and deliver SEC fundamentals snapshot
         continue-on-error: true
         env:
@@ -46,6 +46,14 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEC_USER_AGENT: Oracle Finance research contact officialoraclefinance@gmail.com
         run: python sec_comparative_fundamentals.py
+      - name: Install NGX PDF extraction dependency
+        run: pip install "pypdf>=5.0,<7"
+      - name: Build and deliver NGX financial statement extracts
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python ngx_financial_research.py
       - name: Build and deliver weekly intelligence
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
