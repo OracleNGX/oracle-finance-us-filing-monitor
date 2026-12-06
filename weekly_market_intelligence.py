@@ -146,6 +146,9 @@ def send_telegram(text):
     chat = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
     if not token or not chat:
         raise SystemExit("Telegram secrets are missing.")
+    # Convert Markdown links to visible URLs; Telegram sends this as plain text.
+    text = re.sub(r"\\[([^\\]]+)\\]\\((https?://[^)]+)\\)", r"\\1 — \\2", text)
+    text = text.replace("**", "").replace("## ", "").replace("# ", "")
     # Telegram message limit is 4096 characters; split on line boundaries.
     chunks, current = [], ""
     for line in text.splitlines():
