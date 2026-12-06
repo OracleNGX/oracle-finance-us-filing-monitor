@@ -420,7 +420,7 @@ def main():
     edition = args.edition or ("recap" if now.weekday() == 4 else "prep" if now.weekday() == 6 else "")
     if not edition:
         raise SystemExit("Choose --edition recap or prep (scheduled runs are Friday and Sunday).")
-    key = f"{edition}:{now.date().isoformat()}:editorial-v2"
+    key = f"{edition}:{now.date().isoformat()}:editorial-v3"
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if state.get("last_sent") == key and os.environ.get("ALLOW_WEEKLY_RESEND") != "1":
         print(f"{key} was already delivered; skipping duplicate.")
