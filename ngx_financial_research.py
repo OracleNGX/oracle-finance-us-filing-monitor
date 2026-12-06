@@ -84,7 +84,7 @@ def main():
     for record in candidates:
         title, desc, link, pubdate = record
         prefix = clean(title.split("|", 1)[0])
-        match = re.search(r"\\(([A-Z0-9.&-]{2,20})\\)", prefix)
+        match = re.search(r"\(([A-Z0-9.&-]{2,20})\)", prefix)
         issuer = match.group(1).upper() if match else re.sub(r"[^A-Z0-9]+", "", prefix.upper())
         try:
             published = parsedate_to_datetime(pubdate)
@@ -105,7 +105,7 @@ def main():
         "",
         f"Eligible feed documents: {len(candidates)}; distinct issuers: {len(latest)}; selected latest issuer filings: {len(selected)} (maximum {MAX_REPORTS}).",
         "",
-        "**No automated growth rates are published in this phase.** NGX PDFs can present multiple periods, cumulative and standalone quarters, currencies and scales in the same table. A number is not comparable until the column heading, reporting duration, currency and unit are confirmed.",
+        "**Comparative calculations remain gated.** The report retains extracted interim-period, year-to-date, group/company and reporting-basis headings where available. It will not infer quarter-only figures from cumulative values. Growth and margin signals require verified period, basis, comparative columns, currency and scale.",
         ""
     ]
     processed = 0
@@ -118,7 +118,12 @@ def main():
             lines.append(f"PDF pages: {page_count}; text inspected: {inspected} page(s).")
             if page_count > MAX_PAGES:
                 lines.append("**INCOMPLETE DOCUMENT REVIEW:** the PDF exceeds the 60-page inspection limit; no completeness claim is made.")
+            context_markers = ("interim period", "year to date", "current period", "comparative period", "the group", "the company", "n'000", "n’000", "period ended", "unaudited", "audited", "three months", "six months", "nine months")
+            context = [(page_no, value) for page_no, value in extracted if any(marker in value.lower() for marker in context_markers)]
             matched = [(page_no, value) for page_no, value in extracted if is_metric_line(value)]
+            if context:
+                lines.append("**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**")
+                lines.extend(f"- PDF p. {page_no}: {value}" for page_no, value in context[:30])
             if matched:
                 lines.append("**Extracted statement lines (verbatim text; PDF page numbers retained):**")
                 lines.extend(f"- PDF p. {page_no}: {value}" for page_no, value in matched[:45])
