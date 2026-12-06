@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Validate weekly reporting and SEC research engines
-        run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py ngx_financial_research.py ngx_comparative_pilot.py
+        run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py ngx_financial_research.py ngx_comparative_pilot.py ngx_expanded_comparative.py
       - name: Build and deliver SEC fundamentals snapshot
         continue-on-error: true
         env:
@@ -59,6 +59,11 @@ jobs:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_comparative_pilot.py
+      - name: Build and deliver expanded NGX comparative fundamentals
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python ngx_expanded_comparative.py
       - name: Build and deliver weekly intelligence
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
