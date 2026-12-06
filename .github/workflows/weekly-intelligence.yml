@@ -32,39 +32,39 @@ jobs:
           python-version: "3.12"
       - name: Validate weekly reporting and SEC research engines
         run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py ngx_financial_research.py ngx_comparative_pilot.py ngx_expanded_comparative.py
-      - name: Build and deliver SEC fundamentals snapshot
+      - name: Build and deliver SEC fundamentals snapshot to Financial Intelligence bot
         continue-on-error: true
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEC_USER_AGENT: Oracle Finance research contact officialoraclefinance@gmail.com
         run: python sec_fundamentals_research.py
-      - name: Build and deliver comparative SEC fundamentals
+      - name: Build and deliver comparative SEC fundamentals to Financial Intelligence bot
         continue-on-error: true
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           SEC_USER_AGENT: Oracle Finance research contact officialoraclefinance@gmail.com
         run: python sec_comparative_fundamentals.py
       - name: Install NGX PDF extraction dependency
         run: pip install "pypdf>=5.0,<7"
-      - name: Build and deliver NGX financial statement extracts
+      - name: Build and deliver NGX financial statement extracts to Financial Intelligence bot
         continue-on-error: true
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_financial_research.py
-      - name: Build and deliver verified NGX comparative pilot
+      - name: Build and deliver verified NGX comparative pilot to Financial Intelligence bot
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_comparative_pilot.py
-      - name: Build and deliver expanded NGX comparative fundamentals
+      - name: Build and deliver expanded NGX comparative fundamentals to Financial Intelligence bot
         env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_expanded_comparative.py
-      - name: Build and deliver weekly intelligence
+      - name: Build and deliver weekly market intelligence to existing Global Filings bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -78,7 +78,7 @@ jobs:
       - name: Publish weekly report and delivery state
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.email "41898282+users.noreply.github.com"
           git add docs/weekly docs/weekly-delivery-state.json
           if ! git diff --cached --quiet; then
             git commit -m "Publish Oracle Finance weekly intelligence"
