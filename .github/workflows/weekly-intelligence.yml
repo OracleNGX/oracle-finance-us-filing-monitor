@@ -33,6 +33,7 @@ jobs:
       - name: Validate weekly reporting and SEC research engines
         run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py
       - name: Build and deliver SEC fundamentals snapshot
+        continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
