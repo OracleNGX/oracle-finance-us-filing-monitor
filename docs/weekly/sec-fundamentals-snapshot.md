@@ -1,5 +1,5 @@
 # ORACLE FINANCE | U.S. FUNDAMENTAL DATA SNAPSHOT
-Generated: 06 Dec 2026, 08:18 WAT
+Generated: 06 Dec 2026, 08:23 WAT
 
 Source: SEC Company Facts XBRL API. This is a structured-data snapshot, not a full filing analysis. Values are reported as filed; tag availability and accounting contexts vary by issuer.
 
