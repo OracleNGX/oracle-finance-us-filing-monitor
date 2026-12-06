@@ -1,0 +1,48 @@
+name: Oracle Finance NGX Official Directory Reconciliation
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oracle-finance-ngx-directory-reconciliation
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Reconcile confirmed identity exceptions
+        run: python ngx_issuer_reconciliation.py
+      - name: Deliver reconciliation report to Financial Intelligence bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.parse,urllib.request
+          from pathlib import Path
+          token="".join(os.environ.get("TELEGRAM_BOT_TOKEN","").split())
+          chat="".join(os.environ.get("TELEGRAM_CHAT_ID","").split())
+          if not token or not chat: raise SystemExit("Financial Intelligence Telegram secrets missing.")
+          text=Path("docs/weekly/ngx-issuer-reconciliation.md").read_text(encoding="utf-8")
+          payload=urllib.parse.urlencode({"chat_id":chat,"text":text[:3900],"disable_web_page_preview":"true"}).encode()
+          req=urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage",data=payload)
+          with urllib.request.urlopen(req,timeout=30) as response: result=json.loads(response.read().decode())
+          if not result.get("ok"): raise SystemExit("Telegram rejected reconciliation report.")
+          print("NGX reconciliation report delivered.")
+          PY
+      - name: Commit reconciled issuer register
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ngx-issuer-register.csv data/ngx-issuer-validation.csv docs/weekly/ngx-issuer-reconciliation.md
+          git commit -m "Reconcile NGX issuer identities against official directory"
+          git push origin HEAD:main
