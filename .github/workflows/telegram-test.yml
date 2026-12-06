@@ -7,7 +7,7 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - name: Send Telegram test message
+      - name: Send Telegram test message and identify destination
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
@@ -20,7 +20,7 @@ jobs:
           if not token or not chat:
               raise SystemExit("Telegram secrets are missing or blank.")
           if not re.fullmatch(r"[0-9]+:[A-Za-z0-9_-]+", token):
-              raise SystemExit("Bot token format is invalid. Replace TELEGRAM_BOT_TOKEN with the exact token from BotFather; do not include quotes, spaces, or a URL.")
+              raise SystemExit("Bot token format is invalid. Check TELEGRAM_BOT_TOKEN; do not include quotes, spaces, or a URL.")
           msg="✅ Oracle Finance Telegram delivery test\n\nYour automated filings alert channel is connected. This is a test message, not a filing alert."
           data=urllib.parse.urlencode({"chat_id":chat,"text":msg}).encode()
           req=urllib.request.Request("https://api.telegram.org/bot"+token+"/sendMessage",data=data)
@@ -30,6 +30,12 @@ jobs:
           except Exception as e:
               raise SystemExit("Telegram API request failed: "+str(e))
           if not result.get("ok"):
-              raise SystemExit("Telegram API rejected the test message: "+str(result))
-          print("Test message sent successfully.")
+              raise SystemExit("Telegram API rejected the test message.")
+          destination=result.get("result",{}).get("chat",{})
+          destination_id=str(destination.get("id",""))
+          print("Telegram accepted the message.")
+          print("Destination chat type: "+str(destination.get("type","unknown")))
+          print("Destination name: "+str(destination.get("first_name") or destination.get("title") or "not provided"))
+          print("Destination username: @"+str(destination.get("username") or "not provided"))
+          print("Destination chat ID ending: "+(destination_id[-4:] if destination_id else "not available"))
           PY
