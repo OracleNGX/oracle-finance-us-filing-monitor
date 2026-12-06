@@ -1,0 +1,38 @@
+name: Oracle Finance Financial Intelligence Bot Test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  telegram-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Send secure Telegram test message
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+          chat = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+          if not token or not chat:
+              raise SystemExit("Financial Intelligence bot token or Telegram chat ID secret is missing.")
+          message = (
+              "ORACLE FINANCE | FINANCIAL INTELLIGENCE\n\n"
+              "Dedicated bot connection test: successful.\n"
+              "This channel is reserved for financial statements, fundamental data "
+              "and verified comparative analysis.\n\n"
+              "Beyond the headlines. Into the intelligence.\n"
+              "Knowledge, Invest Smarter."
+          )
+          data = urllib.parse.urlencode({"chat_id": chat, "text": message}).encode()
+          request = urllib.request.Request(
+              f"https://api.telegram.org/bot{token}/sendMessage", data=data
+          )
+          with urllib.request.urlopen(request, timeout=30) as response:
+              result = json.loads(response.read().decode())
+          if not result.get("ok"):
+              raise SystemExit("Telegram rejected the Financial Intelligence test message.")
+          print("Financial Intelligence bot test message delivered.")
+          PY
