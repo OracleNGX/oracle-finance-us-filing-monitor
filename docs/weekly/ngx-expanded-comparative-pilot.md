@@ -1,5 +1,5 @@
 # ORACLE FINANCE | EXPANDED NGX COMPARATIVE FUNDAMENTALS
-Generated: 06 Dec 2026, 08:48 WAT
+Generated: 06 Dec 2026, 14:51 WAT
 
 This is a controlled three-issuer expansion. Calculations are source-specific and require exact row-value and period-heading checks. A failed check is reported as NOT VERIFIED; it is never silently repaired.
 
