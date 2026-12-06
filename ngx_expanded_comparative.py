@@ -73,23 +73,24 @@ def download_pdf(url):
         raise ValueError("PDF size or signature validation failed.")
     return PdfReader(BytesIO(data), strict=False)
 
-def extract_numbers(text, label):
-    # Extract only a row beginning with the metric label. Ignore later note repeats.
+def extract_numbers(text, label, expected):
+    # Reports may repeat abbreviated highlights before the full statement.
+    # Accept only a row whose extracted numeric columns match the expected sequence.
     pattern = re.compile(
         r"(?<![A-Za-z])" + re.escape(label) +
         r"(?:\s+\d+)?\s+((?:\(?-?[\d,]+\)?\s+){1,5}\(?-?[\d,]+\)?)",
         re.I
     )
-    match = pattern.search(text)
-    if not match:
-        raise ValueError("Could not locate a clear statement row: " + label)
-    nums = re.findall(r"\(?-?[\d,]+\)?", match.group(1))
-    values = []
-    for value in nums:
-        negative = value.startswith("(") and value.endswith(")")
-        n = int(value.strip("()").replace(",", ""))
-        values.append(-n if negative else n)
-    return values
+    for match in pattern.finditer(text):
+        nums = re.findall(r"\(?-?[\d,]+\)?", match.group(1))
+        values = []
+        for value in nums:
+            negative = value.startswith("(") and value.endswith(")")
+            n = int(value.strip("()").replace(",", ""))
+            values.append(-n if negative else n)
+        if values[:len(expected)] == expected:
+            return values
+    raise ValueError("No occurrence of the statement row reconciled to expected source columns: " + label)
 
 def pct(now, prior):
     if prior == 0:
@@ -108,12 +109,7 @@ def build_one(source):
         if header.lower() not in all_text.lower():
             raise ValueError("Required source heading missing: " + header)
     for metric, expected in source["rows"].items():
-        actual = extract_numbers(all_text, metric)
-        if actual[:len(expected)] != expected:
-            raise ValueError(
-                f"{metric} source-row mismatch; extracted {actual[:len(expected)]}, "
-                f"expected {expected}. No calculations published."
-            )
+        extract_numbers(all_text, metric, expected)
     if source.get("hold"):
         return [
             f"## {source['name']} ({source['ticker']}) — NOT VERIFIED",
