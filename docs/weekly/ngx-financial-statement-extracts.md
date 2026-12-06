@@ -1,10 +1,12 @@
 # ORACLE FINANCE | NGX FINANCIAL STATEMENT RESEARCH
-Generated: 06 Dec 2026, 08:23 WAT
+Generated: 06 Dec 2026, 08:34 WAT
 
 ## Scope and evidence standard
-This first-stage engine retrieves PDF financial statements from the official NGX document library and extracts exact source lines for key financial-statement items. Each excerpt remains linked to its original document.
+This engine selects the newest financial-statement filing per issuer from the current NGX feed, then extracts key statement lines from official NGX PDFs.
 
-**No automated growth rates are published in this phase.** NGX PDFs can present multiple periods, cumulative and standalone quarters, currencies and scales in the same table. A number is not comparable until the column heading, reporting duration, currency and unit are confirmed.
+Eligible feed documents: 92; distinct issuers: 68; selected latest issuer filings: 8 (maximum 8).
+
+**Comparative calculations remain gated.** The report retains extracted interim-period, year-to-date, group/company and reporting-basis headings where available. It will not infer quarter-only figures from cumulative values. Growth and margin signals require verified period, basis, comparative columns, currency and scale.
 
 ## DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE (DANGREF) | DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - UNAUDITED FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
 NGX feed date: Tue, 01 Dec 2026 21:47:38 +0000
@@ -12,6 +14,37 @@ Disclosure type: Financial Statements | ISIN: NGDANGREF000
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/DPRP_-_3RD_QUARTER_2026_UNAUDITED_FINANCIAL_STATEMENTS.pdf
 
 PDF pages: 45; text inspected: 45 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 2: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 3: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 5: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 6: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 7: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 8: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 9: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 10: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 11: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 11: period ended 30 September 2025 for the condensed statement of profit or loss and other comprehensive income, condensed statement of
+- PDF p. 11: These condensed interim financial statements for the nine months ended 30 September 2026 have been prepared in accordance with IAS 34
+- PDF p. 12: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 12: The Enterprise's condensed interim financial statements for period ended 30 September 2026 have been prepared in accordance with IFRS
+- PDF p. 12: counterparties, to manage market risks arising from its refinery operations. Under the Group’s centralised treasury operating model, the
+- PDF p. 13: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 14: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 14: The segment result for period ended 30 September 2026.
+- PDF p. 14: The segment result for period ended 30 September 2025.
+- PDF p. 14: The segment result for period ended 30 September 2026.
+- PDF p. 14: N'000 N'000 N'000
+- PDF p. 14: The segment result for period ended 30 September 2025.
+- PDF p. 14: N'000 N'000 N'000
+- PDF p. 15: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 16: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 17: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 18: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 19: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 20: CONDENSED INTERIM FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
+- PDF p. 20: METR regime, except in respect of profits attributable to taxable sales within the Nigerian customs territory or where the Company becomes subject to specific multinational enterprise provisions under the Act.
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 5: Revenue 6 22,476,859 9,193,988 8,567,328 3,629,227 30,738,629,798 14,178,108,551 11,603,687,519 5,539,200,453
 - PDF p. 5: Gross profit 5,313,068 301,081 2,817,817 159,948 7,265,982,028 464,298,084 3,833,335,940 245,201,622
@@ -50,6 +83,37 @@ Disclosure type: Financial Statements | ISIN: NGCORNERST03
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47622_CORNERSTONE_INSURANCE_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 51; text inspected: 51 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 4: Equity attributable to owners of the company 80,313,802 71,886,056 51,505,070 44,126,314
+- PDF p. 5: Equity attributable to owners of the company 23,094,197 22,158,740 28,410,874 21,967,574
+- PDF p. 6: Attributable to owners of the company 5,336,912 5,637,365 5,338,100 5,266,723
+- PDF p. 6: Owners of the company 5,336,913 5,637,365 5,338,100 5,266,723
+- PDF p. 6: Owners of the company 8,886,148 7,755,073 7,764,819 6,676,341
+- PDF p. 7: Attributable to owners of the company 3,832,576 4,005,291 3,521,053 4,024,050
+- PDF p. 7: Owners of the company 3,832,576 4,005,291 3,521,053 4,024,050
+- PDF p. 7: Owners of the company 5,510,829 5,655,390 5,273,009 5,185,378
+- PDF p. 8: Attributable to owners of the company 688,033 2,943,735 4,650,067 2,322,989
+- PDF p. 8: Owners of the company 688,034 2,943,735 4,650,067 2,322,989
+- PDF p. 8: Owners of the company 1,011,986 4,035,420 6,752,833 2,322,989
+- PDF p. 12: An increase in the expected level of expenses will reduce future expected profits of the Company
+- PDF p. 12: by policyholders. Policy termination assumptions are determined using statistical measures based on the Company’s experience and vary
+- PDF p. 12: the Company, but later increases are broadly neutral in effect.
+- PDF p. 12: The company insurance contract liabilities are calculated by discounting expected future cash flows at a risk-free rate, plus an illiquidity
+- PDF p. 12: The risk adjustment for non-financial risk represents the compensation that the Company requires for bearing the uncertainty about the
+- PDF p. 12: The Company has estimated the risk adjustment using a confidence level (value at risk) approach in which a full IFRS 17 liability
+- PDF p. 12: insured person resides. They reflect recent historical experience and are adjusted when appropriate to reflect the Company’s own
+- PDF p. 12: the expected claim cost which will reduce future expected profits of the Company.
+- PDF p. 12: The Company based its assumptions and estimates on parameters available when the financial statements were prepared.
+- PDF p. 12: arising that are beyond the control of the Company. Such changes are reflected in the assumptions when they occur.
+- PDF p. 12: The Company primarily uses deterministic projections to estimate the present value of future cash flows. The following assumptions
+- PDF p. 12: were used when estimating future cash flows for different class of the company’s portfolio:
+- PDF p. 13: The CSM is a component of the asset or liability for the group of insurance contracts that represents the unearned profit the Company
+- PDF p. 13: loss as insurance revenue in each period to reflect the insurance contract services provided under the group of insurance contracts in that
+- PDF p. 13: - Identifying the coverage units in the group
+- PDF p. 13: provided in the period) equally to each coverage unit provided in the current period and expected to be provided in the future
+- PDF p. 13: The number of coverage units in a group is the quantity of insurance contract services provided by the contracts in the group, determined
+- PDF p. 13: by considering the quantity of the benefits provided and the expected coverage period. For groups of the company’s life insurance
+- PDF p. 13: average duration of each coverage unit provided in the current period and expected to be provided in the future.
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 4: Total Assets 150,123,709 141,033,691 112,496,336 105,605,861
 - PDF p. 4: Total liabilities 68,908,261 68,173,648 60,991,265 61,479,547
@@ -79,6 +143,37 @@ Disclosure type: Financial Statements | ISIN: NGREDSTAREX9
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47620_RED_STAR_EXPRESS_PLC-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 16; text inspected: 16 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 2: UNAUDITED FINANCIAL HIGHLIGHTS
+- PDF p. 2: FOR THE PERIOD ENDED 30TH JUNE, 2026
+- PDF p. 2: THE GROUP
+- PDF p. 2: THE COMPANY
+- PDF p. 2: THE GROUP THE COMPANY
+- PDF p. 2: Current Period Comparative Period
+- PDF p. 2: Current Period Comparative Period
+- PDF p. 2: THE GROUP THE COMPANY
+- PDF p. 2: Year to Date
+- PDF p. 2: N'000
+- PDF p. 2: Year to Date
+- PDF p. 2: N'000
+- PDF p. 2: Year to Date
+- PDF p. 2: N'000
+- PDF p. 2: Year to Date
+- PDF p. 2: N'000
+- PDF p. 3: UNAUDITED CONSOLIDATED & SEPARATE
+- PDF p. 3: FOR THE PERIOD ENDED 30TH JUNE, 2026
+- PDF p. 3: Year to Date Year to Date Year to Date Year to Date
+- PDF p. 3: N'000 N'000 N'000 N'000
+- PDF p. 3: Owners of the company 221,058 206,585 83,906 87,383
+- PDF p. 3: The Group
+- PDF p. 3: Current Period Comparative Period
+- PDF p. 3: The Company
+- PDF p. 3: Current Period
+- PDF p. 4: UNAUDITED CONSOLIDATED & SEPARATE STATEMENT 2024/012 2024/012
+- PDF p. 4: Note N'000 N'000 N'000
+- PDF p. 4: The CompanyThe Group
+- PDF p. 5: UNAUDITED CONSOLIDATED & SEPARATE STATEMENT OF CHANGES IN EQUITY
+- PDF p. 5: FOR THE PERIOD ENDED 30TH JUNE, 2026
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 2: TURNOVER
 - PDF p. 2: TURNOVER
@@ -111,6 +206,37 @@ Disclosure type: Financial Statements | ISIN: NGJBERGER009
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47621_JULIUS_BERGER_NIGERIA_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 12; text inspected: 12 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: CONSOLIDATED UNAUDITED FINANCIAL
+- PDF p. 2: CONSOLIDATED UNAUDITED FINANCIAL STATEMENTS
+- PDF p. 2: SUMMARY 2nd Quarter Year to date
+- PDF p. 2: N'000 N'000
+- PDF p. 3: CONSOLIDATED UNAUDITED FINANCIAL STATEMENTS
+- PDF p. 3: Consolidated Unaudited Statement of Comprehensive Income 1
+- PDF p. 3: Consolidated Unaudited Statement of Financial Position 2
+- PDF p. 3: Consolidated Unaudited Statement of Changes in Equity 3
+- PDF p. 3: Consolidated Unaudited Statement of Cash Flows 4
+- PDF p. 4: CONSOLIDATED UNAUDITED STATEMENT OF COMPREHENSIVE INCOME
+- PDF p. 4: Jan - Jun AUDITED
+- PDF p. 4: Notes N'000 N'000 N'000 N'000 N'0000 0
+- PDF p. 4: Owners of the Company 2,620,591 1,507,163 14,526,535 23,138,293 (52,504,432)
+- PDF p. 5: CONSOLIDATED UNAUDITED STATEMENT OF FINANCIAL POSITION
+- PDF p. 5: 2026 2025 AUDITED
+- PDF p. 5: ASSETS Notes N'000 N'000 N'000
+- PDF p. 5: Attributable to owners of the company
+- PDF p. 6: N'000 N'000 N'000 N'000 N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 7: CONSOLIDATED UNAUDITED STATEMENT OF CASHFLOWS
+- PDF p. 7: 2026 2025 AUDITED
+- PDF p. 7: Cash flows from operating activities: N'000 N'000 N'000
+- PDF p. 8: N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 8: N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 8: Julius Berger Nigeria Plc ("the Company" or "Julius Berger") was incorporated as a private company limited by shares on February 18, 1970, with
+- PDF p. 8: 1991. The principal activities of the Company include planning, design and construction of civil engineering and building works. The Company has 7
+- PDF p. 8: 90% by the Company, is involved in the dealing in, manufacture and installation of aluminum, steel, iron and other structural products. The address
+- PDF p. 8: These financial statements are the unaudited interim results (hereafter “the Interim Financial Statements”) of Julius Berger Group for the second
+- PDF p. 8: quarter ended June 30, 2026 (hereafter “the interim period”). They are prepared in accordance with International Accounting Standard 34 (IAS 34),
+- PDF p. 8: Interim Financial Reporting. These Interim Financial Statements should be read in conjunction with the Consolidated and Seperate Audited Financial
+- PDF p. 8: Europe and Diversification which comprises of the business unit Cashew Processing in Epe, Lagos and the Groups expanded Construction Business
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 2: Revenue 246,984,853 424,562,607
 - PDF p. 2: Profit before tax 13,693,634 23,520,346
@@ -133,6 +259,37 @@ Disclosure type: Financial Statements | ISIN: NGMAYBAKER01
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47619_MAY_AND_BAKER-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 42; text inspected: 42 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: FOR THE PERIOD ENDED '30TH JUNE, 2026
+- PDF p. 2: UNAUDITED CONSOLIDATED STATEMENT OF PROFIT OR LOSS AND
+- PDF p. 2: FOR THE PERIOD ENDED 30th June, 2026.
+- PDF p. 2: Note N'000 N'000 N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 2: All the profit of the Group is attributable to Owners of the company as there are no non-controlling interests.
+- PDF p. 2: The Group The Company
+- PDF p. 3: UNAUDITED CONSOLIDATED STATEMENT OF FINANCIAL POSITION
+- PDF p. 3: Note N'000 N'000 N'000 N'000 N'000
+- PDF p. 3: The Group The Company
+- PDF p. 4: UNAUDITED CONSOLIDATED STATEMENT OF CHANGES IN EQUITY
+- PDF p. 4: FOR THE PERIOD ENDED 3OTH JUNE, 2026.
+- PDF p. 4: N'000 N'000 N'000 N'000 N'000
+- PDF p. 4: holders of the Group
+- PDF p. 4: holders of the Company
+- PDF p. 5: UNAUDITED CONSOLIDATED STATEMENT OF CASH FLOWS
+- PDF p. 5: FOR THE PERIOD ENDED 30TH JUNE, 2026.
+- PDF p. 5: N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 5: The Group The Company
+- PDF p. 6: UNAUDITED CONSOLIDATED STATEMENT OF CASH FLOWS
+- PDF p. 6: FOR THE PERIOD ENDED 30TH JUNE, 2026.
+- PDF p. 7: NOTES TO THE UNAUDITED CONSOLIDATED FINANCIAL STATEMENTS
+- PDF p. 7: FOR THE PERIOD ENDED 30TH JUNE, 2026.
+- PDF p. 7: primary economic environment in which the Group operates ("the functional currency"). The
+- PDF p. 7: consolidated financial statements are presented in Nigerian Naira (N) which is the Group's
+- PDF p. 7: exchange in 1994. The company is involved in the manufacture, sale and distribution of human
+- PDF p. 8: process of applying the company’s accounting policies. Changes in assumptions may have a
+- PDF p. 8: unearned profit in the group of contracts (the contractual service margin);
+- PDF p. 9: Foreign currency transactions are booked in the functional currency of the Group (naira) at the
+- PDF p. 9: The consolidated financial statements incorporate the financial statements of the Company and
+- PDF p. 9: entities controlled by the Company (its subsidiaries) made up to 31 December each year. Control is
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 2: Gross profit 4,335,168 7,674,106 3,180,259 6,670,402 3,794,884 6,619,444 2,877,164 6,138,159
 - PDF p. 2: Operating profit/(loss) 2,807,451 4,594,293 1,546,982 3,367,918 2,444,596 3,813,418 1,369,565 3,013,521
@@ -175,6 +332,37 @@ Disclosure type: Financial Statements | ISIN: NGMECURE0006
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47616_MECURE_INDUSTRIES_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 28; text inspected: 28 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: Half-year unaudited report and financial statements
+- PDF p. 1: for the period ended 30 June 2026
+- PDF p. 2: Half-year unaudited report and financial statements
+- PDF p. 2: for the period ended 30 June 2026
+- PDF p. 3: Half-year unaudited report and financial statements
+- PDF p. 3: for the period ended 30 June 2026
+- PDF p. 4: Half-year unaudited report and financial statements
+- PDF p. 4: for the period ended 30 June 2026
+- PDF p. 4: N'000 N'000
+- PDF p. 4: For the purpose of section 303 of the Companies and Allied Matters Act, the following directors have notified the Company of their respective
+- PDF p. 4: declarable interest in contracts with which the Company was involved as at 30 June 2026.
+- PDF p. 4: the Company as recorded in the register of directors' shareholdings and/or as notified by the directors for the purposes of sections 275 and 276 of the
+- PDF p. 4: The directors submit their report together with the audited financial statements for the period ended 30 June 2026, to the members of MeCure
+- PDF p. 4: Industries Plc ("the Company"). This report discloses the financial performance and state of affairs of the Company.
+- PDF p. 4: The principal activity of the Company is to carry out the business of manufacturing of pharmaceutical products, distribution of pharmaceutical and
+- PDF p. 4: The directors do not propose dividend payment in respect of the period ended 30 June 2026.
+- PDF p. 4: The Company’s results for the period ended 30 June 2026 are set out on page 6. The profit/loss for the quarter has been transferred to retained
+- PDF p. 5: Half-year unaudited report and financial statements
+- PDF p. 5: for the period ended 30 June 2026
+- PDF p. 5: The Company made no donations to charitable organisations or political association during the period
+- PDF p. 5: within the Company’s premises. To further protect the interest of its workers, the Company runs a contributory pension fund scheme.
+- PDF p. 5: The Companyis committed to keeping employees informedas much as possible, of its performanceand progress and to seek their views, whenever
+- PDF p. 5: The Company attaches alot of importance to the training and development of its employees. Thishas guided the Company’s policy of continuous
+- PDF p. 6: Half-year unaudited report and financial statements
+- PDF p. 6: for the period ended 30 June 2026
+- PDF p. 6: Signed On behalf of the Directors of the Company
+- PDF p. 6: The Directors have madean assessment of the Company's abilityto continue as a going concern and have no reason to believe
+- PDF p. 6: the Company will not remain a going concern in the year ahead.
+- PDF p. 6: view of the financial positionof the Company as at 30June 2026, and the results of its operations, cash flowsand changes in
+- PDF p. 6: The financial statements of the Company for the period ended 30 June 2026 were approved by the directors on
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 4: Revenue 44,845,076 37,262,054 20%
 - PDF p. 4: Profit for the period 3,482,430 2,733,396 27%
@@ -199,6 +387,35 @@ Disclosure type: Financial Statements | ISIN: NGUPL0000008
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47614_UNIVERSITY_PRESS_PLC.-_QUARTER_1_-_FINANCIAL_STATEMENT_FOR_2027_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 14; text inspected: 14 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: UNAUDITED FINANCIAL STATEMENTS
+- PDF p. 2: UNAUDITED STATEMENT OF PROFIT OR LOSS AND OTHER COMPREHENSIVE INCOME
+- PDF p. 2: Notes N'000 N'000
+- PDF p. 3: UNAUDITED STATEMENT OF FINANCIAL POSITION
+- PDF p. 3: Non-current assets Notes N'000 N'000
+- PDF p. 4: UNAUDITED STATEMENT OF CHANGES IN EQUITY
+- PDF p. 4: N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 5: Notes N'000 N'000
+- PDF p. 6: N'000 N'000
+- PDF p. 6: 2.(a) Other operating income N'000 N'000
+- PDF p. 6: (a) Per income statement N'000 N'000
+- PDF p. 6: N'000 N'000
+- PDF p. 8: N'000 N'000 N'000 N'000 N'000 N'000 N'000
+- PDF p. 9: N'000 N'000
+- PDF p. 9: N'000 N'000
+- PDF p. 9: N'000 N'000
+- PDF p. 9: follows: N'000 N'000
+- PDF p. 9: 7 Other receivables and prepayments N'000 N'000
+- PDF p. 9: These comprise: N'000 N'000
+- PDF p. 9: The movement in allowance is as follows: N'000 N'000
+- PDF p. 10: 8 Trade payables N'000 N'000
+- PDF p. 11: '000 N'000 '000 N'000
+- PDF p. 11: N'000 N'000
+- PDF p. 11: 12 Capital reserve N'000 N'000
+- PDF p. 11: 13 The movement in revaluation reserve is as follows: N'000 N'000
+- PDF p. 11: 14 Revenue reserve N'000 N'000
+- PDF p. 12: N'000 N'000
+- PDF p. 14: Company’s securities. The Policy is periodically reviewed by the Board and updated. The Company has
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 2: Revenue 1 427,140 342,614
 - PDF p. 2: Gross profit 233,722 194,690
@@ -215,6 +432,37 @@ Disclosure type: Financial Statements | ISIN: NGSTERLNHCO9
 Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47612_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
 
 PDF pages: 38; text inspected: 38 page(s).
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: Condensed Unaudited Group Interim Financial Statements
+- PDF p. 2: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
+- PDF p. 3: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
+- PDF p. 3: For the period ended 30 June 2026
+- PDF p. 3: Highlights of the Group and Company's operating results for the period are as follows:
+- PDF p. 3: The Directors assess the Group and the Company's future performance and financial position on an on-going basis and have no reason to
+- PDF p. 3: believe that the Group will not be a going concern in the period ahead. For this reason, these financial statements are prepared on a
+- PDF p. 3: The Directors present their second quarter report on the affairs of Sterling Financial Holdings Company Plc ("the Company"), together with
+- PDF p. 3: the unaudited Group Financial Statements for the quarter ended 30 June, 2026.
+- PDF p. 3: The principal activity of Sterling Financial Holdings Company Plc (the Company) is to carry on business as a non-operating financial holding
+- PDF p. 3: permissible activities. The Company has 3 (three) subsidiaries – Sterling Bank Limited, a commercial bank; Alternative Bank Limited, a non-
+- PDF p. 3: public company on 16 November 2022. The Company’s shares were listed on Nigerian Exchange Limited on 6 April 2023. The Central Bank
+- PDF p. 3: of Nigeria issued the Company its final license on 27 June 2023 and the Company commenced operations on 1 July 2023.
+- PDF p. 4: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
+- PDF p. 4: The range analysis of the distribution of the shares of the Company as at 30 June 2026 is as follows:
+- PDF p. 4: The Company did not acquire any of its shares during the quarter ended 30 June 2026 (30 June, 2025: Nil).
+- PDF p. 4: Interest of Directors in the issued share capital of the Company as recorded in the Register of members and/or as notified by them for the
+- PDF p. 4: contracts or proposed contracts with the Group during the year.
+- PDF p. 4: The Company ensures that remuneration paid to its Directors comply with the provisions of the codes of corporate governance issued by its
+- PDF p. 4: In compliance with Section 16.8 of the Nigerian Code of Corporate Governance, the Company hereby disclose the remuneration paid to
+- PDF p. 4: The Company is owned by Nigerian citizens, corporate bodies and foreign investors.
+- PDF p. 4: the extent to which the Company’s objectives have
+- PDF p. 5: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
+- PDF p. 5: The Company is committed to keeping employees fully informed as much as possible regarding the Company's performance and progress
+- PDF p. 5: involvement of employees in the Company's performance are implemented whenever appropriate.
+- PDF p. 5: There were no events after the reporting date which could have had a material effect on the state of affairs of the Company as at 30 June
+- PDF p. 5: 2026 or the profit for the period ended on that date which have not been adequately provided for or disclosed.
+- PDF p. 5: The Company has a non-discriminatory policy on recruitment. Applications would always be welcomed from suitably qualified disabled
+- PDF p. 5: persons and are reviewed strictly on qualification. The Company's policy is that the highest qualified and most experienced persons are
+- PDF p. 5: Health and safety regulations are in force within the Comapny's premises and employees are aware of existing regulations. The Company
 **Extracted statement lines (verbatim text; PDF page numbers retained):**
 - PDF p. 3: Profit before taxation 55,534 45,548 5,034 650
 - PDF p. 3: Earnings per share (kobo) - Basic 77k 89k 5k 1k
@@ -242,14 +490,16 @@ PDF pages: 38; text inspected: 38 page(s).
 
 ## Controls and limitations
 - Only HTTPS PDF links on doclib.ngxgroup.com under /Financial_NewsDocs/ are accepted.
-- Maximum 8 documents per run; maximum 18 MB and 60 pages inspected per document.
+- The newest dated financial-statement PDF per issuer is selected from the current feed; maximum 8 issuers per run.
+- A Q2 filing may contain both interim-quarter and year-to-date figures. The engine does not infer or calculate quarter-only values from cumulative figures.
+- Maximum 18 MB and 60 pages inspected per document.
 - Extracted lines retain PDF page numbers. PDFs over 60 pages are explicitly flagged as incomplete.
 - Text extraction may omit table layout, scanned pages, column headings or footnotes; page-level visual verification remains mandatory.
 - No currency conversion, period inference, unit inference, growth calculation or investment conclusion is made.
 - No figure may be published as a comparative metric until reporting period, group/company basis, audit status, currency, scale and column alignment are verified against the source PDF.
 - Ambiguous or incomplete records must be labelled NOT VERIFIED and excluded from calculations and editorial conclusions.
 
-Documents successfully processed: 8 of 8 selected.
+Documents successfully processed: 8 of 8 selected issuer filing(s).
 
 **ORACLE FINANCE**
 *Beyond the headlines. Into the intelligence.*
