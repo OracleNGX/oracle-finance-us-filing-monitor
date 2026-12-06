@@ -1,0 +1,54 @@
+name: Oracle Finance NGX Issuer Universe Discovery
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oracle-finance-ngx-issuer-discovery
+  cancel-in-progress: false
+jobs:
+  discover:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install discovery dependencies
+        run: pip install "requests>=2.31,<3" "beautifulsoup4>=4.12,<5"
+      - name: Discover official NGX listed-company universe
+        run: python ngx_issuer_universe.py
+      - name: Send discovery result to Financial Intelligence bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os, urllib.parse, urllib.request
+          from pathlib import Path
+          text = Path("docs/weekly/ngx-issuer-universe-discovery.md").read_text(encoding="utf-8")
+          token = "".join(os.environ.get("TELEGRAM_BOT_TOKEN", "").split())
+          chat = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
+          if not token or not chat:
+              raise SystemExit("Financial Intelligence Telegram secrets are missing.")
+          payload = urllib.parse.urlencode({"chat_id": chat, "text": text[:3900], "disable_web_page_preview": "true"}).encode()
+          request = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=payload)
+          with urllib.request.urlopen(request, timeout=30) as response:
+              import json
+              result = json.loads(response.read().decode())
+          if not result.get("ok"):
+              raise SystemExit("Telegram rejected the issuer-universe discovery report.")
+          print("NGX issuer-universe discovery report delivered.")
+          PY
+      - name: Commit discovery register
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ngx-listed-directory-raw.csv data/ngx-issuer-register.csv docs/weekly/ngx-issuer-universe-discovery.md
+          git commit -m "Add NGX issuer universe discovery register"
+          git push origin HEAD:main
