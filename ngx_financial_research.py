@@ -19,7 +19,7 @@ LAGOS = ZoneInfo("Africa/Lagos")
 HOST = "doclib.ngxgroup.com"
 MAX_REPORTS = 8
 MAX_BYTES = 18 * 1024 * 1024
-MAX_PAGES = 18
+MAX_PAGES = 60
 UA = "Oracle Finance NGX Financial Research/1.0 (+mailto:officialoraclefinance@gmail.com)"
 LABELS = [
     "revenue", "turnover", "gross profit", "operating profit", "profit before tax",
@@ -52,12 +52,12 @@ def extract_lines(data):
     from io import BytesIO
     reader = PdfReader(BytesIO(data), strict=False)
     lines = []
-    for page in reader.pages[:MAX_PAGES]:
+    for page_no, page in enumerate(reader.pages[:MAX_PAGES], start=1):
         text = page.extract_text() or ""
         for line in text.splitlines():
             line = clean(line)
             if line:
-                lines.append(line)
+                lines.append((page_no, line))
     return lines, len(reader.pages)
 
 def is_metric_line(line):
@@ -95,11 +95,14 @@ def main():
         try:
             data = get_pdf(link)
             extracted, page_count = extract_lines(data)
-            lines.append(f"PDF pages: {page_count}; text inspected: first {min(page_count, MAX_PAGES)} page(s).")
-            matched = [x for x in extracted if is_metric_line(x)]
+            inspected = min(page_count, MAX_PAGES)
+            lines.append(f"PDF pages: {page_count}; text inspected: {inspected} page(s).")
+            if page_count > MAX_PAGES:
+                lines.append("**INCOMPLETE DOCUMENT REVIEW:** the PDF exceeds the 60-page inspection limit; no completeness claim is made.")
+            matched = [(page_no, value) for page_no, value in extracted if is_metric_line(value)]
             if matched:
-                lines.append("**Extracted statement lines (verbatim text):**")
-                lines.extend(f"- {x}" for x in matched[:35])
+                lines.append("**Extracted statement lines (verbatim text; PDF page numbers retained):**")
+                lines.extend(f"- PDF p. {page_no}: {value}" for page_no, value in matched[:45])
             else:
                 lines.append("No recognised standard statement-line labels were extracted. The PDF may be image-based, use different labels, or require manual review.")
             processed += 1
@@ -121,10 +124,12 @@ def main():
         "",
         "## Controls and limitations",
         "- Only HTTPS PDF links on doclib.ngxgroup.com under /Financial_NewsDocs/ are accepted.",
-        "- Maximum 8 documents per run; maximum 18 MB and first 18 pages per document.",
-        "- Extracted text is not independently audited and may omit table layout or scanned pages.",
+        "- Maximum 8 documents per run; maximum 18 MB and 60 pages inspected per document.",
+        "- Extracted lines retain PDF page numbers. PDFs over 60 pages are explicitly flagged as incomplete.",
+        "- Text extraction may omit table layout, scanned pages, column headings or footnotes; page-level visual verification remains mandatory.",
         "- No currency conversion, period inference, unit inference, growth calculation or investment conclusion is made.",
-        "- A human/structured-table validation stage is required before publishing comparative metrics.",
+        "- No figure may be published as a comparative metric until reporting period, group/company basis, audit status, currency, scale and column alignment are verified against the source PDF.",
+        "- Ambiguous or incomplete records must be labelled NOT VERIFIED and excluded from calculations and editorial conclusions.",
         "",
         f"Documents successfully processed: {processed} of {min(len(candidates), MAX_REPORTS)} selected.",
         "",
