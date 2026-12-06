@@ -89,6 +89,46 @@ def event_dates(item, now, end):
 def market_counts(items):
     return {m: sum(1 for x in items if x["market"] == m) for m in MARKETS}
 
+SOURCE_HOSTS = {
+    "sec.gov": ("U.S. Securities and Exchange Commission / EDGAR", "Official regulator"),
+    "www.sec.gov": ("U.S. Securities and Exchange Commission / EDGAR", "Official regulator"),
+    "static.cninfo.com.cn": ("CNINFO disclosure document archive", "Official disclosure platform"),
+    "www.cninfo.com.cn": ("CNINFO", "Official disclosure platform"),
+    "cninfo.com.cn": ("CNINFO", "Official disclosure platform"),
+    "doclib.ngxgroup.com": ("Nigerian Exchange Group document library", "Official exchange disclosure repository"),
+}
+
+def source_profile(link):
+    """Classify provenance by hostname; this is not a live document-content check."""
+    try:
+        host = (urllib.parse.urlparse(link).hostname or "").lower()
+    except ValueError:
+        host = ""
+    profile = SOURCE_HOSTS.get(host)
+    if profile:
+        return host, profile[0], profile[1]
+    return host or "invalid URL", "Unclassified source", "Manual verification required"
+
+def source_audit(items):
+    """Summarise the domains behind captured disclosures and flag unknown hosts."""
+    counts = {}
+    for item in items:
+        host, label, status = source_profile(item["link"])
+        key = (host, label, status)
+        counts[key] = counts.get(key, 0) + 1
+    return sorted(counts.items(), key=lambda row: (-row[1], row[0][0]))
+
+def cross_market_signals(items):
+    """Find disclosure categories represented in at least two distinct markets."""
+    grouped = {}
+    for item in items:
+        grouped.setdefault(item["category"], set()).add(item["market"])
+    return [
+        (category, sorted(markets))
+        for category, markets in sorted(grouped.items())
+        if len(markets) >= 2
+    ]
+
 def category_counts(items):
     result = {}
     for item in items:
@@ -158,12 +198,27 @@ def build_recap(items, now):
             lines.append(disclosure_line(item, include_description=True))
     else:
         lines.append("- No P1/P2 items. The complete feed remains available for routine and monitoring disclosures.")
+    lines += ["", "## 5. Cross-market disclosure signals"]
+    signals = cross_market_signals(selected)
+    if signals:
+        for category, markets in signals:
+            lines.append(f"- **{category}:** disclosed in {', '.join(markets)} during the review window. This is a shared disclosure theme, not evidence of correlated returns or a common market catalyst.")
+    else:
+        lines.append("- No disclosure category appeared in two or more monitored markets during this review window.")
+    lines += ["", "## 6. Source provenance audit (domain-level)"]
+    audit = source_audit(selected)
+    if audit:
+        for (host, label, status), count in audit:
+            lines.append(f"- **{label} ({host}):** {count} item(s) — {status}.")
+    else:
+        lines.append("- No source links were available to audit.")
+    lines.append("The audit checks source hostnames against known official domains. It does not independently re-download or validate each filing's contents; the linked original document remains authoritative.")
     lines += [
         "",
-        "## 5. Cross-market perspective",
-        "The dashboard identifies where disclosures were captured and which corporate themes dominated. It does not imply that one market outperformed another. A genuine cross-market investment comparison requires aligned company financials, valuation data, currency context and market-price evidence, which are outside this filings-only feed.",
+        "## 7. Cross-market perspective",
+        "Disclosure themes can identify where corporate events are appearing across monitored markets. They do not establish relative returns, valuation, liquidity or macroeconomic causation; those require separate aligned market and economic datasets.",
         "",
-        "## 6. The Oracle verdict",
+        "## 8. The Oracle verdict",
     ]
     if top:
         lead = top[0]
@@ -172,7 +227,7 @@ def build_recap(items, now):
         lines.append("The monitored disclosures did not produce a clear P1/P2 headline this week. The disciplined conclusion is to stay evidence-led: do not confuse a quiet filing window with a confirmed market trend.")
     lines += [
         "",
-        "## 7. Intelligence gaps and watchpoints",
+        "## 9. Intelligence gaps and watchpoints",
         "- Confirm any event dates, eligibility conditions and corporate-action terms against the original issuer or exchange notice.",
         "- Track subsequent amendments, approvals, completion notices and financial results; an initial announcement may not represent the final outcome.",
         "- Treat this review as corporate-disclosure intelligence, not a market-price or portfolio-performance report.",
@@ -252,7 +307,22 @@ def build_prep(items, now):
             lines.append(f"- **{label} — {item['market']}**: {item['title']}. [Original disclosure]({item['link']})")
     else:
         lines.append("- No explicit future event dates were identified in the captured disclosures for the next seven days. This is not confirmation that no events are scheduled; check issuer and exchange notices for updates.")
-    lines += ["", "## 4. Market monitoring priorities"]
+    lines += ["", "## 4. Cross-market disclosure signals"]
+    signals = cross_market_signals(recent)
+    if signals:
+        for category, markets in signals:
+            lines.append(f"- **{category}:** recent disclosures appeared in {', '.join(markets)}. Treat this as a shared filing theme for monitoring—not a directional market signal.")
+    else:
+        lines.append("- No disclosure category was shared by two or more monitored markets in the recent capture window.")
+    lines += ["", "## 5. Source provenance audit (domain-level)"]
+    audit = source_audit(recent)
+    if audit:
+        for (host, label, status), count in audit:
+            lines.append(f"- **{label} ({host}):** {count} item(s) — {status}.")
+    else:
+        lines.append("- No source links were available to audit.")
+    lines.append("Hostname checks identify known official source domains but do not replace reading the underlying filing. The original linked document remains authoritative.")
+    lines += ["", "## 6. Market monitoring priorities"]
     active = [(m, n) for m, n in counts.items() if n]
     if active:
         for market, count in active:
@@ -261,16 +331,16 @@ def build_prep(items, now):
         lines.append("- No dated disclosures were captured in the recent seven-day window.")
     lines += [
         "",
-        "## 5. What investors should verify",
+        "## 7. What investors should verify",
         "- Corporate actions: qualification dates, register dates, payment dates, offer terms and regulatory approvals.",
         "- Results: reporting period, audited/unaudited status, cash flow, debt and management commentary where disclosed.",
         "- Capital raising: issue price, dilution, use of proceeds, timetable and conditions.",
         "- Governance and material events: effective dates, board responsibilities, regulatory status and subsequent company updates.",
         "",
-        "## 6. The Oracle perspective",
+        "## 8. The Oracle perspective",
         "Prepare around verifiable corporate events, not unsupported predictions. A watchlist is useful only when each item has a source, a timetable and a clear question to resolve. If the underlying disclosure changes, the analysis must change with it.",
         "",
-        "## 7. Editorial discipline",
+        "## 9. Editorial discipline",
         "The captured feed does not provide a complete calendar of every exchange event, nor does it supply aligned market prices or valuation data. Absence from this report must not be interpreted as absence of an event or as a buy/sell signal.",
         "",
         "**ORACLE FINANCE**",
