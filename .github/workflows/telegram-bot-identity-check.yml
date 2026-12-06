@@ -1,0 +1,37 @@
+name: Oracle Finance Telegram bot identity check
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  identify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Identify configured Telegram bots without exposing tokens
+        env:
+          ORIGINAL_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          INTEL_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
+        run: |
+          python - <<'PY'
+          import os, json, urllib.request
+          for label, token in [
+              ("TELEGRAM_BOT_TOKEN", os.environ.get("ORIGINAL_TOKEN", "").strip()),
+              ("TELEGRAM_INTEL_BOT_TOKEN", os.environ.get("INTEL_TOKEN", "").strip()),
+          ]:
+              if not token:
+                  print(f"{label}: MISSING")
+                  continue
+              req = urllib.request.Request(f"https://api.telegram.org/bot{token}/getMe")
+              try:
+                  with urllib.request.urlopen(req, timeout=20) as response:
+                      data = json.loads(response.read().decode())
+                  if data.get("ok"):
+                      bot = data["result"]
+                      print(f"{label}: @{bot.get('username', 'unknown')} (name: {bot.get('first_name', 'unknown')})")
+                  else:
+                      print(f"{label}: Telegram rejected token")
+                      raise SystemExit(1)
+              except Exception:
+                  print(f"{label}: identity check failed")
+                  raise
+          PY
