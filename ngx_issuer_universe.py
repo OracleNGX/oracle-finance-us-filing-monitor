@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Discover the NGX-listed issuer directory and create a review-first universe.
+"""Build a review-first NGX issuer universe from an official NGX equities PDF.
 
-This is deliberately fail-closed: it refuses to publish a partial first page as
-an exchange-wide register. No issuer is silently deemed eligible for financial
-statement comparison; eligibility requires a human-reviewed status.
+The live listed-companies page is JavaScript-rendered and its raw HTML did not
+contain the directory table. This collector therefore uses NGX's downloadable
+equities register, preserving board/sector and the document's as-of date.
+Eligibility is never inferred solely from the company name.
 """
 from __future__ import annotations
 
@@ -13,85 +14,119 @@ import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
+import pdfplumber
 import requests
-from bs4 import BeautifulSoup
 
 BASE = Path(__file__).resolve().parent
-SOURCE_URL = "https://ngxgroup.com/listed-companies/"
+SOURCE_URL = (
+    "https://doclib.ngxgroup.com/DownloadsContent/"
+    "SHARES%20OUTSTANDING%20FOR%2020-11-2026.pdf"
+)
+SOURCE_AS_OF = "2026-11-20"
 RAW_CSV = BASE / "data/ngx-listed-directory-raw.csv"
 REGISTER_CSV = BASE / "data/ngx-issuer-register.csv"
 REPORT = BASE / "docs/weekly/ngx-issuer-universe-discovery.md"
-MIN_EXPECTED_ROWS = 100
+MIN_EXPECTED_ROWS = 80
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceIssuerRegister/1.0; +mailto:officialoraclefinance@gmail.com)",
-    "Accept": "text/html,application/xhtml+xml",
+    "User-Agent": "Oracle Finance issuer research contact officialoraclefinance@gmail.com",
+    "Accept": "application/pdf",
 }
 
 
-def norm(value: str) -> str:
-    return re.sub(r"\\s+", " ", value or "").strip()
+def clean(value: object) -> str:
+    return re.sub(r"\s+", " ", str(value or "")).strip()
 
 
-def fetch_html() -> str:
-    last_error = None
-    for attempt in range(3):
-        try:
-            response = requests.get(SOURCE_URL, headers=HEADERS, timeout=(15, 45))
-            response.raise_for_status()
-            if len(response.text) < 5000:
-                raise RuntimeError("NGX directory response was unexpectedly short.")
-            return response.text
-        except requests.RequestException as exc:
-            last_error = exc
-    raise RuntimeError(f"Could not retrieve official NGX listed-company directory: {last_error}")
+def fetch_pdf() -> bytes:
+    response = requests.get(SOURCE_URL, headers=HEADERS, timeout=(20, 60))
+    response.raise_for_status()
+    data = response.content
+    if not data.startswith(b"%PDF") or len(data) < 20_000:
+        raise RuntimeError("NGX source did not return a valid PDF document.")
+    return data
 
 
-def parse_directory(html: str) -> list[dict[str, str]]:
-    soup = BeautifulSoup(html, "html.parser")
-    matches: list[dict[str, str]] = []
-    for table in soup.find_all("table"):
-        rows = table.find_all("tr")
-        if not rows:
-            continue
-        header_cells = [norm(c.get_text(" ", strip=True)).lower() for c in rows[0].find_all(["th", "td"])]
-        if not all(any(key in cell for cell in header_cells) for key in ("company", "ticker", "sector")):
-            continue
-        indexes = {}
-        for i, cell in enumerate(header_cells):
-            if "company" in cell:
-                indexes["company_name"] = i
-            elif "ticker" in cell:
-                indexes["ticker"] = i
-            elif "sector" in cell:
-                indexes["sector"] = i
-            elif "date listed" in cell:
-                indexes["date_listed"] = i
-            elif "date incorporated" in cell:
-                indexes["date_incorporated"] = i
-        required = {"company_name", "ticker", "sector"}
-        if not required.issubset(indexes):
-            continue
-        for row in rows[1:]:
-            cells = [norm(c.get_text(" ", strip=True)) for c in row.find_all(["th", "td"])]
-            if len(cells) <= max(indexes.values()):
-                continue
-            item = {key: cells[index] for key, index in indexes.items()}
-            if item.get("company_name") and item.get("ticker"):
-                matches.append(item)
-    # Preserve the first occurrence while de-duplicating by ticker.
-    unique = {}
-    for item in matches:
-        unique[item["ticker"].upper()] = item
-    return list(unique.values())
+def is_header(row: list[str]) -> bool:
+    joined = " ".join(row).lower()
+    return "symbol" in joined and "security name" in joined
 
 
-def classify_for_review(company: str) -> tuple[str, str]:
-    # Only obvious pooled/investment-vehicle labels are flagged as exclusions.
-    # All other instruments remain review-required until checked against NGX
-    # security type and issuer profile; this avoids guessing from company names.
-    if re.search(r"\\b(ETF|EXCHANGE TRADED FUND|REAL ESTATE INVESTMENT TRUST|REIT|INFRASTRUCTURE DEBT FUND|INVESTMENT FUND)\\b", company, re.I):
-        return "EXCLUDE_CANDIDATE", "Name indicates a fund, ETF or REIT; human confirmation required."
-    return "REVIEW_REQUIRED", "Issuer/security type not yet independently classified."
+def parse_pdf(data: bytes) -> list[dict[str, str]]:
+    records: dict[str, dict[str, str]] = {}
+    import io
+    with pdfplumber.open(io.BytesIO(data)) as pdf:
+        if len(pdf.pages) < 15:
+            raise RuntimeError(f"Official NGX PDF unexpectedly short: {len(pdf.pages)} pages.")
+        for page_number, page in enumerate(pdf.pages, start=1):
+            page_text = page.extract_text() or ""
+            board = ""
+            for line in page_text.splitlines():
+                upper = clean(line).upper()
+                if upper in {"PREMIUM BOARD", "PRIMARY EQUITY MARKET", "GROWTH BOARD"}:
+                    board = upper
+            sector = ""
+            for line in page_text.splitlines():
+                upper = clean(line).upper()
+                if upper in {
+                    "AGRICULTURE", "CONGLOMERATES", "CONSTRUCTION/REAL ESTATE",
+                    "CONSUMER GOODS", "FINANCIAL SERVICES", "HEALTHCARE", "ICT",
+                    "INDUSTRIAL GOODS", "INVESTMENT", "NATURAL RESOURCES",
+                    "OIL AND GAS", "SERVICES", "UTILITIES"
+                }:
+                    sector = upper
+
+            tables = page.extract_tables()
+            for table in tables:
+                if not table:
+                    continue
+                header_index = next((i for i, row in enumerate(table) if is_header([clean(x) for x in row])), None)
+                if header_index is None:
+                    continue
+                header = [clean(x).lower() for x in table[header_index]]
+                def idx(*needles: str) -> int | None:
+                    return next((i for i, h in enumerate(header) if any(n in h for n in needles)), None)
+                symbol_i = idx("symbol")
+                name_i = idx("security name")
+                nominal_i = idx("nominal value")
+                price_i = idx("closing price")
+                shares_i = idx("shares outstanding")
+                cap_i = idx("market cap")
+                if None in (symbol_i, name_i):
+                    continue
+                for row in table[header_index + 1:]:
+                    cells = [clean(x) for x in row]
+                    if len(cells) <= max(symbol_i, name_i):
+                        continue
+                    symbol = cells[symbol_i].upper().replace(" ", "")
+                    name = cells[name_i].upper()
+                    if not symbol or not name or symbol.lower() == "symbol":
+                        continue
+                    if not re.fullmatch(r"[A-Z0-9.\-]{1,20}", symbol):
+                        continue
+                    def cell(i: int | None) -> str:
+                        return cells[i] if i is not None and i < len(cells) else ""
+                    records[symbol] = {
+                        "ticker": symbol,
+                        "company_name": name,
+                        "board": board,
+                        "sector": sector,
+                        "nominal_value": cell(nominal_i),
+                        "closing_price_on_source_date": cell(price_i),
+                        "shares_outstanding_on_source_date": cell(shares_i),
+                        "market_cap_on_source_date": cell(cap_i),
+                        "source_page": str(page_number),
+                    }
+    return list(records.values())
+
+
+def review_classification(row: dict[str, str]) -> tuple[str, str]:
+    name = row["company_name"]
+    sector = row["sector"]
+    if re.search(r"\b(ETF|EXCHANGE TRADED FUND|REAL ESTATE INVESTMENT TRUST|REIT|INFRASTRUCTURE DEBT FUND|INVESTMENT FUND)\b", name, re.I):
+        return "EXCLUDE_CANDIDATE", "Name suggests a fund/REIT; verify legal security type before exclusion."
+    if sector == "INVESTMENT":
+        return "EXCLUDE_CANDIDATE", "Investment-sector classification requires security-type review."
+    return "REVIEW_REQUIRED", "Confirm active listing, issuer status and operating-company eligibility."
 
 
 def write_csv(path: Path, rows: list[dict[str, str]], fields: list[str]) -> None:
@@ -103,13 +138,11 @@ def write_csv(path: Path, rows: list[dict[str, str]], fields: list[str]) -> None
 
 
 def main() -> None:
-    html = fetch_html()
-    records = parse_directory(html)
+    records = parse_pdf(fetch_pdf())
     if len(records) < MIN_EXPECTED_ROWS:
         raise RuntimeError(
-            f"Fail-closed: parsed only {len(records)} unique issuers; expected at least "
-            f"{MIN_EXPECTED_ROWS}. The directory may be paginated or JavaScript-loaded. "
-            "No partial exchange-wide register has been published."
+            f"Fail-closed: extracted {len(records)} unique securities from the official NGX PDF; "
+            f"minimum expected is {MIN_EXPECTED_ROWS}. No register published."
         )
 
     retrieved = datetime.now(timezone.utc).isoformat()
@@ -117,16 +150,13 @@ def main() -> None:
     register_rows = []
     for item in records:
         raw = {
-            "company_name": item.get("company_name", ""),
-            "ticker": item.get("ticker", "").upper(),
-            "sector": item.get("sector", ""),
-            "date_listed": item.get("date_listed", ""),
-            "date_incorporated": item.get("date_incorporated", ""),
+            **item,
             "source_url": SOURCE_URL,
+            "source_as_of": SOURCE_AS_OF,
             "retrieved_at_utc": retrieved,
         }
         raw_rows.append(raw)
-        status, reason = classify_for_review(raw["company_name"])
+        status, reason = review_classification(raw)
         register_rows.append({
             **raw,
             "eligibility_status": status,
@@ -137,30 +167,34 @@ def main() -> None:
 
     fields = list(raw_rows[0].keys())
     write_csv(RAW_CSV, raw_rows, fields)
-    register_fields = fields + ["eligibility_status", "eligibility_reason", "human_review_status", "financial_coverage_status"]
+    register_fields = fields + [
+        "eligibility_status", "eligibility_reason",
+        "human_review_status", "financial_coverage_status"
+    ]
     write_csv(REGISTER_CSV, register_rows, register_fields)
 
-    excluded = sum(x["eligibility_status"] == "EXCLUDE_CANDIDATE" for x in register_rows)
-    pending = len(register_rows) - excluded
-    REPORT.parent.mkdir(parents=True, exist_ok=True)
-    REPORT.write_text(
-        "# ORACLE FINANCE | NGX ISSUER UNIVERSE — DISCOVERY\n\n"
-        f"Retrieved: {retrieved}\n"
-        f"Official source: {SOURCE_URL}\n\n"
-        f"- Unique listed-directory entries parsed: {len(register_rows)}\n"
-        f"- Fund/ETF/REIT exclusion candidates requiring confirmation: {excluded}\n"
-        f"- Other issuers requiring eligibility review: {pending}\n"
-        "- **No entry is yet approved for automated financial comparison.**\n"
-        "- The register is a discovery snapshot, not a claim that all listed entities are operating companies.\n"
-        "- Names, tickers and sectors are copied from the official directory; eligibility remains subject to human review.\n"
-        "- Financial coverage has not yet been assessed.\n\n"
-        "**Next control:** reconcile security type and active listing status, approve eligible operating issuers, "
-        "then map each approved ticker to the latest official financial statement.\n",
-        encoding="utf-8",
+    candidates = sum(r["eligibility_status"] == "EXCLUDE_CANDIDATE" for r in register_rows)
+    report = (
+        "# ORACLE FINANCE | NGX ISSUER UNIVERSE — OFFICIAL DIRECTORY DISCOVERY\n\n"
+        f"- Source: [NGX List of Equities, as of 20 November 2026]({SOURCE_URL})\n"
+        f"- Retrieved: {retrieved}\n"
+        f"- Unique securities extracted: {len(register_rows)}\n"
+        f"- Exclusion candidates requiring confirmation: {candidates}\n"
+        f"- Remaining entries requiring eligibility review: {len(register_rows) - candidates}\n\n"
+        "## Coverage and control notes\n"
+        "- This is an official NGX equities snapshot, not a real-time active-listing check.\n"
+        "- It contains securities, not exclusively operating companies; funds and other vehicles require classification.\n"
+        "- Every entry remains PENDING human eligibility review. No entry is yet approved for automated comparative analysis.\n"
+        "- Prices, shares outstanding and market capitalisation are retained only as source-date reference fields; they are not current quotes.\n"
+        "- Financial-statement coverage has not yet been assessed.\n\n"
+        "**Next control:** reconcile the register against current active listings and security types, approve eligible operating issuers, "
+        "then map each approved ticker to its latest official financial statement.\n"
     )
-    print(f"NGX directory discovery complete: {len(register_rows)} entries.")
-    print(f"Eligibility review required: {len(register_rows)}; exclusion candidates to confirm: {excluded}.")
-    print(f"Created: {RAW_CSV.relative_to(BASE)}, {REGISTER_CSV.relative_to(BASE)}, {REPORT.relative_to(BASE)}")
+    REPORT.parent.mkdir(parents=True, exist_ok=True)
+    REPORT.write_text(report, encoding="utf-8")
+    print(f"NGX official PDF discovery complete: {len(register_rows)} unique securities.")
+    print(f"Eligibility review remains pending for all {len(register_rows)} entries.")
+    print(f"Created {RAW_CSV}, {REGISTER_CSV}, {REPORT}")
 
 
 if __name__ == "__main__":
