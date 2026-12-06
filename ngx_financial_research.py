@@ -1,0 +1,164 @@
+#!/usr/bin/env python3
+"""Evidence-preserving NGX financial statement extraction (phase 1).
+Downloads official NGX statement PDFs and extracts exact statement lines.
+No growth calculations are made until period, currency and column alignment
+can be validated from each source document.
+"""
+from pathlib import Path
+from datetime import datetime
+from zoneinfo import ZoneInfo
+from urllib.parse import urlparse
+import html, json, os, re, time, urllib.request, urllib.error
+import xml.etree.ElementTree as ET
+from pypdf import PdfReader
+
+BASE = Path(__file__).resolve().parent
+FEED = BASE / "docs/oracle-ngx-filings.xml"
+OUT = BASE / "docs/weekly/ngx-financial-statement-extracts.md"
+LAGOS = ZoneInfo("Africa/Lagos")
+HOST = "doclib.ngxgroup.com"
+MAX_REPORTS = 8
+MAX_BYTES = 18 * 1024 * 1024
+MAX_PAGES = 18
+UA = "Oracle Finance NGX Financial Research/1.0 (+mailto:officialoraclefinance@gmail.com)"
+LABELS = [
+    "revenue", "turnover", "gross profit", "operating profit", "profit before tax",
+    "profit before taxation", "profit after tax", "profit for the period",
+    "profit/(loss) for the period", "earnings per share", "basic earnings",
+    "net cash generated from operating activities", "net cash from operating activities",
+    "net cash provided by operating activities", "total assets", "total liabilities",
+    "total equity", "borrowings", "finance costs"
+]
+
+def clean(s):
+    return re.sub(r"\s+", " ", str(s or "")).strip()
+
+def safe_url(url):
+    p = urlparse(url)
+    return p.scheme == "https" and p.hostname == HOST and p.path.lower().startswith("/financial_newsdocs/") and p.path.lower().endswith(".pdf")
+
+def get_pdf(url):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/pdf"})
+    with urllib.request.urlopen(req, timeout=40) as response:
+        ctype = response.headers.get("Content-Type", "").lower()
+        data = response.read(MAX_BYTES + 1)
+    if len(data) > MAX_BYTES:
+        raise ValueError("PDF exceeds 18 MB safety limit")
+    if not data.startswith(b"%PDF"):
+        raise ValueError(f"Response is not a PDF (content type: {ctype or 'unknown'})")
+    return data
+
+def extract_lines(data):
+    from io import BytesIO
+    reader = PdfReader(BytesIO(data), strict=False)
+    lines = []
+    for page in reader.pages[:MAX_PAGES]:
+        text = page.extract_text() or ""
+        for line in text.splitlines():
+            line = clean(line)
+            if line:
+                lines.append(line)
+    return lines, len(reader.pages)
+
+def is_metric_line(line):
+    low = line.lower().strip(" :.-")
+    return any(re.match(r"^" + re.escape(label) + r"\b", low) for label in LABELS)
+
+def main():
+    if not FEED.exists():
+        raise SystemExit("NGX RSS feed missing; run the NGX monitor first.")
+    root = ET.parse(FEED).getroot()
+    candidates, seen = [], set()
+    for node in root.findall("./channel/item"):
+        title = clean(node.findtext("title"))
+        desc = clean(node.findtext("description"))
+        link = clean(node.findtext("link"))
+        if not title or not link or link in seen or not safe_url(link):
+            continue
+        seen.add(link)
+        if not re.search(r"financial statement|financial statements|annual report|interim report", title + " " + desc, re.I):
+            continue
+        candidates.append((title, desc, link, clean(node.findtext("pubDate"))))
+    lines = [
+        "# ORACLE FINANCE | NGX FINANCIAL STATEMENT RESEARCH",
+        f"Generated: {datetime.now(LAGOS).strftime('%d %b %Y, %H:%M WAT')}",
+        "",
+        "## Scope and evidence standard",
+        "This first-stage engine retrieves PDF financial statements from the official NGX document library and extracts exact source lines for key financial-statement items. Each excerpt remains linked to its original document.",
+        "",
+        "**No automated growth rates are published in this phase.** NGX PDFs can present multiple periods, cumulative and standalone quarters, currencies and scales in the same table. A number is not comparable until the column heading, reporting duration, currency and unit are confirmed.",
+        ""
+    ]
+    processed = 0
+    for title, desc, link, pubdate in candidates[:MAX_REPORTS]:
+        lines += [f"## {title}", f"NGX feed date: {pubdate or 'not stated'}", f"Disclosure type: {desc or 'not stated'}", f"Original NGX document: {link}", ""]
+        try:
+            data = get_pdf(link)
+            extracted, page_count = extract_lines(data)
+            lines.append(f"PDF pages: {page_count}; text inspected: first {min(page_count, MAX_PAGES)} page(s).")
+            matched = [x for x in extracted if is_metric_line(x)]
+            if matched:
+                lines.append("**Extracted statement lines (verbatim text):**")
+                lines.extend(f"- {x}" for x in matched[:35])
+            else:
+                lines.append("No recognised standard statement-line labels were extracted. The PDF may be image-based, use different labels, or require manual review.")
+            processed += 1
+        except (urllib.error.URLError, TimeoutError, ValueError, OSError, Exception) as exc:
+            lines.append(f"Extraction unavailable: {type(exc).__name__}: {clean(exc)[:220]}")
+        lines.append("")
+        time.sleep(0.25)
+    if not candidates:
+        lines.append("No financial-statement PDFs were found in the current NGX feed.")
+    lines += [
+        "---",
+        "## Metrics targeted for later comparison",
+        "- Revenue / turnover",
+        "- Gross profit and operating profit",
+        "- Profit before tax and profit after tax",
+        "- Earnings per share",
+        "- Operating cash flow",
+        "- Total assets, total liabilities and borrowings",
+        "",
+        "## Controls and limitations",
+        "- Only HTTPS PDF links on doclib.ngxgroup.com under /Financial_NewsDocs/ are accepted.",
+        "- Maximum 8 documents per run; maximum 18 MB and first 18 pages per document.",
+        "- Extracted text is not independently audited and may omit table layout or scanned pages.",
+        "- No currency conversion, period inference, unit inference, growth calculation or investment conclusion is made.",
+        "- A human/structured-table validation stage is required before publishing comparative metrics.",
+        "",
+        f"Documents successfully processed: {processed} of {min(len(candidates), MAX_REPORTS)} selected.",
+        "",
+        "**ORACLE FINANCE**",
+        "*Beyond the headlines. Into the intelligence.*",
+        "**Knowledge, Invest Smarter.**"
+    ]
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    report = "\n".join(lines) + "\n"
+    OUT.write_text(report, encoding="utf-8")
+    token = "".join(os.environ.get("TELEGRAM_BOT_TOKEN", "").split())
+    chat = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
+    if not token or not chat:
+        raise SystemExit("Telegram secrets are missing.")
+    plain = re.sub(r"\*\*", "", report)
+    chunks, current = [], ""
+    for line in plain.splitlines():
+        if len(current) + len(line) + 1 > 3800:
+            if current:
+                chunks.append(current)
+            current = ""
+        current += line + "\n"
+    if current:
+        chunks.append(current)
+    for chunk in chunks:
+        payload = __import__("urllib.parse", fromlist=["urlencode"]).urlencode({
+            "chat_id": chat, "text": chunk, "disable_web_page_preview": "true"
+        }).encode()
+        req = urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage", data=payload)
+        with urllib.request.urlopen(req, timeout=30) as response:
+            result = json.loads(response.read().decode())
+        if not result.get("ok"):
+            raise RuntimeError("Telegram rejected NGX financial statement research report.")
+    print(f"Delivered NGX statement extraction report; processed {processed} document(s).")
+
+if __name__ == "__main__":
+    main()
