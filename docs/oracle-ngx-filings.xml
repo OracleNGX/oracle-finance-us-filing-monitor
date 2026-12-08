@@ -3,7 +3,13 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Tue, 08 Dec 2026 14:30:42 +0000</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 15:38:02 +0000</lastBuildDate>
+<item>
+<title>LINKAGE ASSURANCE PLC (LINKASSURE) | LINKAGE ASSURANCE PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/100_CERTIFICATION_FOR_EARNINGS_FORECAST_FOR_FIRST_QUARTER_2027.pdf</link>
+<description>EarningForcast | ISIN: NGLINKASSUR7</description>
+<pubDate>Tue, 08 Dec 2026 15:25:02 +0000</pubDate>
+</item>
 <item>
 <title>PZ CUSSONS NIGERIA PLC (PZ) | PZ CUSSONS NIGERIA PLC- NOTICES OF BOARD MEETING (BM) - NOTICE</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/48489_PZ_CUSSONS_NIGERIA_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf</link>
@@ -2997,11 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/47189_CORNERSTONE_INSURANCE_PLC-2025_AFS-_EARNINGS_RELEASE_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
 <description>Corporate Actions | ISIN: NGCORNERST03</description>
 <pubDate>Wed, 17 Jun 2026 15:00:04 +0000</pubDate>
-</item>
-<item>
-<title>C AND I LEASING PLC. (CILEASING) | C AND I LEASING PLC.-2025 AGM RESOLUTIONS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/47188_C_AND_I_LEASING_PLC.-2025_AGM_RESOLUTIONS_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
-<description>Corporate Actions | ISIN: NGCILEASING2</description>
-<pubDate>Wed, 17 Jun 2026 14:20:04 +0000</pubDate>
 </item>
 </channel></rss>
