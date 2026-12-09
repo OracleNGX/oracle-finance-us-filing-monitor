@@ -87,7 +87,7 @@ def extract_directory():
                 const wrapper=t.closest('.dataTables_wrapper') || t.parentElement;
                 const info=(wrapper && wrapper.innerText) || document.body.innerText;
                 return {headers:h, indices:{ci,ti,si,li,ii}, all, visible,
-                        plugin, tableId:t.id || '', info:info.slice(-1200)};
+                        plugin, dtPages, dtTotal, tableId:t.id || '', info:info.slice(-1200)};
               }
               return {error:'No rendered company/ticker table found',
                       tables:tables.length, body:document.body.innerText.slice(0,2500)};
@@ -161,16 +161,26 @@ def extract_directory():
                     disabled = next_btn.is_disabled() if next_btn.evaluate("(e)=>e.tagName==='BUTTON'") else False
                     if "disabled" in cls or aria == "true" or disabled:
                         break
-                    before = len(rows)
+                    first_before = current[0] if current else None
                     next_btn.click(timeout=10000)
-                    page.wait_for_timeout(350)
-                    if len(rows) == before:
+                    page.wait_for_timeout(900)
+                    next_rows = page.evaluate("""() => {
+                      const t=[...document.querySelectorAll('table')].find(t => {
+                        const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
+                        return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
+                      });
+                      return t ? [...t.querySelectorAll('tbody tr')].map(tr =>
+                        [...tr.cells].map(td=>td.innerText.trim())) : [];
+                    }""")
+                    if not next_rows or next_rows[0] == first_before:
                         break
 
             body_text = page.locator("body").inner_text()
             m = re.search(r"Showing\s+\d+\s+to\s+\d+\s+of\s+(\d+)\s+entries", body_text, re.I)
             if m:
                 total_entries = int(m.group(1))
+            if total_entries is None and table_info.get("dtTotal") is not None:
+                total_entries = int(table_info["dtTotal"])
             diagnostics["footer_total"] = total_entries
             diagnostics["table_plugin"] = table_info.get("plugin")
         finally:
