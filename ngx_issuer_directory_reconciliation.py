@@ -70,13 +70,17 @@ def extract_directory():
                 const si=low.findIndex(x=>x.includes('sector'));
                 const li=low.findIndex(x=>x.includes('date listed'));
                 const ii=low.findIndex(x=>x.includes('date incorporated'));
-                let all=null, plugin='dom';
+                let all=null, plugin='dom', dtPages=null, dtTotal=null;
                 if(window.jQuery && window.jQuery.fn && window.jQuery.fn.dataTable &&
                    window.jQuery.fn.dataTable.isDataTable(t)) {
                   const api=window.jQuery(t).DataTable();
+                  const info=api.page.info();
+                  dtPages=info.pages;
+                  dtTotal=info.recordsDisplay;
                   all=api.rows({search:'applied'}).nodes().toArray().map(tr =>
                     [...tr.cells].map(td=>td.innerText.trim()));
-                  plugin='datatables-all-rows';
+                  plugin=api.settings()[0].oFeatures.bServerSide
+                    ? 'datatables-server-side' : 'datatables-client-side';
                 }
                 const visible=[...t.querySelectorAll('tbody tr')].map(tr =>
                   [...tr.cells].map(td=>td.innerText.trim()));
@@ -106,6 +110,31 @@ def extract_directory():
 
             if table_info.get("all") is not None:
                 raw_rows = table_info["all"]
+                expected = table_info.get("dtTotal") or total_entries
+                if expected and len(raw_rows) < expected and table_info.get("dtPages"):
+                    # Server-side DataTables expose only the current page in the DOM.
+                    # Visit every page and wait for the draw event before collecting rows.
+                    raw_rows = []
+                    for page_index in range(int(table_info["dtPages"])):
+                        current = page.evaluate("""async (pageNo) => {
+                          const t=[...document.querySelectorAll('table')].find(t => {
+                            const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
+                            return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
+                          });
+                          const api=window.jQuery(t).DataTable();
+                          if(api.page.info().page !== pageNo) {
+                            await new Promise(resolve => {
+                              let finished=false;
+                              const done=()=>{if(!finished){finished=true;resolve();}};
+                              window.jQuery(t).one('draw.dt',done);
+                              api.page(pageNo).draw('page');
+                              setTimeout(done,12000);
+                            });
+                          }
+                          return [...t.querySelectorAll('tbody tr')].map(tr =>
+                            [...tr.cells].map(td=>td.innerText.trim()));
+                        }""", page_index)
+                        raw_rows.extend(current)
                 rows = [r for r in (pack(x) for x in raw_rows) if r and r["ticker"]]
             else:
                 # Traverse pages. The site's visible footer reports the total.
