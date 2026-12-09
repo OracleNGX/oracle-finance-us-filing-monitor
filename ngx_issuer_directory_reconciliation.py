@@ -12,7 +12,8 @@ import re
 from collections import defaultdict
 from datetime import datetime, timezone
 from pathlib import Path
-from playwright.sync_api import sync_playwright, TimeoutError as PlaywrightTimeoutError
+import requests
+from bs4 import BeautifulSoup
 
 BASE = Path(__file__).resolve().parent
 SOURCE = BASE / "data/ngx-issuer-register.csv"
@@ -20,7 +21,7 @@ DIRECTORY_CSV = BASE / "data/ngx-official-listed-companies-directory.csv"
 AUDIT = BASE / "data/ngx-issuer-phase2c-audit.csv"
 BATCH_DIR = BASE / "data/ngx-issuer-phase2c-review-batches"
 REPORT = BASE / "docs/weekly/ngx-issuer-phase2c.md"
-DIRECTORY_URL = "https://ngxgroup.com/listed-companies/"
+DIRECTORY_URL = "https://ngxgroup.com/exchange/trade/equities/listed-companies/"
 BATCH_SIZE = 25
 EXPECTED_SOURCE_ROWS = 146
 
@@ -37,172 +38,70 @@ def norm(value: str) -> str:
     return " ".join(value.split())
 
 def extract_directory():
-    diagnostics = {}
-    rows = []
-    total_entries = None
-    with sync_playwright() as p:
-        browser = p.chromium.launch(headless=True)
-        page = browser.new_page(viewport={"width": 1440, "height": 1000})
+    """Fetch actual NGX directory rows; fail closed on partial or empty data."""
+    diagnostics={"attempts":[]}
+    session=requests.Session()
+    session.headers.update({
+        "User-Agent":"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131.0 Safari/537.36",
+        "Accept":"text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8",
+        "Accept-Language":"en-US,en;q=0.9",
+    })
+    urls=[
+        "https://ngxgroup.com/exchange/trade/equities/listed-companies/",
+        "https://ngxgroup.com/listed-companies/",
+    ]
+    for url in urls:
         try:
-            page.goto(DIRECTORY_URL, wait_until="domcontentloaded", timeout=60000)
-            try:
-                page.wait_for_function(
-                    """() => [...document.querySelectorAll('table')].some(t => {
-                      const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
-                      return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
-                    })""",
-                    timeout=45000
-                )
-            except PlaywrightTimeoutError:
-                page.wait_for_timeout(5000)
-
-            # Use the rendered table (not the profile page's JavaScript shell).
-            # If DataTables is present, retrieve all filtered row nodes, including
-            # rows on hidden pagination pages. Otherwise traverse the Next control.
-            table_info = page.evaluate("""() => {
-              const tables=[...document.querySelectorAll('table')];
-              for (const t of tables) {
-                const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.trim());
-                const low=h.map(x=>x.toLowerCase());
-                const ci=low.findIndex(x=>x.includes('company'));
-                const ti=low.findIndex(x=>x.includes('ticker'));
-                if(ci<0 || ti<0) continue;
-                const si=low.findIndex(x=>x.includes('sector'));
-                const li=low.findIndex(x=>x.includes('date listed'));
-                const ii=low.findIndex(x=>x.includes('date incorporated'));
-                let all=null, plugin='dom', dtPages=null, dtTotal=null;
-                if(window.jQuery && window.jQuery.fn && window.jQuery.fn.dataTable &&
-                   window.jQuery.fn.dataTable.isDataTable(t)) {
-                  const api=window.jQuery(t).DataTable();
-                  const info=api.page.info();
-                  dtPages=info.pages;
-                  dtTotal=info.recordsDisplay;
-                  all=api.rows({search:'applied'}).nodes().toArray().map(tr =>
-                    [...tr.cells].map(td=>td.innerText.trim()));
-                  plugin=api.settings()[0].oFeatures.bServerSide
-                    ? 'datatables-server-side' : 'datatables-client-side';
-                }
-                const visible=[...t.querySelectorAll('tbody tr')].map(tr =>
-                  [...tr.cells].map(td=>td.innerText.trim()));
-                const wrapper=t.closest('.dataTables_wrapper') || t.parentElement;
-                const info=(wrapper && wrapper.innerText) || document.body.innerText;
-                return {headers:h, indices:{ci,ti,si,li,ii}, all, visible,
-                        plugin, dtPages, dtTotal, tableId:t.id || '', info:info.slice(-1200)};
-              }
-              return {error:'No rendered company/ticker table found',
-                      tables:tables.length, body:document.body.innerText.slice(0,2500)};
-            }""")
-            diagnostics["table"] = table_info
-            if table_info.get("error"):
-                raise RuntimeError("Official NGX directory table was not rendered: " + str(table_info))
-            ix = table_info["indices"]
-
-            def pack(raw):
-                if len(raw) <= max(ix.values()):
-                    return None
-                return {
-                    "company_name": raw[ix["ci"]].strip(),
-                    "ticker": raw[ix["ti"]].strip().upper(),
-                    "sector": raw[ix["si"]].strip() if ix["si"] >= 0 else "",
-                    "date_listed": raw[ix["li"]].strip() if ix["li"] >= 0 else "",
-                    "date_incorporated": raw[ix["ii"]].strip() if ix["ii"] >= 0 else "",
-                }
-
-            if table_info.get("all") is not None:
-                raw_rows = table_info["all"]
-                expected = table_info.get("dtTotal") or total_entries
-                if expected and len(raw_rows) < expected and table_info.get("dtPages"):
-                    # Server-side DataTables expose only the current page in the DOM.
-                    # Visit every page and wait for the draw event before collecting rows.
-                    raw_rows = []
-                    for page_index in range(int(table_info["dtPages"])):
-                        current = page.evaluate("""async (pageNo) => {
-                          const t=[...document.querySelectorAll('table')].find(t => {
-                            const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
-                            return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
-                          });
-                          const api=window.jQuery(t).DataTable();
-                          if(api.page.info().page !== pageNo) {
-                            await new Promise(resolve => {
-                              let finished=false;
-                              const done=()=>{if(!finished){finished=true;resolve();}};
-                              window.jQuery(t).one('draw.dt',done);
-                              api.page(pageNo).draw('page');
-                              setTimeout(done,12000);
-                            });
-                          }
-                          return [...t.querySelectorAll('tbody tr')].map(tr =>
-                            [...tr.cells].map(td=>td.innerText.trim()));
-                        }""", page_index)
-                        raw_rows.extend(current)
-                rows = [r for r in (pack(x) for x in raw_rows) if r and r["ticker"]]
-            else:
-                # Traverse pages. The site's visible footer reports the total.
-                for page_no in range(1, 20):
-                    current = page.evaluate("""() => {
-                      const t=[...document.querySelectorAll('table')].find(t => {
-                        const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
-                        return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
-                      });
-                      if(!t) return [];
-                      return [...t.querySelectorAll('tbody tr')].map(tr =>
-                        [...tr.cells].map(td=>td.innerText.trim()));
-                    }""")
-                    rows.extend(r for r in (pack(x) for x in current) if r and r["ticker"])
-                    info = page.locator("body").inner_text()
-                    m = re.search(r"Showing\s+\d+\s+to\s+\d+\s+of\s+(\d+)\s+entries", info, re.I)
-                    if m:
-                        total_entries = int(m.group(1))
-                    next_btn = page.locator("li.next a, li.next button, a.next, button.next, .paginate_button.next, a[aria-label='Next'], button[aria-label='Next']").first
-                    if next_btn.count() == 0:
-                        break
-                    cls = (next_btn.get_attribute("class") or "").lower()
-                    aria = (next_btn.get_attribute("aria-disabled") or "").lower()
-                    disabled = next_btn.is_disabled() if next_btn.evaluate("(e)=>e.tagName==='BUTTON'") else False
-                    if "disabled" in cls or aria == "true" or disabled:
-                        break
-                    first_before = current[0] if current else None
-                    next_btn.click(timeout=10000)
-                    page.wait_for_timeout(900)
-                    next_rows = page.evaluate("""() => {
-                      const t=[...document.querySelectorAll('table')].find(t => {
-                        const h=[...t.querySelectorAll('thead th')].map(x=>x.innerText.toLowerCase());
-                        return h.some(x=>x.includes('company')) && h.some(x=>x.includes('ticker'));
-                      });
-                      return t ? [...t.querySelectorAll('tbody tr')].map(tr =>
-                        [...tr.cells].map(td=>td.innerText.trim())) : [];
-                    }""")
-                    if not next_rows or next_rows[0] == first_before:
-                        break
-
-            body_text = page.locator("body").inner_text()
-            m = re.search(r"Showing\s+\d+\s+to\s+\d+\s+of\s+(\d+)\s+entries", body_text, re.I)
-            if m:
-                total_entries = int(m.group(1))
-            if total_entries is None and table_info.get("dtTotal") is not None:
-                total_entries = int(table_info["dtTotal"])
-            diagnostics["footer_total"] = total_entries
-            diagnostics["table_plugin"] = table_info.get("plugin")
-        finally:
-            browser.close()
-
-    # De-duplicate identical DOM rows while retaining conflicting duplicates for audit.
-    unique = {}
-    for row in rows:
-        key=(row["ticker"], row["company_name"], row["sector"])
-        unique[key]=row
-    rows=list(unique.values())
-    if not rows:
-        raise RuntimeError("NGX directory extraction returned zero data rows.")
-    if total_entries is not None and len(rows) != total_entries:
-        raise RuntimeError(f"Directory extraction incomplete: collected {len(rows)} unique rows; footer reports {total_entries}.")
-    if total_entries is None and len(rows) < 100:
-        raise RuntimeError(f"Directory extraction incomplete: collected only {len(rows)} records and no total count was found.")
-    tickers=[r["ticker"] for r in rows]
-    if len(tickers) != len(set(tickers)):
-        raise RuntimeError("Duplicate tickers detected in official directory response; manual review required.")
-    return rows, diagnostics
-
+            response=session.get(url,timeout=45)
+            diag={"url":url,"status":response.status_code,"final_url":response.url,
+                  "content_type":response.headers.get("Content-Type",""),
+                  "body_bytes":len(response.content)}
+            diagnostics["attempts"].append(diag)
+            response.raise_for_status()
+            if len(response.content)<1000:
+                diag["error"]="Response body too small"; continue
+            soup=BeautifulSoup(response.text,"html.parser")
+            selected=None
+            for table in soup.find_all("table"):
+                headers=[x.get_text(" ",strip=True).lower() for x in table.find_all("th")]
+                ci=next((i for i,x in enumerate(headers) if "company" in x),-1)
+                ti=next((i for i,x in enumerate(headers) if "ticker" in x),-1)
+                if ci>=0 and ti>=0:
+                    selected=(table,headers,ci,ti); break
+            if not selected:
+                diag["error"]="No Company/Ticker table in HTML"; continue
+            table,headers,ci,ti=selected
+            si=next((i for i,x in enumerate(headers) if "sector" in x),-1)
+            li=next((i for i,x in enumerate(headers) if "date listed" in x),-1)
+            ii=next((i for i,x in enumerate(headers) if "date incorporated" in x),-1)
+            rows=[]
+            for tr in table.find_all("tr"):
+                cells=[x.get_text(" ",strip=True) for x in tr.find_all(["td","th"])]
+                if len(cells)<=max(ci,ti): continue
+                company,ticker=cells[ci].strip(),cells[ti].strip().upper()
+                if not company or not ticker or company.lower()=="company": continue
+                def val(index): return cells[index].strip() if index>=0 and index<len(cells) else ""
+                rows.append({"company_name":company,"ticker":ticker,"sector":val(si),
+                             "date_listed":val(li),"date_incorporated":val(ii)})
+            text_body=soup.get_text(" ",strip=True)
+            match=re.search(r"Showing\\s+\\d+\\s+to\\s+\\d+\\s+of\\s+(\\d+)\\s+entries",text_body,re.I)
+            expected=int(match.group(1)) if match else None
+            rows=list({(r["ticker"],r["company_name"],r["sector"]):r for r in rows}.values())
+            diag["table_rows"]=len(rows); diag["directory_total"]=expected
+            if expected is not None and len(rows)!=expected:
+                diag["error"]=f"Partial HTML table: {len(rows)} of {expected}"; continue
+            if len(rows)<100:
+                diag["error"]=f"Only {len(rows)} records extracted; incomplete"; continue
+            if len({r["ticker"] for r in rows})!=len(rows):
+                raise RuntimeError("Duplicate tickers in official directory response")
+            diagnostics["successful_url"]=url
+            diagnostics["footer_total"]=expected or len(rows)
+            diagnostics["extraction_method"]="official NGX directory HTML via requests/BeautifulSoup"
+            return rows,diagnostics
+        except requests.RequestException as exc:
+            diagnostics["attempts"].append({"url":url,"error":str(exc)})
+    raise RuntimeError("Could not extract a complete official NGX directory. "+json.dumps(diagnostics))
+    
 def write_csv(path: Path, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     if not rows:
