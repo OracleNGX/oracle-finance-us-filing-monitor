@@ -198,7 +198,30 @@ def build_recap(items, now):
             lines.append(disclosure_line(item, include_description=True))
     else:
         lines.append("- No P1/P2 items. The complete feed remains available for routine and monitoring disclosures.")
-    lines += ["", "## 5. Cross-market disclosure signals"]
+    lines += ["", "## 5. Event dates and corporate-action follow-through"]
+    upcoming = []
+    for item in selected:
+        for label in event_dates(item, now, now + timedelta(days=30)):
+            upcoming.append((label, item))
+    upcoming.sort(key=lambda pair: (pair[0], PRIORITY_ORDER.get(pair[1]["priority"], 4)))
+    if upcoming:
+        for label, item in upcoming[:20]:
+            lines.append(f"- **{label} — {item['market']} ({item['priority']})**: {item['title']}. [Original disclosure]({item['link']})")
+    else:
+        lines.append("- No explicit future dates within 30 days were extracted from feed titles/descriptions. This is not confirmation that no dates exist; inspect original filings.")
+    lines += ["", "## 6. Analytical verification priorities"]
+    verification = {
+        "Dividends & corporate actions": "Separate announcement, qualification, register, ex-dividend and payment dates; confirm amount, approvals and conditions.",
+        "Financial results": "Align reporting period, audited/interim status, group/company basis, units and comparative periods before interpreting performance.",
+        "Capital raising & offers": "Verify offer size, price, dilution, use of proceeds, underwriting, approvals and completion status.",
+        "Mergers & acquisitions": "Check consideration, conditions precedent, regulatory approvals, timetable and whether completion is confirmed.",
+        "Board & governance": "Confirm role, effective date, committee responsibilities and whether the notice is an appointment, resignation or nomination.",
+        "Material developments": "Establish confirmed facts, stated financial exposure, operational impact, legal status and remaining conditions."
+    }
+    for category, count in cats.items():
+        if category in verification:
+            lines.append(f"- **{category} ({count}):** {verification[category]}")
+    lines += ["", "## 7. Cross-market disclosure signals"]
     signals = cross_market_signals(selected)
     if signals:
         for category, markets in signals:
@@ -307,7 +330,24 @@ def build_prep(items, now):
             lines.append(f"- **{label} — {item['market']}**: {item['title']}. [Original disclosure]({item['link']})")
     else:
         lines.append("- No explicit future event dates were identified in the captured disclosures for the next seven days. This is not confirmation that no events are scheduled; check issuer and exchange notices for updates.")
-    lines += ["", "## 4. Cross-market disclosure signals"]
+    lines += ["", "## 4. Strategic watchlist and decision gates"]
+    prep_checks = {
+        "Dividends & corporate actions": "Track qualification, register and payment dates separately; verify declared amounts and outstanding approvals.",
+        "Financial results": "Check reporting calendars and compare only aligned periods, units and group/company bases; review cash generation alongside earnings.",
+        "Capital raising & offers": "Monitor offer timetable, subscription/acceptance deadlines, pricing, dilution and regulatory approvals.",
+        "Mergers & acquisitions": "Track conditions precedent, regulatory review, shareholder approvals and confirmed completion notices.",
+        "Board & governance": "Monitor effective dates, leadership transitions and any subsequent clarification of responsibilities.",
+        "Material developments": "Look for quantified financial impact, operational milestones, legal/regulatory decisions and issuer updates."
+    }
+    carried_categories = category_counts(recent)
+    if carried_categories:
+        for category, count in carried_categories.items():
+            if category in prep_checks:
+                lines.append(f"- **{category} ({count} recent disclosure(s)):** {prep_checks[category]}")
+    else:
+        lines.append("- No classified corporate themes were captured in the recent feed window. Maintain routine issuer and exchange monitoring.")
+    lines.append("A watch item remains open until its stated date passes or the issuer/regulator confirms its status. Do not treat a proposed event as completed.")
+    lines += ["", "## 5. Cross-market disclosure signals"]
     signals = cross_market_signals(recent)
     if signals:
         for category, markets in signals:
