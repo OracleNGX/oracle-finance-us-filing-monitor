@@ -9,7 +9,9 @@ on:
         options:
           - recap
           - prep
+          - midweek
   schedule:
+    - cron: "0 16 * * 3"
     - cron: "0 16 * * 5"
     - cron: "0 16 * * 0"
 permissions:
@@ -33,6 +35,7 @@ jobs:
       - name: Validate weekly reporting and SEC research engines
         run: python -m py_compile weekly_market_intelligence.py sec_fundamentals_research.py sec_comparative_fundamentals.py ngx_financial_research.py ngx_comparative_pilot.py ngx_expanded_comparative.py
       - name: Build and deliver SEC fundamentals snapshot to Financial Intelligence bot
+        if: inputs.edition != 'midweek'
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
@@ -40,6 +43,7 @@ jobs:
           SEC_USER_AGENT: Oracle Finance research contact officialoraclefinance@gmail.com
         run: python sec_fundamentals_research.py
       - name: Build and deliver comparative SEC fundamentals to Financial Intelligence bot
+        if: inputs.edition != 'midweek'
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
@@ -47,19 +51,23 @@ jobs:
           SEC_USER_AGENT: Oracle Finance research contact officialoraclefinance@gmail.com
         run: python sec_comparative_fundamentals.py
       - name: Install NGX PDF extraction dependency
+        if: inputs.edition != 'midweek'
         run: pip install "pypdf>=5.0,<7"
       - name: Build and deliver NGX financial statement extracts to Financial Intelligence bot
+        if: inputs.edition != 'midweek'
         continue-on-error: true
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_financial_research.py
       - name: Build and deliver verified NGX comparative pilot to Financial Intelligence bot
+        if: inputs.edition != 'midweek'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python ngx_comparative_pilot.py
       - name: Build and deliver expanded NGX comparative fundamentals to Financial Intelligence bot
+        if: inputs.edition != 'midweek'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
