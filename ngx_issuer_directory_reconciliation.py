@@ -153,7 +153,7 @@ def extract_directory():
                     m = re.search(r"Showing\s+\d+\s+to\s+\d+\s+of\s+(\d+)\s+entries", info, re.I)
                     if m:
                         total_entries = int(m.group(1))
-                    next_btn = page.locator("a.next, button.next, .paginate_button.next, a[aria-label='Next'], button[aria-label='Next']").first
+                    next_btn = page.locator("li.next a, li.next button, a.next, button.next, .paginate_button.next, a[aria-label='Next'], button[aria-label='Next']").first
                     if next_btn.count() == 0:
                         break
                     cls = (next_btn.get_attribute("class") or "").lower()
@@ -217,6 +217,9 @@ def main():
     source=read_csv(SOURCE)
     if len(source) != EXPECTED_SOURCE_ROWS:
         raise RuntimeError(f"Fail-closed: expected {EXPECTED_SOURCE_ROWS} source register rows; found {len(source)}.")
+    source_tickers=[r.get("ticker","").strip().upper() for r in source]
+    if len(source_tickers) != len(set(source_tickers)):
+        raise RuntimeError("Duplicate tickers detected in source register; no directory comparison was written.")
     live, diagnostics=extract_directory()
     fetched_at=datetime.now(timezone.utc).isoformat()
     for r in live:
