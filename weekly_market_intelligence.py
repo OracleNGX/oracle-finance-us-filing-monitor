@@ -460,7 +460,6 @@ def build_midweek(items, now):
         "The mid-week assessment is not a headline count. It is an evidence check: what was disclosed, what is material, what remains conditional and what investors should verify next. Filing activity is not a proxy for market performance.\n\n"
         "Beyond the headlines. Into the intelligence.\nKnowledge, Invest Smarter.\n\n"
         "#OracleFinance #GlobalMarkets #NGX #USMarkets #ChinaMarkets #MarketIntelligence #CorporateDisclosures #InvestorEducation"
-    )
     xpost = clip(
         "ORACLE FINANCE | MID-WEEK INTELLIGENCE\n"
         f"{len(selected)} dated disclosures captured; {len(p1)} P1 and {len(p2)} P2 priorities. "
