@@ -47,4 +47,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ngx-issuer-phase2c-audit.csv data/ngx-issuer-phase2c-review-batches docs/weekly/ngx-issuer-phase2c.md
           git commit -m "Add NGX Phase 2C issuer profile verification"
+          # Another workflow or maintainer may update main while this job runs.
+          # Rebase this audit commit onto the latest remote main; never force-push.
+          git fetch origin main
+          git rebase origin/main
           git push origin HEAD:main
