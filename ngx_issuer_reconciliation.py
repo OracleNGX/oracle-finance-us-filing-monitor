@@ -120,7 +120,7 @@ def main():
     for key in CORRECTIONS:
         if key not in [item[0].split(" — ")[0].strip().upper() for item in applied]:
             fix=CORRECTIONS[key]
-            out += [f"- **{fix["ticker"]} — {fix["company_name"]}** (already corrected; verified against the configured official-directory mapping)"]
+            out += [f"- **{fix['ticker']} — {fix['company_name']}** (already corrected; verified against the configured official-directory mapping)"]
     out += [
         "",
         "## Reconciliation outcome",
