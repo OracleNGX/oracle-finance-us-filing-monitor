@@ -3,7 +3,19 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Wed, 09 Dec 2026 09:15:37 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 11:02:09 +0000</lastBuildDate>
+<item>
+<title>FCMB GROUP PLC (FCMB) | FCMB GROUP PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/66_FCMB_GROUP_PLC_1Q2027_EARNINGS_FORECAST.pdf</link>
+<description>EarningForcast | ISIN: NGFCMB000005</description>
+<pubDate>Wed, 09 Dec 2026 09:30:02 +0000</pubDate>
+</item>
+<item>
+<title>Caverton Offshore Support Group Plc (Caverton) | CAVERTON OFFSHORE SUPPORT GROUP PLC-APPOINTMENT OF EXTERNAL AUDITORS</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48493_CAVERTON_OFFSHORE_SUPPORT_GROUP_PLC-APPOINTMENT_OF_EXTERNAL_AUDITORS_CORPORATE_ACTIONS_DECEMBER_2026.pdf</link>
+<description>Corporate Actions | ISIN: NGCAVERTON07</description>
+<pubDate>Wed, 09 Dec 2026 09:20:02 +0000</pubDate>
+</item>
 <item>
 <title>FIDELITY BANK PLC (FIDELITYBK) | FIDELITY BANK PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2026</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/48494_FIDELITY_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf</link>
@@ -2991,17 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/47194_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_JUNE_2026.pdf</link>
 <description>Board Meeting (BM) | ISIN: NGSTERLNHCO9</description>
 <pubDate>Thu, 18 Jun 2026 08:58:37 +0000</pubDate>
-</item>
-<item>
-<title>UAC OF NIGERIA PLC. (UACN) | UAC OF NIGERIA PLC. DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/173_Share_Dealing_-_Ayomipo.pdf</link>
-<description>DirectorsDealings | ISIN: NGUACN000006</description>
-<pubDate>Wed, 17 Jun 2026 17:55:05 +0000</pubDate>
-</item>
-<item>
-<title>GUINNESS NIG PLC (GUINNESS) | GUINNESS NIG PLC DIRECTORSDEALINGS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/81_Guinness_Nigeria_Plc_-_Share_Dealing_Notification_-_Executive_Director.pdf</link>
-<description>DirectorsDealings | ISIN: NGGUINNESS07</description>
-<pubDate>Wed, 17 Jun 2026 15:50:05 +0000</pubDate>
 </item>
 </channel></rss>
