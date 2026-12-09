@@ -9,20 +9,23 @@ concurrency:
 jobs:
   verify:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
         with:
           ref: main
+          fetch-depth: 0
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Install verification dependencies
-        run: python -m pip install "requests>=2.31,<3" "beautifulsoup4>=4.12,<5"
-      - name: Cross-check every issuer against official NGX company profiles
-        run: python ngx_issuer_phase2c.py
+      - name: Install browser verification dependency
+        run: |
+          python -m pip install "playwright>=1.50,<2"
+          python -m playwright install --with-deps chromium
+      - name: Reconcile all issuers against the rendered official NGX directory
+        run: python ngx_issuer_directory_reconciliation.py
       - name: Send Phase 2C report to Financial Intelligence bot
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
@@ -45,7 +48,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/ngx-issuer-phase2c-audit.csv data/ngx-issuer-phase2c-review-batches docs/weekly/ngx-issuer-phase2c.md
+          git add data/ngx-official-listed-companies-directory.csv data/ngx-issuer-phase2c-audit.csv data/ngx-issuer-phase2c-review-batches docs/weekly/ngx-issuer-phase2c.md ngx_issuer_directory_reconciliation.py
           git commit -m "Add NGX Phase 2C issuer profile verification"
           # Another workflow or maintainer may update main while this job runs.
           # Rebase this audit commit onto the latest remote main; never force-push.
