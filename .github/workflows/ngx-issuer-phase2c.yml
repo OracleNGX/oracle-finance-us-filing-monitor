@@ -49,7 +49,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/ngx-official-listed-companies-directory.csv data/ngx-issuer-phase2c-audit.csv data/ngx-issuer-phase2c-review-batches docs/weekly/ngx-issuer-phase2c.md ngx_issuer_directory_reconciliation.py
-          git commit -m "Add NGX Phase 2C issuer profile verification"
+          git commit -m "Reconcile NGX issuers against official listed-companies directory"
           # Another workflow or maintainer may update main while this job runs.
           # Rebase this audit commit onto the latest remote main; never force-push.
           git fetch origin main
