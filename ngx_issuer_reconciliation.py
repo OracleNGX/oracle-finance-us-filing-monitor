@@ -44,9 +44,10 @@ def main():
     rows=read_csv(REGISTER)
     if len(rows) != OFFICIAL_DIRECTORY_TOTAL:
         raise RuntimeError(f"Fail-closed: PDF register has {len(rows)} rows but official NGX directory reports {OFFICIAL_DIRECTORY_TOTAL}; reconcile count before applying corrections.")
-    seen=set(); applied=[]
+    seen=set(); applied=[]; resolved=[]
     for row in rows:
         original=row["ticker"].strip().upper()
+        original_name=row["company_name"].strip().upper()
         if original in CORRECTIONS:
             fix=CORRECTIONS[original]
             before=f'{row["ticker"]} — {row["company_name"]}'
@@ -59,15 +60,30 @@ def main():
             row["identity_reconciliation"]="CORRECTED_FROM_OFFICIAL_NGX_DIRECTORY"
             row["identity_reconciliation_source"]=DIRECTORY_URL
             applied.append((before, f'{row["ticker"]} — {row["company_name"]}', fix["reason"]))
+            resolved.append(original)
         else:
-            row.setdefault("identity_reconciliation","NOT_IN_EXCEPTION_MAP")
-            row.setdefault("identity_reconciliation_source",DIRECTORY_URL)
+            # Idempotency: accept an exact corrected ticker/name pair already present
+            # from an earlier partial/manual correction, but reject ticker-only matches.
+            matching_key = next((key for key, fix in CORRECTIONS.items()
+                                 if original == fix["ticker"]
+                                 and original_name == fix["company_name"]), None)
+            if matching_key:
+                row["eligibility_status"]="REVIEW_REQUIRED"
+                row["eligibility_reason"]="Identity reconciled to official NGX directory; active listing/security type and operating-company eligibility still require review."
+                row["human_review_status"]="PENDING"
+                row["financial_coverage_status"]="NOT_ASSESSED"
+                row["identity_reconciliation"]="CORRECTED_FROM_OFFICIAL_NGX_DIRECTORY"
+                row["identity_reconciliation_source"]=DIRECTORY_URL
+                resolved.append(matching_key)
+            else:
+                row.setdefault("identity_reconciliation","NOT_IN_EXCEPTION_MAP")
+                row.setdefault("identity_reconciliation_source",DIRECTORY_URL)
         ticker=row["ticker"].strip().upper()
         if ticker in seen:
             raise RuntimeError(f"Duplicate ticker after reconciliation: {ticker}")
         seen.add(ticker)
-    if len(applied) != len(CORRECTIONS):
-        raise RuntimeError(f"Expected to reconcile {len(CORRECTIONS)} exception rows, reconciled {len(applied)}.")
+    if len(resolved) != len(CORRECTIONS) or set(resolved) != set(CORRECTIONS):
+        raise RuntimeError(f"Expected to resolve {len(CORRECTIONS)} exception identities, resolved {len(resolved)}: {resolved}")
     write_csv(REGISTER,rows)
 
     audit=[]
@@ -94,12 +110,17 @@ def main():
         f"- NGX directory count: {OFFICIAL_DIRECTORY_TOTAL}",
         f"- PDF extracted register count: {len(rows)}",
         f"- Count difference: {OFFICIAL_DIRECTORY_TOTAL-len(rows):+d}",
-        f"- Identity corrections applied: {len(applied)}",
+        f"- Identity corrections newly applied: {len(applied)}",
+        f"- Exception identities resolved (including already-correct rows): {len(resolved)}",
         "",
         "## Confirmed corrections"
     ]
     for before,after,reason in applied:
         out += [f"- **{before} → {after}**",f"  - {reason}"]
+    for key in CORRECTIONS:
+        if key not in [item[0].split(" — ")[0].strip().upper() for item in applied]:
+            fix=CORRECTIONS[key]
+            out += [f"- **{fix["ticker"]} — {fix["company_name"]}** (already corrected; verified against the configured official-directory mapping)"]
     out += [
         "",
         "## Reconciliation outcome",
@@ -114,7 +135,7 @@ def main():
     ]
     REPORT.parent.mkdir(parents=True,exist_ok=True)
     REPORT.write_text("\n".join(out)+"\n",encoding="utf-8")
-    print(f"Reconciliation complete: {len(rows)} securities; {len(applied)} confirmed identity corrections; count difference 0.")
+    print(f"Reconciliation complete: {len(rows)} securities; {len(resolved)} exception identities resolved ({len(applied)} newly corrected); count difference 0.")
     print("Eligibility remains pending for every issuer.")
 
 if __name__=="__main__":
