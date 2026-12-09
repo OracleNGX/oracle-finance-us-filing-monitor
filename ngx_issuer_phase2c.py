@@ -48,7 +48,9 @@ def norm(value):
 def check_profile(row):
     ticker = row["ticker"].strip().upper()
     company = row["company_name"].strip()
-    url = PROFILE_BASE + "?" + urlencode({"directory":"companydirectory", "symbol":ticker})
+    # NGX profile pages use tdate to render the selected company profile.
+    profile_date = date.today().isoformat() + "T00:00:00"
+    url = PROFILE_BASE + "?" + urlencode({"directory":"companydirectory", "symbol":ticker, "tdate":profile_date})
     result = {
         "official_profile_url": url,
         "official_profile_http_status": "",
