@@ -1,12 +1,67 @@
 # ORACLE FINANCE | NGX FINANCIAL STATEMENT RESEARCH
-Generated: 06 Dec 2026, 17:43 WAT
+Generated: 09 Dec 2026, 23:28 WAT
 
 ## Scope and evidence standard
 This engine selects the newest financial-statement filing per issuer from the current NGX feed, then extracts key statement lines from official NGX PDFs.
 
-Eligible feed documents: 92; distinct issuers: 68; selected latest issuer filings: 8 (maximum 8).
+Eligible feed documents: 92; distinct issuers: 69; selected latest issuer filings: 8 (maximum 8).
 
 **Comparative calculations remain gated.** The report retains extracted interim-period, year-to-date, group/company and reporting-basis headings where available. It will not infer quarter-only figures from cumulative values. Growth and margin signals require verified period, basis, comparative columns, currency and scale.
+
+## FIDELITY BANK PLC (FIDELITYBK) | FIDELITY BANK PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2026
+NGX feed date: Wed, 09 Dec 2026 08:11:32 +0000
+Disclosure type: Financial Statements | ISIN: NGFIDELITYB5
+Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/48494_FIDELITY_BANK_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_DECEMBER_2026.pdf
+
+PDF pages: 107; text inspected: 60 page(s).
+**INCOMPLETE DOCUMENT REVIEW:** the PDF exceeds the 60-page inspection limit; no completeness claim is made.
+**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
+- PDF p. 1: CONDENSED UNAUDITED FINANCIAL STATEMENTS
+- PDF p. 1: FOR THE PERIOD ENDED 30 JUNE 2026
+- PDF p. 2: For the period ended 30 June 2026
+- PDF p. 2: The Directors are of the opinion that the financial statements give a true and fair view of the state of the financial affairs of the Group and its financial
+- PDF p. 2: The Group has used appropriate accounting policies, consistently applied and supported by reasonable and prudent judgments and estimates,
+- PDF p. 3: For the period ended 30 June 2026
+- PDF p. 3: reviewed the Financial Statements of the bank for the period ended June 30 2026 and accept responsibility for the financial and other
+- PDF p. 3: financial condition and result of operation of the bank as of and for the period ended June 30, 2026.
+- PDF p. 4: for the period ended 30 June 2026
+- PDF p. 6: for the period ended 30 June 2026
+- PDF p. 7: for the period ended 30 June 2026
+- PDF p. 8: for the period ended 30 June 2026
+- PDF p. 9: The Group’s financial statements for the period ended 31 December 2025 have been prepared in accordance with International Financial
+- PDF p. 12: The entities within the group manage and administer assets and other investment vehicles on behalf of investors. The financial statements of
+- PDF p. 12: these entities are not included in these consolidated financial statements except when the Group controls the entity.
+- PDF p. 12: Changes in the Group's interest in a subsidiary that do not result in a loss of control are accounted for as equity transactions. The Bank
+- PDF p. 12: the reversal of the temporary difference is controlled by the Group and it is probable that the difference will not reverse in the foreseeable
+- PDF p. 12: Subsidiaries are entities controlled by the Group. The Group controls an entity if it is exposed to, or has rights to, variable returns from its
+- PDF p. 12: involvement with the investee entity and has the ability to affect those returns through its power over the entity. The Group reassesses
+- PDF p. 12: rights held (e.g. those resulting from a lending relationship) become substantive and lead to the Group having power over an investee.
+- PDF p. 12: transferred to the Group. Consideration transferred in the acquisition is generally measured at fair value, as are the identifiable net assets
+- PDF p. 13: operation is reclassified to profit or loss as part of the gain or loss on disposal. When the Group disposes of only part of its interest in a
+- PDF p. 13: The Group assesses whether there is loss of control in a variety of ways which includes:
+- PDF p. 13: - expiry of a contractual agreement that gave control of the subsidiary to the Group;
+- PDF p. 13: - issue of shares to third parties by the subsidiary, thereby reducing the Group's ownership interest in the subsidiary so that it no longer has
+- PDF p. 13: - distribution of its ownership interest in the subsidiary by the Group;
+- PDF p. 13: When the Group loses control over a subsidiary, it derecognises the assets and liabilities of the subsidiary, and any related non-controlling
+- PDF p. 13: From the Group's perspective, any loss of control of a subsidiary results in derecognition of the individual assets and liabilities of the
+- PDF p. 14: USD'000 USD'000 Exchange rate NGN'000
+- PDF p. 14: Goodwill at period ended - June 30 , 2026 7,334 1,549 10,125,764
+**Extracted statement lines (verbatim text; PDF page numbers retained):**
+- PDF p. 4: Profit for the period 49,371 73,976 123,842 132,311 48,170 75,167 122,979 127,682
+- PDF p. 4: Earnings per share
+- PDF p. 5: TOTAL ASSETS 12,049,268 10,463,815 11,555,239 10,121,189
+- PDF p. 5: TOTAL LIABILITIES 10,621,884 9,376,227 10,157,788 9,068,503
+- PDF p. 5: Total equity 1,427,384 1,087,588 1,397,451 1,052,686
+- PDF p. 5: TOTAL LIABILITIES AND EQUITY 12,049,268 10,463,815 11,555,239 10,121,189
+- PDF p. 6: Profit for the period - - 123,842 - - - - - - 123,842
+- PDF p. 7: Profit for the period - - 122,979 - - - - - 122,979
+- PDF p. 7: Profit for the period - - 127,682 - - - - - 127,682
+- PDF p. 14: Total liabilities 46,873
+- PDF p. 14: Total Assets 149,581
+- PDF p. 14: Total liabilities 116,774
+- PDF p. 28: Revenue Recognition
+- PDF p. 28: - Revenue from Contracts with Customers. Loan commitment fees for loans that are likely to be drawn down are deferred (together with
+- PDF p. 28: revenue when the syndication has been completed and the Group has retained no part of the loan package for itself or has retained a part at
 
 ## DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE (DANGREF) | DANGOTE PETROLEUM REFINERY AND PETROCHEMICALS FZE - UNAUDITED FINANCIAL STATEMENTS FOR THE PERIOD ENDED 30 SEPTEMBER 2026
 NGX feed date: Tue, 01 Dec 2026 21:47:38 +0000
@@ -425,59 +480,6 @@ PDF pages: 14; text inspected: 14 page(s).
 - PDF p. 3: Revenue reserve 14 2,046,928 2,200,616
 - PDF p. 5: Net cash from operating activities (417,043) (629,649)
 - PDF p. 6: Revenue is derived from sales of printed books in Nigeria.
-
-## STERLING FINANCIAL HOLDINGS COMPANY PLC (STERLINGNG) | STERLING FINANCIAL HOLDINGS COMPANY PLC- QUARTER 2 - FINANCIAL STATEMENT FOR 2026
-NGX feed date: Wed, 29 Jul 2026 13:11:25 +0000
-Disclosure type: Financial Statements | ISIN: NGSTERLNHCO9
-Original NGX document: https://doclib.ngxgroup.com/Financial_NewsDocs/47612_STERLING_FINANCIAL_HOLDINGS_COMPANY_PLC-_QUARTER_2_-_FINANCIAL_STATEMENT_FOR_2026_FINANCIAL_STATEMENTS_JULY_2026.pdf
-
-PDF pages: 38; text inspected: 38 page(s).
-**Period / reporting-basis evidence extracted from PDF (confirm column alignment in original):**
-- PDF p. 1: Condensed Unaudited Group Interim Financial Statements
-- PDF p. 2: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
-- PDF p. 3: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
-- PDF p. 3: For the period ended 30 June 2026
-- PDF p. 3: Highlights of the Group and Company's operating results for the period are as follows:
-- PDF p. 3: The Directors assess the Group and the Company's future performance and financial position on an on-going basis and have no reason to
-- PDF p. 3: believe that the Group will not be a going concern in the period ahead. For this reason, these financial statements are prepared on a
-- PDF p. 3: The Directors present their second quarter report on the affairs of Sterling Financial Holdings Company Plc ("the Company"), together with
-- PDF p. 3: the unaudited Group Financial Statements for the quarter ended 30 June, 2026.
-- PDF p. 3: The principal activity of Sterling Financial Holdings Company Plc (the Company) is to carry on business as a non-operating financial holding
-- PDF p. 3: permissible activities. The Company has 3 (three) subsidiaries – Sterling Bank Limited, a commercial bank; Alternative Bank Limited, a non-
-- PDF p. 3: public company on 16 November 2022. The Company’s shares were listed on Nigerian Exchange Limited on 6 April 2023. The Central Bank
-- PDF p. 3: of Nigeria issued the Company its final license on 27 June 2023 and the Company commenced operations on 1 July 2023.
-- PDF p. 4: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
-- PDF p. 4: The range analysis of the distribution of the shares of the Company as at 30 June 2026 is as follows:
-- PDF p. 4: The Company did not acquire any of its shares during the quarter ended 30 June 2026 (30 June, 2025: Nil).
-- PDF p. 4: Interest of Directors in the issued share capital of the Company as recorded in the Register of members and/or as notified by them for the
-- PDF p. 4: contracts or proposed contracts with the Group during the year.
-- PDF p. 4: The Company ensures that remuneration paid to its Directors comply with the provisions of the codes of corporate governance issued by its
-- PDF p. 4: In compliance with Section 16.8 of the Nigerian Code of Corporate Governance, the Company hereby disclose the remuneration paid to
-- PDF p. 4: The Company is owned by Nigerian citizens, corporate bodies and foreign investors.
-- PDF p. 4: the extent to which the Company’s objectives have
-- PDF p. 5: Condensed Unaudited Interim Financial Statements for the Period Ended 30 June 2026
-- PDF p. 5: The Company is committed to keeping employees fully informed as much as possible regarding the Company's performance and progress
-- PDF p. 5: involvement of employees in the Company's performance are implemented whenever appropriate.
-- PDF p. 5: There were no events after the reporting date which could have had a material effect on the state of affairs of the Company as at 30 June
-- PDF p. 5: 2026 or the profit for the period ended on that date which have not been adequately provided for or disclosed.
-- PDF p. 5: The Company has a non-discriminatory policy on recruitment. Applications would always be welcomed from suitably qualified disabled
-- PDF p. 5: persons and are reviewed strictly on qualification. The Company's policy is that the highest qualified and most experienced persons are
-- PDF p. 5: Health and safety regulations are in force within the Comapny's premises and employees are aware of existing regulations. The Company
-**Extracted statement lines (verbatim text; PDF page numbers retained):**
-- PDF p. 3: Profit before taxation 55,534 45,548 5,034 650
-- PDF p. 3: Earnings per share (kobo) - Basic 77k 89k 5k 1k
-- PDF p. 3: Earnings per share (kobo) - diluted 77k 89k 5k 1k
-- PDF p. 12: Profit for the period 50,297 41,775 3,555 434 26,915 24,544 1,367 120
-- PDF p. 12: Earnings per share - basic (in kobo) 15 77k 89k 5k 1k
-- PDF p. 12: Earnings per share - diluted (in kobo) 15 77k 89k 5k 1k
-- PDF p. 12: Profit for the period 50,297 41,775 3,555 434 26,915 24,544 1,367 120
-- PDF p. 13: Total Assets 4,666,454 3,911,642 401,979 289,780
-- PDF p. 13: Total Liabilities 4,118,780 3,482,939 23,632 9,392
-- PDF p. 13: Total equity 547,674 428,703 378,347 280,388
-- PDF p. 13: Total liabilities and equity 4,666,454 3,911,642 401,979 289,780
-- PDF p. 16: Profit after tax 50,297 41,775 3,555 434
-- PDF p. 28: Profit for the period attributable to equity holders of the Company 50,297 41,775 3,555 434
-- PDF p. 30: Total equity at FVOCI 53,059 52,692 - -
 
 ---
 ## Metrics targeted for later comparison

@@ -1,131 +1,84 @@
 # ORACLE FINANCE | U.S. FUNDAMENTAL DATA SNAPSHOT
-Generated: 06 Dec 2026, 17:43 WAT
+Generated: 09 Dec 2026, 23:27 WAT
 
 Source: SEC Company Facts XBRL API. This is a structured-data snapshot, not a full filing analysis. Values are reported as filed; tag availability and accounting contexts vary by issuer.
 
-## MUELLER WATER PRODUCTS, INC.
-Recent feed reference: [US] MWA | 4 | 4 - Mueller Water Products, Inc. (0001350593) (Issuer)
-CIK: 0001350593
+## PROCEPT BioRobotics Corporation
+Recent feed reference: [US] PRCT | 4 | 4 - PROCEPT BioRobotics Corp (0001588978) (Issuer)
+CIK: 0001588978
 
-- Revenue: 1,475,000,000 USD; period end 2026-09-30; filed 2026-11-18; form 10-K; XBRL tag Revenues.
-- Net income: 221,900,000 USD; period end 2026-09-30; filed 2026-11-18; form 10-K; XBRL tag NetIncomeLoss.
-- Operating cash flow: 262,900,000 USD; period end 2026-09-30; filed 2026-11-18; form 10-K; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 2,025,100,000 USD; period end 2026-09-30; filed 2026-11-18; form 10-K; XBRL tag Assets.
-- Long-term debt: 1,800,000 USD; period end 2026-09-30; filed 2026-11-18; form 10-K; XBRL tag LongTermDebtCurrent.
+- Revenue: 275,922,000 USD; period end 2026-09-30; filed 2026-11-04; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: -85,015,000 USD; period end 2026-09-30; filed 2026-11-04; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: -66,363,000 USD; period end 2026-09-30; filed 2026-11-04; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 473,759,000 USD; period end 2026-09-30; filed 2026-11-04; form 10-Q; XBRL tag Assets.
+- Long-term debt: 0 USD; period end 2024-09-30; filed 2024-10-28; form 10-Q; XBRL tag LongTermDebtCurrent.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001350593.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001588978.json
 
-## SailPoint, Inc.
-Recent feed reference: [US] SAIL | 4 | 4 - SailPoint, Inc. (0002030781) (Issuer)
-CIK: 0002030781
+## Ascent Solar Technologies, Inc.
+Recent feed reference: [US] ASTI | 4 | 144 - Ascent Solar Technologies, Inc. (0001350102) (Subject)
+CIK: 0001350102
 
-- Revenue: 588,955,000 USD; period end 2026-07-31; filed 2026-09-10; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: -125,034,000 USD; period end 2026-07-31; filed 2026-09-10; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 83,204,000 USD; period end 2026-07-31; filed 2026-09-10; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 7,583,822,000 USD; period end 2026-07-31; filed 2026-09-10; form 10-Q; XBRL tag Assets.
+- Revenue: 322,522 USD; period end 2026-09-30; filed 2026-11-06; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: -6,921,635 USD; period end 2026-09-30; filed 2026-11-06; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: -5,356,315 USD; period end 2026-09-30; filed 2026-11-06; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 16,413,166 USD; period end 2026-09-30; filed 2026-11-06; form 10-Q; XBRL tag Assets.
+- Long-term debt: 0 USD; period end 2019-09-30; filed 2019-12-09; form 10-Q; XBRL tag LongTermDebtCurrent.
+
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001350102.json
+
+## TFS FINANCIAL CORPORATION
+Recent feed reference: [US] TFSL | 8-K | 8-K - TFS Financial CORP (0001381668) (Filer)
+CIK: 0001381668
+
+- Revenue: 454,000 USD; period end 2018-12-31; filed 2019-02-07; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: 100,716,000 USD; period end 2026-09-30; filed 2026-11-24; form 10-K; XBRL tag NetIncomeLoss.
+- Operating cash flow: 125,818,000 USD; period end 2026-09-30; filed 2026-11-24; form 10-K; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 18,191,143,000 USD; period end 2026-09-30; filed 2026-11-24; form 10-K; XBRL tag Assets.
 - Long-term debt: not available under the checked standard tags.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002030781.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001381668.json
 
-## ANI PHARMACEUTICALS, INC
-Recent feed reference: [US] ANIP | 4 | 4 - ANI PHARMACEUTICALS INC (0001023024) (Issuer)
-CIK: 0001023024
+## WISeQey Corp.
+Recent feed reference: [US] WQEY | 6-K | 6-K - WISeQey Corp. (0001738699) (Filer)
+CIK: 0001738699
 
-- Revenue: 794,283,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 89,352,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 198,830,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 1,567,661,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag Assets.
-- Long-term debt: 23,362,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag LongTermDebtCurrent.
+- Revenue: no eligible 10-K/10-Q fact returned for tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: no eligible 10-K/10-Q fact returned for tag NetIncomeLoss.
+- Operating cash flow: no eligible 10-K/10-Q fact returned for tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: no eligible 10-K/10-Q fact returned for tag Assets.
+- Long-term debt: no eligible 10-K/10-Q fact returned for tag LongTermDebtNoncurrent.
+No selected standard-tag financial metrics were available.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001023024.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001738699.json
 
-## INNVENTURE, INC.
-Recent feed reference: [US] INV | 8-K | 8-K - Innventure, Inc. (0002001557) (Filer)
-CIK: 0002001557
+## HORMEL FOODS CORPORATION
+Recent feed reference: [US] HRL | 4 | 4 - HORMEL FOODS CORP /DE/ (0000048465) (Issuer)
+CIK: 0000048465
 
-- Revenue: 3,877,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: -249,680,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: -74,525,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 230,711,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag Assets.
-- Long-term debt: 4,405,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag LongTermDebtNoncurrent.
+- Revenue: 7,021,003,000 USD; period end 2018-07-29; filed 2018-09-07; form 10-Q; XBRL tag SalesRevenueNet.
+- Net income: 505,699,000 USD; period end 2026-10-25; filed 2026-12-03; form 10-K; XBRL tag NetIncomeLoss.
+- Operating cash flow: 1,118,211,000 USD; period end 2026-10-25; filed 2026-12-03; form 10-K; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 13,376,188,000 USD; period end 2026-10-25; filed 2026-12-03; form 10-K; XBRL tag Assets.
+- Long-term debt: 506,093,000 USD; period end 2026-10-25; filed 2026-12-03; form 10-K; XBRL tag LongTermDebtCurrent.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002001557.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000048465.json
 
-## AN2 Therapeutics, Inc.
-Recent feed reference: [US] ANTX | 4 | 4 - AN2 Therapeutics, Inc. (0001880438) (Issuer)
-CIK: 0001880438
+## READING INTERNATIONAL, INC.
+Recent feed reference: [US] RDIB | 4 | 4 - READING INTERNATIONAL INC (0000716634) (Issuer)
+CIK: 0000716634
 
-- Revenue: not available under the checked standard tags.
-- Net income: -26,200,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: -25,173,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 81,955,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag Assets.
+- Revenue: 177,299,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; XBRL tag Revenues.
+- Net income: -5,410,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: 2,417,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 423,630,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; XBRL tag Assets.
 - Long-term debt: not available under the checked standard tags.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001880438.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000716634.json
 
-## Rimini Street, Inc.
-Recent feed reference: [US] RMNI | 4 | 4 - Rimini Street, Inc. (0001635282) (Issuer)
-CIK: 0001635282
-
-- Revenue: 314,540,000 USD; period end 2024-09-30; filed 2024-10-30; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 10,281,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 7,677,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 354,446,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag Assets.
-- Long-term debt: 0 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag LongTermDebtCurrent.
-
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001635282.json
-
-## Rush Street Interactive, Inc.
-Recent feed reference: [US] RSI | 4 | 4 - Rush Street Interactive, Inc. (0001793659) (Issuer)
-CIK: 0001793659
-
-- Revenue: 1,149,988,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 32,450,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 143,334,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 828,605,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; XBRL tag Assets.
-- Long-term debt: not available under the checked standard tags.
-
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001793659.json
-
-## Polaris Inc.
-Recent feed reference: [US] PII | 4 | 4 - Polaris Inc. (0000931015) (Issuer)
-CIK: 0000931015
-
-- Revenue: 5,724,100,000 USD; period end 2026-09-30; filed 2026-10-27; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 97,400,000 USD; period end 2026-09-30; filed 2026-10-27; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 291,800,000 USD; period end 2026-09-30; filed 2026-10-27; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 5,051,300,000 USD; period end 2026-09-30; filed 2026-10-27; form 10-Q; XBRL tag Assets.
-- Long-term debt: 553,600,000 USD; period end 2022-12-31; filed 2023-02-17; form 10-K; XBRL tag LongTermDebtCurrent.
-
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000931015.json
-
-## Porch Group, Inc.
-Recent feed reference: [US] PRCH | 4 | 4 - Porch Group, Inc. (0001784535) (Issuer)
-CIK: 0001784535
-
-- Revenue: 382,036,000 USD; period end 2026-09-30; filed 2026-10-28; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 13,075,000 USD; period end 2026-09-30; filed 2026-10-28; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 113,810,000 USD; period end 2026-09-30; filed 2026-10-28; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 866,486,000 USD; period end 2026-09-30; filed 2026-10-28; form 10-Q; XBRL tag Assets.
-- Long-term debt: 12,376,000 USD; period end 2026-09-30; filed 2026-10-28; form 10-Q; XBRL tag LongTermDebtCurrent.
-
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001784535.json
-
-## STUBHUB HOLDINGS, INC.
-Recent feed reference: [US] STUB | 4 | 4 - StubHub Holdings, Inc. (0001337634) (Issuer)
-CIK: 0001337634
-
-- Revenue: 1,521,066,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 96,221,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 221,497,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 5,048,001,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag Assets.
-- Long-term debt: 0 USD; period end 2025-12-31; filed 2026-03-05; form 10-K; XBRL tag LongTermDebtCurrent.
-
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001337634.json
-
-## Sol-Gel Technologies Ltd.
-Recent feed reference: [US] SLGL | 5 | 144 - Sol-Gel Technologies Ltd. (0001684693) (Subject)
-CIK: 0001684693
+## Pinnacle Food Group Ltd
+Recent feed reference: [US] PFAI | 6-K | 6-K - Pinnacle Food Group Ltd (0002032755) (Filer)
+CIK: 0002032755
 
 - Revenue: no eligible 10-K/10-Q fact returned for tag Revenues.
 - Net income: no eligible 10-K/10-Q fact returned for tag NetIncomeLoss.
@@ -134,19 +87,68 @@ CIK: 0001684693
 - Long-term debt: not available under the checked standard tags.
 No selected standard-tag financial metrics were available.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001684693.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002032755.json
 
-## SiTime Corporation
-Recent feed reference: [US] SITM | 8-K | 8-K - SITIME Corp (0001451809) (Filer)
-CIK: 0001451809
+## SEALSQ Corp
+Recent feed reference: [US] LAES | 6-K | 6-K - SEALSQ Corp (0001951222) (Filer)
+CIK: 0001951222
 
-- Revenue: 569,670,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
-- Net income: 17,292,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag NetIncomeLoss.
-- Operating cash flow: 64,407,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
-- Total assets: 4,980,518,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; XBRL tag Assets.
-- Long-term debt: 41,000,000 USD; period end 2019-12-31; filed 2021-02-16; form 10-K; XBRL tag LongTermDebtCurrent.
+- Revenue: no eligible 10-K/10-Q fact returned for tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: no eligible 10-K/10-Q fact returned for tag NetIncomeLoss.
+- Operating cash flow: no eligible 10-K/10-Q fact returned for tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: no eligible 10-K/10-Q fact returned for tag Assets.
+- Long-term debt: no eligible 10-K/10-Q fact returned for tag LongTermDebtCurrent.
+No selected standard-tag financial metrics were available.
 
-SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001451809.json
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001951222.json
+
+## American Integrity Insurance Group, Inc.
+Recent feed reference: [US] AII | 4 | 4 - American Integrity Insurance Group, Inc. (0002007587) (Issuer)
+CIK: 0002007587
+
+- Revenue: 319,592,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag Revenues.
+- Net income: 82,410,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: 247,692,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 1,623,682,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; XBRL tag Assets.
+- Long-term debt: 412,000 USD; period end 2025-12-31; filed 2026-02-27; form 10-K; XBRL tag LongTermDebtCurrent.
+
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002007587.json
+
+## Netskope, Inc.
+Recent feed reference: [US] NTSK | 4 | 4 - Netskope Inc (0002063196) (Issuer)
+CIK: 0002063196
+
+- Revenue: 655,481,000 USD; period end 2026-10-31; filed 2026-12-02; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: -379,145,000 USD; period end 2026-10-31; filed 2026-12-02; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: -35,599,000 USD; period end 2026-10-31; filed 2026-12-02; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 1,763,355,000 USD; period end 2026-10-31; filed 2026-12-02; form 10-Q; XBRL tag Assets.
+- Long-term debt: not available under the checked standard tags.
+
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002063196.json
+
+## Ethan Allen Interiors Inc.
+Recent feed reference: [US] ETD | 4 | 4 - ETHAN ALLEN INTERIORS INC (0000896156) (Issuer)
+CIK: 0000896156
+
+- Revenue: 129,602,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: 39,328,000 USD; period end 2025-03-31; filed 2025-05-05; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: -789,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 631,410,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; XBRL tag Assets.
+- Long-term debt: 2,941,000 USD; period end 2016-09-30; filed 2016-10-26; form 10-Q; XBRL tag LongTermDebtCurrent.
+
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000896156.json
+
+## Salesforce, Inc.
+Recent feed reference: [US] CRM | 4 | 4 - Salesforce, Inc. (0001108524) (Issuer)
+CIK: 0001108524
+
+- Revenue: 34,108,000,000 USD; period end 2026-10-31; filed 2026-12-03; form 10-Q; XBRL tag RevenueFromContractWithCustomerExcludingAssessedTax.
+- Net income: 7,667,000,000 USD; period end 2026-10-31; filed 2026-12-03; form 10-Q; XBRL tag NetIncomeLoss.
+- Operating cash flow: 9,604,000,000 USD; period end 2026-10-31; filed 2026-12-03; form 10-Q; XBRL tag NetCashProvidedByUsedInOperatingActivities.
+- Total assets: 110,706,000,000 USD; period end 2026-10-31; filed 2026-12-03; form 10-Q; XBRL tag Assets.
+- Long-term debt: 0 USD; period end 2026-10-31; filed 2026-12-03; form 10-Q; XBRL tag LongTermDebtCurrent.
+
+SEC companyfacts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json
 
 ---
 Methodology and limitations:
