@@ -37,9 +37,6 @@ jobs:
         env:
           SEC_USER_AGENT: ${{ secrets.SEC_USER_AGENT }}
           SEC_LATEST_FILINGS_RSS: ${{ vars.SEC_LATEST_FILINGS_RSS }}
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
-          ALERT_TO: ${{ secrets.ALERT_TO }}
           WATCH_FORMS: "8-K,10-Q,10-K,4,3,5,SC 13D,SC 13G,13D,13G,S-1,S-3,DEF 14A,6-K,20-F,40-F"
         run: python monitor.py
 
