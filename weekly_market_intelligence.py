@@ -381,60 +381,135 @@ def build_prep(items, now):
     return report, linkedin, xpost, whatsapp, recent, counts
 
 def build_midweek(items, now):
-    """Three-day Wednesday disclosure intelligence edition."""
+    """Evidence-led three-day Wednesday corporate intelligence edition."""
     start = now - timedelta(days=3)
     selected = [x for x in items if x["date"] and start <= x["date"] <= now]
     ranked = ranked_items(selected)
     counts = market_counts(selected)
     cats = category_counts(selected)
+    priorities = {p: sum(1 for x in selected if x["priority"] == p) for p in ("P1", "P2", "P3", "P4")}
     p1 = [x for x in ranked if x["priority"] == "P1"]
     p2 = [x for x in ranked if x["priority"] == "P2"]
-    priority = (p1 + p2)[:8]
+    priority = (p1 + p2)[:10]
     period = f"{start.strftime('%d %b %Y')} – {now.strftime('%d %b %Y')} (WAT)"
+    checks = {
+        "Dividends & corporate actions": "Confirm declared amount, qualification date, register date, payment date, approvals and conditions. Do not confuse announcement, ex-dividend and payment dates.",
+        "Financial results": "Check reporting period, audited/interim status, group versus company basis, units, revenue, operating profit, profit after tax, cash flow and comparatives before calculating growth.",
+        "Capital raising & offers": "Verify offer size, issue price, discount, dilution, use of proceeds, underwriting, approvals, timetable and whether the offer is completed or only proposed.",
+        "Mergers & acquisitions": "Establish transaction structure, consideration, conditions precedent, regulatory approvals, timetable and whether completion has actually occurred.",
+        "Board & governance": "Verify appointee role, effective date, committee responsibilities, tenure and whether the notice describes an appointment, resignation or nomination.",
+        "Material developments": "Separate confirmed event from management expectation; identify stated financial exposure, operational impact, legal status, conditions and next required disclosure.",
+        "Ownership & control disclosures": "Check reporting threshold, before/after holdings, transaction date, beneficial versus registered ownership and whether a change of control is actually disclosed.",
+        "Insider transactions": "Verify reporting person, transaction type, date, quantity, price and whether the filing records a completed trade or intended transaction.",
+        "Foreign issuer disclosures": "Confirm issuer identity, home jurisdiction, reporting framework, filing date and whether the source is the issuer or an official filing repository.",
+        "Regulatory & other": "Identify regulator or authority, operative requirement, affected entity, effective date, response deadline and any appeal or approval conditions."
+    }
     lines = [
-        "# ORACLE FINANCE", "## GLOBAL MARKET INTELLIGENCE | MID-WEEK BRIEF",
+        "# ORACLE FINANCE",
+        "## GLOBAL MARKET INTELLIGENCE | MID-WEEK CORPORATE INTELLIGENCE",
         f"**Reporting window:** {period}",
-        f"Oracle Finance captured **{len(selected)} dated disclosures**: **{len(p1)} P1**, **{len(p2)} P2**, and **{len(selected)-len(p1)-len(p2)} other items**.",
-        "", "## Market activity"
+        "**Coverage:** NGX · United States · China; other markets only where explicitly present in the captured global feed.",
+        "",
+        "## 1. Executive intelligence assessment",
+        f"The monitored global feed captured **{len(selected)} dated disclosures** in this three-day window. Priority distribution: **P1 {priorities['P1']} · P2 {priorities['P2']} · P3 {priorities['P3']} · P4 {priorities['P4']}**.",
+        "These are monitored-feed counts, not a census of all exchange announcements and not a measure of market performance.",
+        "",
+        "## 2. Market activity and coverage"
     ]
-    lines.extend([f"- **{m}:** {n}" for m, n in counts.items() if n] or ["- No dated disclosures captured in the monitored feed."])
-    lines.extend(["", "## Developments requiring attention"])
-    lines.extend([disclosure_line(x, include_description=True) for x in priority] or ["- No P1/P2 disclosures identified in the captured feed. This does not establish that no important market developments occurred."])
-    lines.extend(["", "## Corporate themes"])
-    lines.extend([f"- **{k} — {v}:** {CATEGORY_GUIDANCE.get(k, 'Review the original filing for details.')}" for k, v in cats.items()] or ["- No classified disclosure themes captured."])
-    lines.extend(["", "## Cross-market signals"])
+    active = [(m, n) for m, n in counts.items() if n]
+    lines.extend([f"- **{m}:** {n} disclosure(s)" for m, n in active] or ["- No dated disclosures were captured in the monitored feed during this window."])
+    other_markets = sorted({x["market"] for x in selected if x["market"] not in MARKETS})
+    if other_markets:
+        lines.append("- **Other feed labels:** " + ", ".join(other_markets) + ".")
+    lines.extend([
+        "",
+        "Coverage qualification: the report can analyse only items present in the global filings feed and dated inside this reporting window. Feed silence must not be interpreted as proof that an exchange or issuer made no announcement.",
+        "",
+        "## 3. Priority corporate developments"
+    ])
+    if priority:
+        for item in priority:
+            lines.append(disclosure_line(item, include_description=True))
+            lens = checks.get(item["category"], "Verify the event, status, dates, financial exposure and conditions against the original filing.")
+            lines.append("  - **Investor verification:** " + lens)
+    else:
+        lines.append("- No P1/P2 disclosures were identified in the captured feed. P3/P4 items remain part of the monitoring record.")
+    lines.extend(["", "## 4. Corporate themes and analytical tests"])
+    if cats:
+        for category, count in cats.items():
+            lines.append(f"- **{category} — {count} item(s).** {CATEGORY_GUIDANCE.get(category, 'Review the original filing to establish the event and its implications.')}")
+            lines.append("  - **Test:** " + checks.get(category, "Verify the underlying event, its status, effective dates, financial exposure and conditions."))
+    else:
+        lines.append("- No classified disclosure themes were captured.")
+    lines.extend(["", "## 5. Cross-market signals"])
     signals = cross_market_signals(selected)
-    lines.extend([f"- **{category}:** present in {', '.join(markets)}. A shared disclosure theme does not establish correlated returns." for category, markets in signals] or ["- No disclosure category appeared in two or more monitored markets."])
-    lines.extend(["", "## Source provenance"])
+    lines.extend([f"- **{category}:** captured in {', '.join(markets)}. This identifies a shared disclosure category only; it does not establish correlated returns, common causation or relative attractiveness." for category, markets in signals] or ["- No disclosure category appeared in two or more monitored markets during this window."])
+    lines.extend(["", "## 6. Confirmed dates and follow-through"])
+    dated = []
+    for item in selected:
+        for label in event_dates(item, now, now + timedelta(days=30)):
+            dated.append((label, item))
+    dated.sort(key=lambda pair: (pair[0], PRIORITY_ORDER.get(pair[1]["priority"], 4)))
+    if dated:
+        for label, item in dated[:20]:
+            lines.append(f"- **{label} — {item['market']} ({item['priority']})**: {item['title']}. [Original disclosure]({item['link']})")
+    else:
+        lines.append("- No explicit future dates within the next 30 days were extracted from captured titles/descriptions. This is not confirmation that no deadlines or events exist; inspect the source documents.")
+    lines.extend(["", "## 7. Source provenance and evidence quality"])
     audit = source_audit(selected)
     lines.extend([f"- **{label} ({host}):** {count} item(s) — {status}." for (host, label, status), count in audit] or ["- No source links were available to audit."])
-    lines.extend(["", "## The Oracle perspective"])
+    lines.append("This is a hostname-level check. It does not independently open, authenticate or validate every linked document. The original issuer/exchange filing remains authoritative.")
+    lines.extend(["", "## 8. The Oracle perspective"])
     if priority:
         lead = priority[0]
-        lines.append(f"The leading captured signal is **{lead['market']} — {lead['title']}**. Verify its terms, financial exposure, dates and conditions in the original disclosure. Do not infer a share-price response from the filing alone.")
+        lines.append(f"The leading captured signal is **{lead['market']} — {lead['title']}** ({lead['category']}). Judge its importance by the disclosed terms, financial exposure, implementation status and conditions—not by the headline alone. The next decisive evidence is any issuer clarification, approval, financial quantification or completion notice.")
     else:
-        lines.append("A quiet monitored feed is not proof of a quiet market. Continue checking issuer and exchange notices.")
-    lines.extend(["", "## What to monitor next", "- Issuer clarifications, amendments, approvals and completion notices.", "- Results, dividends, capital actions and disclosed regulatory deadlines.", "", "**ORACLE FINANCE**", "*Beyond the headlines. Into the intelligence.*", "**Knowledge, Invest Smarter.**"])
-    report = "\n".join(lines)
-    headlines = [f"{x['market']}: {clip(x['title'], 145)}" for x in priority[:3]]
-    linkedin = "\n".join([
-        "ORACLE FINANCE | GLOBAL MARKET INTELLIGENCE", "MID-WEEK CORPORATE DISCLOSURE BRIEF", "", period, "",
-        f"Our monitored feeds captured {len(selected)} dated disclosures, including {len(p1)} P1 and {len(p2)} P2 priorities.",
-        "", "WHAT DESERVES ATTENTION",
-        *(["• " + x for x in headlines] if headlines else ["• No P1/P2 disclosure emerged from the captured feed."]),
-        "", "THE ORACLE PERSPECTIVE",
-        "Assess what was disclosed, what remains conditional and what investors should verify next. Filing activity is not a proxy for market performance.",
-        "", "Beyond the headlines. Into the intelligence.", "Knowledge, Invest Smarter.", "",
-        "#OracleFinance #GlobalMarkets #NGX #USMarkets #ChinaMarkets #MarketIntelligence #CorporateDisclosures #InvestorEducation"
+        lines.append("The captured feed contains no P1/P2 signal in this window. The responsible conclusion is limited: no high-priority item was identified in the feed reviewed. That is not a market-wide all-clear.")
+    lines.extend([
+        "",
+        "## 9. What could change the assessment",
+        "- A revised filing, issuer clarification or regulator/exchange notice that changes the event's terms or status.",
+        "- Verified financial figures, quantified exposure, approvals, conditions precedent or a confirmed completion notice.",
+        "- A newly disclosed effective date, qualification date, payment date, deadline or material operational consequence.",
+        "",
+        "## 10. Editorial and analytical limitations",
+        "- This is corporate-disclosure intelligence, not a live market-price, valuation, macroeconomic or portfolio-performance report.",
+        "- P1–P4 labels are feed screening priorities; they are not analyst ratings or forecasts.",
+        "- No price direction, causal market reaction or investment recommendation is inferred from filing volume.",
+        "",
+        "**ORACLE FINANCE**",
+        "*Beyond the headlines. Into the intelligence.*",
+        "**Knowledge, Invest Smarter.**"
     ])
-    xpost = clip(f"ORACLE FINANCE | MID-WEEK INTELLIGENCE\n{len(selected)} disclosures captured; {len(p1)} P1 and {len(p2)} P2 priorities. " + ("Leading signal: " + headlines[0] + ". " if headlines else "No P1/P2 signal in captured feed. ") + "Verify filings; don't mistake disclosure activity for price direction. #OracleFinance #GlobalMarkets", 275)
+    report = "\n".join(lines)
+    headlines = [f"{x['market']}: {clip(x['title'], 135)}" for x in priority[:3]]
+    lead_text = "\n".join("• " + x for x in headlines) if headlines else "• No P1/P2 disclosure identified in the captured feed during this window."
+    linkedin = "\n".join([
+        "ORACLE FINANCE | GLOBAL MARKET INTELLIGENCE",
+        "MID-WEEK CORPORATE INTELLIGENCE", "",
+        period, "",
+        f"Our monitored global feed captured {len(selected)} dated disclosures in the three-day review window. Priority distribution: P1 {priorities['P1']} | P2 {priorities['P2']} | P3 {priorities['P3']} | P4 {priorities['P4']}.",
+        "", "THE DEVELOPMENTS TO EXAMINE", lead_text,
+        "", "BEYOND THE HEADLINE",
+        "The analytical question is not simply what was announced. It is whether the event is proposed or completed, what financial exposure is disclosed, which approvals or conditions remain, and what subsequent evidence could change the assessment.",
+        "", "THE ORACLE PERSPECTIVE",
+        "Disclosure intelligence is an evidence discipline. Feed counts are not market performance, and a quiet feed is not proof of a quiet market. Original issuer and exchange documents remain the controlling source.",
+        "", "Beyond the headlines. Into the intelligence.",
+        "Knowledge, Invest Smarter.", "",
+        "#OracleFinance #GlobalMarkets #NGX #USMarkets #ChinaMarkets #CorporateIntelligence #MarketDisclosure #InvestorEducation"
+    ])
+    xpost = clip(
+        f"ORACLE FINANCE | MID-WEEK INTELLIGENCE\n{len(selected)} dated disclosures captured: P1 {priorities['P1']} | P2 {priorities['P2']}. "
+        + ("Lead: " + headlines[0] + ". " if headlines else "No P1/P2 signal in the captured feed. ")
+        + "Verify terms, conditions and status in original filings. Feed activity is not price direction. #OracleFinance", 275
+    )
     whatsapp = "\n".join([
-        "*ORACLE FINANCE | MID-WEEK GLOBAL INTELLIGENCE*", period, "",
-        f"*Snapshot:* {len(selected)} disclosures | {len(p1)} P1 | {len(p2)} P2.", "",
-        "*Priority developments*",
-        *(["• " + x for x in headlines] if headlines else ["• No P1/P2 disclosure identified in captured feed."]),
+        "*ORACLE FINANCE | MID-WEEK GLOBAL INTELLIGENCE*",
+        period, "",
+        f"*Feed snapshot:* {len(selected)} dated disclosures | P1 {priorities['P1']} | P2 {priorities['P2']} | P3 {priorities['P3']} | P4 {priorities['P4']}.",
+        "", "*Priority developments*", lead_text,
         "", "*The Oracle perspective*",
-        "Verify original filings, terms, dates and conditions. Disclosure activity does not establish share-price direction.",
+        "Assess disclosed terms, financial exposure, conditions and implementation status. Look for subsequent clarifications or completion notices. Feed activity does not establish share-price direction.",
         "", "Beyond the headlines. Into the intelligence.", "*Knowledge, Invest Smarter.*"
     ])
     return report, linkedin, xpost, whatsapp, selected, counts
