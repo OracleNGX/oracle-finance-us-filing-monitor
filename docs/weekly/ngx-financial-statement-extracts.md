@@ -1,5 +1,5 @@
 # ORACLE FINANCE | NGX FINANCIAL STATEMENT RESEARCH
-Generated: 09 Dec 2026, 23:28 WAT
+Generated: 09 Dec 2026, 23:45 WAT
 
 ## Scope and evidence standard
 This engine selects the newest financial-statement filing per issuer from the current NGX feed, then extracts key statement lines from official NGX PDFs.
