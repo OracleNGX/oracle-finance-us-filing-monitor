@@ -1,12 +1,12 @@
 # ORACLE FINANCE | NGX ISSUER VERIFICATION — PHASE 2C
 
-- Generated (UTC): 2026-12-09T00:42:32.678380+00:00
+- Generated (UTC): 2026-12-09T00:50:06.691946+00:00
 - Source universe: 146 securities from NGX equities snapshot dated 20 November 2026.
 - Official NGX profile endpoint: https://ngxgroup.com/exchange/data/company-profile/
 - Official listed-companies directory: https://ngxgroup.com/listed-companies/
 - Individual profile checks attempted: 146
-- Identity profile matches: 0
-- Partial matches requiring review: 1
+- Identity profile matches: 1
+- Partial matches requiring review: 0
 - No-match responses requiring review: 145
 - HTTP errors: 0
 - Network errors: 0
