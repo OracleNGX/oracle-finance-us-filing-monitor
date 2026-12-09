@@ -3,11 +3,281 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Wed, 09 Dec 2026 12:56:09 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 14:42:49 +0000</lastBuildDate>
+<item>
+<title>[Nigeria / NGX] SUNU ASSURANCES NIGERIA PLC (SUNUASSUR) | SUNU ASSURANCES NIGERIA PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/60_Earning_Forecasst_2027-First_Quarter.pdf</link>
+<description>EarningForcast | ISIN: NGSUNUASSUR6</description>
+<pubDate>Wed, 09 Dec 2026 14:10:03 +0000</pubDate>
+<category>Nigeria / NGX</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] PDSB | 8-K | 8-K - PDS Biotechnology Corp (0001472091) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/0001140361-26-047463-index.htm</link>
+<description>Issuer: PDS Biotechnology Corp. Listing: PDSB / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:44:07 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] ROIV | 8-K | 8-K - Roivant Sciences Ltd. (0001635088) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1635088/000114036126047461/0001140361-26-047461-index.htm</link>
+<description>Issuer: Roivant Sciences Ltd.. Listing: ROIV / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:38:36 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] PHI | 6-K | 6-K - PLDT Inc. (0000078150) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/78150/000119312526491579/0001193125-26-491579-index.htm</link>
+<description>Issuer: PLDT Inc.. Listing: PHI / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:33:45 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BBW | 4 | 4 - BUILD-A-BEAR WORKSHOP INC (0001113809) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1113809/000123511026000068/0001235110-26-000068-index.htm</link>
+<description>Issuer: BUILD-A-BEAR WORKSHOP INC. Listing: BBW / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 09 Dec 2026 13:32:55 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] QTEX | 6-K | 6-K - QTREX Quantum Ltd. (0001837493) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1837493/000118518526005883/0001185185-26-005883-index.htm</link>
+<description>Issuer: QTREX Quantum Ltd.. Listing: QTEX / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:32:25 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SWIM | 8-K | 8-K - Latham Group, Inc. (0001833197) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1833197/000183319726000041/0001833197-26-000041-index.htm</link>
+<description>Issuer: Latham Group, Inc.. Listing: SWIM / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:32:21 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] CRESY | 4/A | 4/A - CRESUD INC (0001034957) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1034957/000211976426000049/0002119764-26-000049-index.htm</link>
+<description>Issuer: CRESUD INC. Listing: CRESY / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Wed, 09 Dec 2026 13:31:10 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] FFAI | 8-K | 8-K - FARADAY FUTURE INTELLIGENT ELECTRIC INC. (0001805521) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1805521/000121390026127869/0001213900-26-127869-index.htm</link>
+<description>Issuer: FARADAY FUTURE INTELLIGENT ELECTRIC INC.. Listing: FFAI / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:39 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] SAGT | 6-K | 6-K - SAGTEC GLOBAL Ltd (0002029138) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2029138/000121390026127870/0001213900-26-127870-index.htm</link>
+<description>Issuer: SAGTEC GLOBAL Ltd. Listing: SAGT / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:28 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] WAVE | 6-K | 6-K - Eco Wave Power Global AB (publ) (0001846715) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1846715/000121390026127871/0001213900-26-127871-index.htm</link>
+<description>Issuer: Eco Wave Power Global AB (publ). Listing: WAVE / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:28 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] MBOT | 8-K | 8-K - Microbot Medical Inc. (0000883975) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/883975/000149315226055950/0001493152-26-055950-index.htm</link>
+<description>Issuer: Microbot Medical Inc.. Listing: MBOT / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:25 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] SLNHP | 8-K | 8-K - Soluna Holdings, Inc (0000064463) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/64463/000149315226055951/0001493152-26-055951-index.htm</link>
+<description>Issuer: Soluna Holdings, Inc. Listing: SLNHP / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:25 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] VIRT | 8-K | 8-K - Virtu Financial, Inc. (0001592386) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1592386/000110465926135778/0001104659-26-135778-index.htm</link>
+<description>Issuer: Virtu Financial, Inc.. Listing: VIRT / NYSE. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:23 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] MMA | 6-K | 6-K - MIXED MARTIAL ARTS GROUP LTD (0001981519) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1981519/000149315226055949/0001493152-26-055949-index.htm</link>
+<description>Issuer: MIXED MARTIAL ARTS GROUP LTD. Listing: MMA / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:30:12 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] PPIH | 8-K | 8-K - Perma-Pipe International Holdings, Inc. (0000914122) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm</link>
+<description>Issuer: Perma-Pipe International Holdings, Inc.. Listing: PPIH / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:24:45 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] CRESY | 4/A | 4/A - CRESUD INC (0001034957) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1034957/000211976426000047/0002119764-26-000047-index.htm</link>
+<description>Issuer: CRESUD INC. Listing: CRESY / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Wed, 09 Dec 2026 13:21:40 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] IMVT | 8-K | 8-K - Immunovant, Inc. (0001764013) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/0001764013-26-000138-index.htm</link>
+<description>Issuer: Immunovant, Inc.. Listing: IMVT / NASDAQ. Filing type: SEC Form 8-K.</description>
+<pubDate>Wed, 09 Dec 2026 13:20:49 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 300212 | *ST易录 | 关于召开第一次债权人会议的提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717533.PDF</link>
+<description>*ST易录</description>
+<pubDate>Wed, 09 Dec 2026 12:58:11 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300212 | *ST易录 | 北京易华录信息技术股份有限公司重整计划草案</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717534.PDF</link>
+<description>*ST易录</description>
+<pubDate>Wed, 09 Dec 2026 12:56:29 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[Nigeria / NGX] RED STAR EXPRESS PLC (REDSTAREX) | RED STAR EXPRESS PLC EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/146_4th_QUARTER_PROJECTION_-2027_FY_(1).pdf</link>
+<description>EarningForcast | ISIN: NGREDSTAREX9</description>
+<pubDate>Wed, 09 Dec 2026 12:40:03 +0000</pubDate>
+<category>Nigeria / NGX</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300695 | 兆丰股份 | 关于股票交易异常波动的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717497.PDF</link>
+<description>兆丰股份</description>
+<pubDate>Wed, 09 Dec 2026 12:36:29 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300476 | 胜宏科技 | 关于公司高级管理人员辞任的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717425.PDF</link>
+<description>胜宏科技</description>
+<pubDate>Wed, 09 Dec 2026 12:26:11 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300476 | 胜宏科技 | 2026年第四次临时股东会决议公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717423.PDF</link>
+<description>胜宏科技</description>
+<pubDate>Wed, 09 Dec 2026 12:26:11 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300476 | 胜宏科技 | 君合律师事务所上海分所关于胜宏科技（惠州）股份有限公司2026年第四次临时股东会之法律意见书</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717424.PDF</link>
+<description>胜宏科技</description>
+<pubDate>Wed, 09 Dec 2026 12:24:29 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 301287 | 康力源 | 东海证券股份有限公司关于江苏康力源体育科技股份有限公司首次公开发行前已发行股份上市流通的核查意见</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717365.PDF</link>
+<description>康力源</description>
+<pubDate>Wed, 09 Dec 2026 12:16:11 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 301287 | 康力源 | 关于首次公开发行前已发行股份上市流通提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717364.PDF</link>
+<description>康力源</description>
+<pubDate>Wed, 09 Dec 2026 12:14:29 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
 <item>
 <title>[China] 300450 | 先导智能 | H股公告-翌日披露报表</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717348.PDF</link>
-<description>先导智能</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 12:05:08 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -167,7 +437,7 @@
 <item>
 <title>[China] 300010 | ST豆神 | 关于全资孙公司签订算力服务合同的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717228.PDF</link>
-<description>ST豆神</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -177,7 +447,7 @@
 <item>
 <title>[China] 301387 | 光大同创 | 上海市锦天城(深圳)律师事务所关于深圳光大同创新材料股份有限公司2026年第二次临时股东会的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717223.PDF</link>
-<description>光大同创</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -187,7 +457,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 关于持股5%以上股东及其一致行动人权益变动触及1%整数倍及触及5%整数倍的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717221.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -197,7 +467,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 关于董事和高级管理人员持股情况变动的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717220.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -207,7 +477,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 东莞市宇瞳光学科技股份有限公司向特定对象发行股票上市公告书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717218.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -217,7 +487,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 简式权益变动报告书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717216.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -227,7 +497,7 @@
 <item>
 <title>[China] 301387 | 光大同创 | 关于董事会完成换届选举暨聘任高级管理人员的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717215.PDF</link>
-<description>光大同创</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:48:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -237,7 +507,7 @@
 <item>
 <title>[China] 300739 | 明阳电路 | 关于筹划发行H股股票并在香港联合交易所有限公司上市的提示性公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717229.PDF</link>
-<description>明阳电路</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -247,7 +517,7 @@
 <item>
 <title>[China] 301387 | 光大同创 | 北京市中伦（上海）律师事务所关于中证中小投资者服务中心有限责任公司公开征集深圳光大同创新材料股份有限公司表决权的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717224.PDF</link>
-<description>光大同创</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -257,7 +527,7 @@
 <item>
 <title>[China] 301387 | 光大同创 | 2026年第二次临时股东会会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717222.PDF</link>
-<description>光大同创</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -267,7 +537,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 关于东莞市宇瞳光学科技股份有限公司2025年度向特定对象发行A股股票之上市保荐书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717219.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -277,7 +547,7 @@
 <item>
 <title>[China] 300790 | 宇瞳光学 | 关于向特定对象发行股票上市公告书披露的提示性公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717217.PDF</link>
-<description>宇瞳光学</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -287,7 +557,7 @@
 <item>
 <title>[China] 301387 | 光大同创 | 第三届董事会第一次会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717214.PDF</link>
-<description>光大同创</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:46:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -377,7 +647,7 @@
 <item>
 <title>[China] 300398 | 飞凯材料 | 回购股份报告书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717176.PDF</link>
-<description>飞凯材料</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:18:11 +0000</pubDate>
 <category>China</category>
 <classification>Dividends &amp; corporate actions</classification>
@@ -387,7 +657,7 @@
 <item>
 <title>[China] 301252 | 同星科技 | 股票交易异常波动公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717118.PDF</link>
-<description>同星科技</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -397,7 +667,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 关于董事会完成换届选举及聘任高级管理人员、证券事务代表、内审负责人的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717106.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -407,7 +677,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 关于选举第六届董事会职工代表董事的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717105.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -417,7 +687,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 2026年第三次临时股东会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717103.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -427,7 +697,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 关于聘任董事会秘书的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717101.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -437,7 +707,7 @@
 <item>
 <title>[China] 301398 | 星源卓镁 | 关于选举第四届董事会职工代表董事的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717100.PDF</link>
-<description>星源卓镁</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -447,7 +717,7 @@
 <item>
 <title>[China] 301398 | 星源卓镁 | 2026年第二次临时股东会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717098.PDF</link>
-<description>星源卓镁</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -457,7 +727,7 @@
 <item>
 <title>[China] 301398 | 星源卓镁 | 关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717096.PDF</link>
-<description>星源卓镁</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:16:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -467,7 +737,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 2026年11月鸡产品销售情况简报</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717107.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:29 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -477,7 +747,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 北京海润天睿律师事务所关于宁夏晓鸣农牧股份有限公司2026年第三次临时股东会的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717104.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -487,7 +757,7 @@
 <item>
 <title>[China] 300967 | 晓鸣股份 | 第六届董事会第一次会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717102.PDF</link>
-<description>晓鸣股份</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -497,7 +767,7 @@
 <item>
 <title>[China] 301398 | 星源卓镁 | 北京德恒律师事务所关于宁波星源卓镁技术股份有限公司2026年第二次临时股东会的法律意见</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717099.PDF</link>
-<description>星源卓镁</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -507,7 +777,7 @@
 <item>
 <title>[China] 301398 | 星源卓镁 | 第四届董事会第一次会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717097.PDF</link>
-<description>星源卓镁</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:29 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -517,7 +787,7 @@
 <item>
 <title>[China] 300978 | 东箭科技 | 广东信达律师事务所关于广东东箭汽车科技股份有限公司2026年第三次临时股东会的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717010.PDF</link>
-<description>东箭科技</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -527,7 +797,7 @@
 <item>
 <title>[China] 300747 | 锐科激光 | 锐科激光2026年第四次临时股东会的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-09/1225717008.PDF</link>
-<description>锐科激光</description>
+<description></description>
 <pubDate>Wed, 09 Dec 2026 11:14:11 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -1205,7 +1475,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | SCHEDULE 13D/A - Li Auto Inc. (0001791706) (Subject)</title>
+<title>[US] LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | LI | 13D/A | SCHEDULE 13D/A - Li Auto Inc. (0001791706) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1791706/000181859926000006/0001818599-26-000006-index.htm</link>
 <description>Issuer: Li Auto Inc.. Listing: LI / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 02:53:07 +0000</pubDate>
@@ -1215,7 +1485,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | SCHEDULE 13D/A - Steakholder Foods Ltd. (0001828098) (Subject)</title>
+<title>[US] STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | STKH | 13D/A | SCHEDULE 13D/A - Steakholder Foods Ltd. (0001828098) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1828098/000215949026000002/0002159490-26-000002-index.htm</link>
 <description>Issuer: Steakholder Foods Ltd.. Listing: STKH / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 02:51:52 +0000</pubDate>
@@ -1225,7 +1495,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | SCHEDULE 13D/A - ELLSWORTH GROWTH &amp; INCOME FUND LTD (0000793040) (Subject)</title>
+<title>[US] ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | ECF-PA | 13D/A | SCHEDULE 13D/A - ELLSWORTH GROWTH &amp; INCOME FUND LTD (0000793040) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/793040/000106299326006446/0001062993-26-006446-index.htm</link>
 <description>Issuer: ELLSWORTH GROWTH &amp; INCOME FUND LTD. Listing: ECF-PA / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 02:50:10 +0000</pubDate>
@@ -1495,7 +1765,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | SCHEDULE 13G/A - Cytosorbents Corp (0001175151) (Subject)</title>
+<title>[US] CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | CTSO | 13G/A | SCHEDULE 13G/A - Cytosorbents Corp (0001175151) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1175151/000182912626013249/0001829126-26-013249-index.htm</link>
 <description>Issuer: Cytosorbents Corp. Listing: CTSO / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Wed, 09 Dec 2026 01:25:02 +0000</pubDate>
@@ -1535,7 +1805,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | 4/A - Sweetgreen, Inc. (0001477815) (Issuer)</title>
+<title>[US] SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | SG | 4/A | 4/A - Sweetgreen, Inc. (0001477815) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1477815/000188524626000010/0001885246-26-000010-index.htm</link>
 <description>Issuer: Sweetgreen, Inc.. Listing: SG / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 09 Dec 2026 01:15:07 +0000</pubDate>
@@ -1565,7 +1835,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | SCHEDULE 13D/A - Guerrilla RF, Inc. (0001832487) (Subject)</title>
+<title>[US] GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | GUER | 13D/A | SCHEDULE 13D/A - Guerrilla RF, Inc. (0001832487) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1832487/000143774926039168/0001437749-26-039168-index.htm</link>
 <description>Issuer: Guerrilla RF, Inc.. Listing: GUER / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 00:32:41 +0000</pubDate>
@@ -1585,7 +1855,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
+<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1883085/000162828026078006/0001628280-26-078006-index.htm</link>
 <description>Issuer: Pagaya Technologies Ltd.. Listing: PGYWW / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 00:32:00 +0000</pubDate>
@@ -1625,7 +1895,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
+<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1883085/000162828026078003/0001628280-26-078003-index.htm</link>
 <description>Issuer: Pagaya Technologies Ltd.. Listing: PGYWW / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 00:29:31 +0000</pubDate>
@@ -1645,7 +1915,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
+<title>[US] PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | PGYWW | 13D/A | SCHEDULE 13D/A - Pagaya Technologies Ltd. (0001883085) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1883085/000162828026077997/0001628280-26-077997-index.htm</link>
 <description>Issuer: Pagaya Technologies Ltd.. Listing: PGYWW / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 09 Dec 2026 00:27:32 +0000</pubDate>
@@ -2945,7 +3215,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | S-4/A - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer)</title>
+<title>[US] CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | CHRW | 4/A | S-4/A - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1043277/000114036126047296/0001140361-26-047296-index.htm</link>
 <description>Issuer: C. H. ROBINSON WORLDWIDE, INC.. Listing: CHRW / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Tue, 08 Dec 2026 13:26:27 +0000</pubDate>
@@ -5335,7 +5605,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SCHEDULE 13D/A - Sezzle Inc. (0001662991) (Subject)</title>
+<title>[US] SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SEZL | 13D/A | SCHEDULE 13D/A - Sezzle Inc. (0001662991) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1662991/000166299126000196/0001662991-26-000196-index.htm</link>
 <description>Issuer: Sezzle Inc.. Listing: SEZL / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 07 Dec 2026 23:10:16 +0000</pubDate>
@@ -5425,7 +5695,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | S-3/A - Cosmos Health Inc. (0001474167) (Filer)</title>
+<title>[US] COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | COSM | S-3/A | S-3/A - Cosmos Health Inc. (0001474167) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1474167/000147793226007448/0001477932-26-007448-index.htm</link>
 <description>Issuer: Cosmos Health Inc.. Listing: COSM / NASDAQ. Filing type: SEC Form S-3/A.</description>
 <pubDate>Mon, 07 Dec 2026 22:28:59 +0000</pubDate>
@@ -5655,7 +5925,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | SCHEDULE 13G/A - Aimei Health Technology Co., Ltd. (0001979005) (Subject)</title>
+<title>[US] AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | AFJKU | 13G/A | SCHEDULE 13G/A - Aimei Health Technology Co., Ltd. (0001979005) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1979005/000160448826000126/0001604488-26-000126-index.htm</link>
 <description>Issuer: Aimei Health Technology Co., Ltd.. Listing: AFJKU / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 20:19:27 +0000</pubDate>
@@ -5665,7 +5935,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | SCHEDULE 13G/A - HMH Holding Inc (0002021880) (Subject)</title>
+<title>[US] HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | HMH | 13G/A | SCHEDULE 13G/A - HMH Holding Inc (0002021880) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2021880/000189761226000770/0001897612-26-000770-index.htm</link>
 <description>Issuer: HMH Holding Inc. Listing: HMH / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:51:40 +0000</pubDate>
@@ -5675,7 +5945,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | SCHEDULE 13G/A - Relay Therapeutics, Inc. (0001812364) (Subject)</title>
+<title>[US] RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | RLAY | 13G/A | SCHEDULE 13G/A - Relay Therapeutics, Inc. (0001812364) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1812364/000189761226000769/0001897612-26-000769-index.htm</link>
 <description>Issuer: Relay Therapeutics, Inc.. Listing: RLAY / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:51:40 +0000</pubDate>
@@ -5685,7 +5955,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | SCHEDULE 13G/A - 10x Genomics, Inc. (0001770787) (Subject)</title>
+<title>[US] TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | TXG | 13G/A | SCHEDULE 13G/A - 10x Genomics, Inc. (0001770787) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1770787/000008025526000749/0000080255-26-000749-index.htm</link>
 <description>Issuer: 10x Genomics, Inc.. Listing: TXG / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:37 +0000</pubDate>
@@ -5695,7 +5965,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | SCHEDULE 13G/A - Fabrinet (0001408710) (Subject)</title>
+<title>[US] FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | FN | 13G/A | SCHEDULE 13G/A - Fabrinet (0001408710) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1408710/000008025526000748/0000080255-26-000748-index.htm</link>
 <description>Issuer: Fabrinet. Listing: FN / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:37 +0000</pubDate>
@@ -5705,7 +5975,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | SCHEDULE 13G/A - EQUITY LIFESTYLE PROPERTIES INC (0000895417) (Subject)</title>
+<title>[US] ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | ELS | 13G/A | SCHEDULE 13G/A - EQUITY LIFESTYLE PROPERTIES INC (0000895417) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/895417/000008025526000746/0000080255-26-000746-index.htm</link>
 <description>Issuer: EQUITY LIFESTYLE PROPERTIES INC. Listing: ELS / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:37 +0000</pubDate>
@@ -5715,7 +5985,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | SCHEDULE 13G/A - TENET HEALTHCARE CORP (0000070318) (Subject)</title>
+<title>[US] THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | THC | 13G/A | SCHEDULE 13G/A - TENET HEALTHCARE CORP (0000070318) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/70318/000008025526000745/0000080255-26-000745-index.htm</link>
 <description>Issuer: TENET HEALTHCARE CORP. Listing: THC / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:37 +0000</pubDate>
@@ -5725,7 +5995,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | SCHEDULE 13G/A - ENTEGRIS INC (0001101302) (Subject)</title>
+<title>[US] ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | ENTG | 13G/A | SCHEDULE 13G/A - ENTEGRIS INC (0001101302) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1101302/000008025526000747/0000080255-26-000747-index.htm</link>
 <description>Issuer: ENTEGRIS INC. Listing: ENTG / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:36 +0000</pubDate>
@@ -5735,7 +6005,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | SCHEDULE 13G/A - AGCO CORP /DE (0000880266) (Subject)</title>
+<title>[US] AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | AGCO | 13G/A | SCHEDULE 13G/A - AGCO CORP /DE (0000880266) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/880266/000008025526000744/0000080255-26-000744-index.htm</link>
 <description>Issuer: AGCO CORP /DE. Listing: AGCO / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Mon, 07 Dec 2026 18:50:36 +0000</pubDate>
@@ -8665,7 +8935,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | SCHEDULE 13D/A - Red Violet, Inc. (0001720116) (Subject)</title>
+<title>[US] RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | RDVT | 13D/A | SCHEDULE 13D/A - Red Violet, Inc. (0001720116) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1720116/000119312526488723/0001193125-26-488723-index.htm</link>
 <description>Issuer: Red Violet, Inc.. Listing: RDVT / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Sat, 05 Dec 2026 02:36:11 +0000</pubDate>
@@ -8675,7 +8945,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | SCHEDULE 13D/A - STANDARD BIOTOOLS INC. (0001162194) (Subject)</title>
+<title>[US] LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | LAB | 13D/A | SCHEDULE 13D/A - STANDARD BIOTOOLS INC. (0001162194) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1162194/000091957426008374/0000919574-26-008374-index.htm</link>
 <description>Issuer: STANDARD BIOTOOLS INC.. Listing: LAB / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Sat, 05 Dec 2026 02:35:53 +0000</pubDate>
@@ -9035,7 +9305,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | SCHEDULE 13D/A - Innventure, Inc. (0002001557) (Subject)</title>
+<title>[US] INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | INV | 13D/A | SCHEDULE 13D/A - Innventure, Inc. (0002001557) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2001557/000092189526003312/0000921895-26-003312-index.htm</link>
 <description>Issuer: Innventure, Inc.. Listing: INV / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 04 Dec 2026 23:15:22 +0000</pubDate>
@@ -9215,7 +9485,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SCHEDULE 13G/A - SKYX Platforms Corp. (0001598981) (Subject)</title>
+<title>[US] SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SKYX | 13G/A | SCHEDULE 13G/A - SKYX Platforms Corp. (0001598981) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1598981/000149315226055449/0001493152-26-055449-index.htm</link>
 <description>Issuer: SKYX Platforms Corp.. Listing: SKYX / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Fri, 04 Dec 2026 22:15:10 +0000</pubDate>
@@ -9495,7 +9765,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | SCHEDULE 13G/A - Under Armour, Inc. (0001336917) (Subject)</title>
+<title>[US] UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | UA | 13G/A | SCHEDULE 13G/A - Under Armour, Inc. (0001336917) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1336917/000203406726000006/0002034067-26-000006-index.htm</link>
 <description>Issuer: Under Armour, Inc.. Listing: UA / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Fri, 04 Dec 2026 20:19:51 +0000</pubDate>
@@ -9515,7 +9785,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | SCHEDULE 13G/A - Jackson Acquisition Co II (0002039058) (Subject)</title>
+<title>[US] JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | JACS-UN | 13G/A | SCHEDULE 13G/A - Jackson Acquisition Co II (0002039058) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2039058/000139382526000086/0001393825-26-000086-index.htm</link>
 <description>Issuer: Jackson Acquisition Co II. Listing: JACS-UN / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Fri, 04 Dec 2026 19:32:22 +0000</pubDate>
@@ -9615,76 +9885,6 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] NC | 4 | 4 - NACCO INDUSTRIES INC (0000789933) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/789933/000078993326000241/0000789933-26-000241-index.htm</link>
-<description>Issuer: NACCO INDUSTRIES INC. Listing: NC / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:24:19 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TENB | 4 | 144 - Tenable Holdings, Inc. (0001660280) (Subject)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1660280/000195917326008584/0001959173-26-008584-index.htm</link>
-<description>Issuer: Tenable Holdings, Inc.. Listing: TENB / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:23:42 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NC | 4 | 4 - NACCO INDUSTRIES INC (0000789933) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/789933/000078993326000239/0000789933-26-000239-index.htm</link>
-<description>Issuer: NACCO INDUSTRIES INC. Listing: NC / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:20:12 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SXT | 4 | 4 - SENSIENT TECHNOLOGIES CORP (0000310142) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/310142/000031014226000062/0000310142-26-000062-index.htm</link>
-<description>Issuer: SENSIENT TECHNOLOGIES CORP. Listing: SXT / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:19:34 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SXT | 4 | 4 - SENSIENT TECHNOLOGIES CORP (0000310142) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/310142/000031014226000061/0000310142-26-000061-index.htm</link>
-<description>Issuer: SENSIENT TECHNOLOGIES CORP. Listing: SXT / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:18:07 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NC | 4 | 4 - NACCO INDUSTRIES INC (0000789933) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/789933/000078993326000238/0000789933-26-000238-index.htm</link>
-<description>Issuer: NACCO INDUSTRIES INC. Listing: NC / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:16:55 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SXT | 4 | 4 - SENSIENT TECHNOLOGIES CORP (0000310142) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/310142/000031014226000060/0000310142-26-000060-index.htm</link>
-<description>Issuer: SENSIENT TECHNOLOGIES CORP. Listing: SXT / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 17:16:28 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
 <title>[Nigeria / NGX] AXA Mansard Insurance Plc (MANSARD) | AXA MANSARD INSURANCE PLC EARNINGFORCAST</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/103_Q1_2027_EARNINGS_FORECAST-_NGX-signed.pdf</link>
 <description>EarningForcast | ISIN: NGGTASSURE05</description>
@@ -9693,66 +9893,6 @@
 <classification>Regulatory &amp; other</classification>
 <priority>P4</priority>
 <priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[US] CBLL | 4 | 4 - Ceribell, Inc. (0001861107) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1861107/000119312526487973/0001193125-26-487973-index.htm</link>
-<description>Issuer: Ceribell, Inc.. Listing: CBLL / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 16:23:46 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NTH-WT | 5 | 25-NSE - Kensington Capital Acquisition Corp. VI (0002102713) (Subject)</title>
-<link>https://www.sec.gov/Archives/edgar/data/2102713/000087666126000993/0000876661-26-000993-index.htm</link>
-<description>Issuer: Kensington Capital Acquisition Corp. VI. Listing: NTH-WT / NYSE. Filing type: SEC Form 5.</description>
-<pubDate>Fri, 04 Dec 2026 16:23:38 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] CBLL | 4 | 4 - Ceribell, Inc. (0001861107) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1861107/000119312526487969/0001193125-26-487969-index.htm</link>
-<description>Issuer: Ceribell, Inc.. Listing: CBLL / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 16:22:56 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] CBLL | 4 | 4 - Ceribell, Inc. (0001861107) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1861107/000119312526487966/0001193125-26-487966-index.htm</link>
-<description>Issuer: Ceribell, Inc.. Listing: CBLL / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 16:22:07 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NC | 4 | 4 - NACCO INDUSTRIES INC (0000789933) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/789933/000078993326000217/0000789933-26-000217-index.htm</link>
-<description>Issuer: NACCO INDUSTRIES INC. Listing: NC / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 16:21:27 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TDY | 4 | 4 - TELEDYNE TECHNOLOGIES INC (0001094285) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1094285/000155559426000010/0001555594-26-000010-index.htm</link>
-<description>Issuer: TELEDYNE TECHNOLOGIES INC. Listing: TDY / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Fri, 04 Dec 2026 16:18:12 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
 <title>[China] 601788 | 光大证券 | 光大证券股份有限公司重大诉讼进展公告</title>
@@ -9863,145 +10003,5 @@
 <classification>Board &amp; governance</classification>
 <priority>P3</priority>
 <priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 601068 | 中铝国际 | 中铝国际工程股份有限公司第五届董事会第十三次会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710287.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 601068 | 中铝国际 | 云南临云高速公路有限公司审计报告及模拟财务报表</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710286.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Financial results</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 601068 | 中铝国际 | 云南宁永高速公路有限公司审计报告及模拟财务报表</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710285.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Financial results</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 601068 | 中铝国际 | 中铝国际工程股份有限公司关于对参股企业云南宁永高速公路有限公司、云南临云高速公路有限公司、云南临双高速公路有限公司出具差额补足承诺函、还款承诺函的进展暨解除公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710284.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300682 | 朗新科技 | 关于召开2026年第三次临时股东会的通知</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710267.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 300682 | 朗新科技 | 第五届董事会第七次会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710266.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603501 | 豪威集团 | 关于收到上海证券交易所关于购买资产相关事项的监管问询函的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710264.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Mergers &amp; acquisitions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 中原证券股份有限公司关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之上市保荐书</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710263.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 立信会计师事务所（特殊普通合伙）关于智洋创新科技股份有限公司向特定对象发行股票申请文件的审核问询函的回复</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710262.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 中原证券股份有限公司关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之发行保荐书</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710261.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 北京德和衡律师事务所关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票之补充法律意见书（一）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710260.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 2026年度向特定对象发行A股股票募集说明书（申报稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710259.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 关于2026年度向特定对象发行A股股票申请文件的审核问询函回复及募集说明书等申请文件修订的提示性公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710258.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 688191 | 智洋创新 | 关于智洋创新科技股份有限公司2026年度向特定对象发行A股股票申请文件的审核问询函的回复</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-05/1225710257.PDF</link>
-<description></description>
-<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
 </item>
 </channel></rss>
