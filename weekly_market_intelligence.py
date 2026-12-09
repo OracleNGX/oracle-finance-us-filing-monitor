@@ -594,7 +594,8 @@ def main():
     edition = args.edition or ("recap" if now.weekday() == 4 else "prep" if now.weekday() == 6 else "midweek" if now.weekday() == 2 else "")
     if not edition:
         raise SystemExit("Choose --edition recap, prep or midweek (scheduled runs are Wednesday, Friday and Sunday).")
-    key = f"{edition}:{now.date().isoformat()}:editorial-v5"
+    edition_version = "editorial-v6" if edition in ("recap", "prep") else "editorial-v5"
+    key = f"{edition}:{now.date().isoformat()}:{edition_version}"
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if state.get("last_sent") == key and os.environ.get("ALLOW_WEEKLY_RESEND") != "1":
         print(f"TELEGRAM DELIVERY SKIPPED: {key} was already delivered. Set ALLOW_WEEKLY_RESEND=1 only for an intentional resend.")
