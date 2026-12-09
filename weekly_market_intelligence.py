@@ -380,6 +380,104 @@ def build_prep(items, now):
     )
     return report, linkedin, xpost, whatsapp, recent, counts
 
+def build_midweek(items, now):
+    """Three-calendar-day, Wednesday mid-week disclosure intelligence edition."""
+    start = now - timedelta(days=3)
+    selected = [x for x in items if x["date"] and start <= x["date"] <= now]
+    ranked = ranked_items(selected)
+    counts = market_counts(selected)
+    cats = category_counts(selected)
+    p1 = [x for x in ranked if x["priority"] == "P1"]
+    p2 = [x for x in ranked if x["priority"] == "P2"]
+    priority = (p1 + p2)[:8]
+    period = f"{start.strftime('%d %b %Y')} – {now.strftime('%d %b %Y')} (WAT)"
+    lines = [
+        "# ORACLE FINANCE",
+        "## GLOBAL MARKET INTELLIGENCE | MID-WEEK BRIEF",
+        f"**Reporting window:** {period}",
+        "**Coverage:** NGX · United States · China, plus other markets explicitly represented in the captured feed.",
+        "",
+        "## 1. Executive intelligence snapshot",
+        f"Oracle Finance captured **{len(selected)} dated disclosures** in the monitored feed during this three-day window: **{len(p1)} P1 high-impact**, **{len(p2)} P2 significant**, and **{len(selected)-len(p1)-len(p2)} other monitoring items**.",
+    ]
+    active = [(m,n) for m,n in counts.items() if n]
+    lines += ["", "## 2. Market-by-market activity"]
+    if active:
+        lines.extend([f"- **{m}:** {n} disclosure(s)" for m,n in active])
+    else:
+        lines.append("- No dated disclosures were captured in the monitored feed during this window.")
+    lines += ["", "## 3. Developments requiring attention"]
+    if priority:
+        lines.extend([disclosure_line(x, include_description=True) for x in priority])
+    else:
+        lines.append("- No P1/P2 disclosures were identified in the captured feed. This does not establish that no important market developments occurred.")
+    lines += ["", "## 4. Emerging corporate themes"]
+    if cats:
+        for category,count in cats.items():
+            guidance = CATEGORY_GUIDANCE.get(category, "Review the original filing to establish the event and its implications.")
+            lines.append(f"- **{category} — {count}:** {guidance}")
+    else:
+        lines.append("- No classified disclosure themes were captured.")
+    lines += ["", "## 5. Cross-market signals"]
+    signals = cross_market_signals(selected)
+    if signals:
+        lines.extend([f"- **{category}:** present in {', '.join(markets)}. This is a shared disclosure theme, not evidence of correlated returns or a common catalyst." for category,markets in signals])
+    else:
+        lines.append("- No disclosure category appeared in two or more monitored markets during this window.")
+    lines += ["", "## 6. Source provenance"]
+    audit = source_audit(selected)
+    if audit:
+        lines.extend([f"- **{label} ({host}):** {count} item(s) — {status}." for (host,label,status),count in audit])
+    else:
+        lines.append("- No source links were available to audit.")
+    lines.append("This is a hostname-level provenance check, not independent validation of each document's contents. Original filings remain authoritative.")
+    lines += ["", "## 7. The Oracle perspective"]
+    if priority:
+        lead = priority[0]
+        lines.append(f"The most prominent captured signal is **{lead['market']} — {lead['title']}**. The next analytical step is to verify the event's terms, financial exposure, effective dates and any conditions in the original disclosure. Do not infer a share-price response from the filing alone.")
+    else:
+        lines.append("The captured feed has not produced a clear P1/P2 signal in this window. Maintain discipline: a quiet monitored feed is not proof of a quiet market.")
+    lines += [
+        "",
+        "## 8. What to monitor into the close of the week",
+        "- Subsequent issuer clarifications, amendments, approvals and completion notices.",
+        "- Results, dividends, capital actions and regulatory deadlines explicitly disclosed by issuers.",
+        "- Any new high-priority filings entering the monitored feeds after this report's cut-off.",
+        "",
+        "**ORACLE FINANCE**",
+        "*Beyond the headlines. Into the intelligence.*",
+        "**Knowledge, Invest Smarter.**"
+    ]
+    report = "\n".join(lines)
+    headlines = [f"{x['market']}: {clip(x['title'], 145)}" for x in priority[:3]]
+    linkedin = (
+        "ORACLE FINANCE | GLOBAL MARKET INTELLIGENCE\n"
+        "MID-WEEK CORPORATE DISCLOSURE BRIEF\n\n"
+        f"{period}\n\n"
+        f"Our monitored feeds captured {len(selected)} dated disclosures in the three-day review window, including {len(p1)} P1 and {len(p2)} P2 priorities.\n\n"
+        "WHAT DESERVES ATTENTION\n" + ("\n".join("• " + x for x in headlines) if headlines else "• No P1/P2 disclosure emerged from the captured feed during this window.") +
+        "\n\nTHE ORACLE PERSPECTIVE\n"
+        "The mid-week assessment is not a headline count. It is an evidence check: what was disclosed, what is material, what remains conditional and what investors should verify next. Filing activity is not a proxy for market performance.\n\n"
+        "Beyond the headlines. Into the intelligence.\nKnowledge, Invest Smarter.\n\n"
+        "#OracleFinance #GlobalMarkets #NGX #USMarkets #ChinaMarkets #MarketIntelligence #CorporateDisclosures #InvestorEducation"
+    )
+    xpost = clip(
+        "ORACLE FINANCE | MID-WEEK INTELLIGENCE\n"
+        f"{len(selected)} dated disclosures captured; {len(p1)} P1 and {len(p2)} P2 priorities. "
+        + ("Leading signal: " + headlines[0] + ". " if headlines else "No P1/P2 signal in the captured feed. ")
+        + "Verify the filing; don't mistake disclosure activity for price direction. #OracleFinance #GlobalMarkets", 275)
+    )
+    whatsapp = (
+        "*ORACLE FINANCE | MID-WEEK GLOBAL INTELLIGENCE*\n"
+        f"{period}\n\n"
+        f"*Snapshot:* {len(selected)} dated disclosures | {len(p1)} P1 | {len(p2)} P2.\n\n"
+        "*Priority developments*\n" + ("\n".join("• " + x for x in headlines) if headlines else "• No P1/P2 disclosure identified in the captured feed.") +
+        "\n\n*The Oracle perspective*\n"
+        "Verify the original filing, terms, dates and conditions before drawing conclusions. Disclosure activity does not establish share-price direction.\n\n"
+        "Beyond the headlines. Into the intelligence.\n*Knowledge, Invest Smarter.*"
+    )
+    return report, linkedin, xpost, whatsapp, selected, counts
+
 def send_telegram(message):
     token = "".join(os.environ.get("TELEGRAM_BOT_TOKEN", "").split())
     chat = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
@@ -414,13 +512,13 @@ def send_telegram(message):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--edition", choices=("recap", "prep"), default=os.environ.get("WEEKLY_EDITION"))
+    parser.add_argument("--edition", choices=("recap", "prep", "midweek"), default=os.environ.get("WEEKLY_EDITION"))
     args = parser.parse_args()
     now = datetime.now(LAGOS)
-    edition = args.edition or ("recap" if now.weekday() == 4 else "prep" if now.weekday() == 6 else "")
+    edition = args.edition or ("recap" if now.weekday() == 4 else "prep" if now.weekday() == 6 else "midweek" if now.weekday() == 2 else "")
     if not edition:
-        raise SystemExit("Choose --edition recap or prep (scheduled runs are Friday and Sunday).")
-    key = f"{edition}:{now.date().isoformat()}:editorial-v3"
+        raise SystemExit("Choose --edition recap, prep or midweek (scheduled runs are Wednesday, Friday and Sunday).")
+    key = f"{edition}:{now.date().isoformat()}:editorial-v4"
     state = json.loads(STATE.read_text(encoding="utf-8")) if STATE.exists() else {}
     if state.get("last_sent") == key and os.environ.get("ALLOW_WEEKLY_RESEND") != "1":
         print(f"{key} was already delivered; skipping duplicate.")
