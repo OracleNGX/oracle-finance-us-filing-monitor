@@ -1,0 +1,50 @@
+name: Oracle Finance NGX Phase 2C Issuer Verification
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: oracle-finance-ngx-phase-2c
+  cancel-in-progress: false
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install verification dependencies
+        run: python -m pip install "requests>=2.31,<3" "beautifulsoup4>=4.12,<5"
+      - name: Cross-check every issuer against official NGX company profiles
+        run: python ngx_issuer_phase2c.py
+      - name: Send Phase 2C report to Financial Intelligence bot
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_INTEL_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import os,json,urllib.parse,urllib.request
+          from pathlib import Path
+          token="".join(os.environ.get("TELEGRAM_BOT_TOKEN","").split())
+          chat="".join(os.environ.get("TELEGRAM_CHAT_ID","").split())
+          if not token or not chat: raise SystemExit("Financial Intelligence Telegram secrets missing.")
+          report=Path("docs/weekly/ngx-issuer-phase2c.md").read_text(encoding="utf-8")
+          payload=urllib.parse.urlencode({"chat_id":chat,"text":report[:3900],"disable_web_page_preview":"true"}).encode()
+          req=urllib.request.Request(f"https://api.telegram.org/bot{token}/sendMessage",data=payload)
+          with urllib.request.urlopen(req,timeout=30) as response: result=json.loads(response.read().decode())
+          if not result.get("ok"): raise SystemExit("Telegram rejected Phase 2C report.")
+          print("Phase 2C report delivered.")
+          PY
+      - name: Commit Phase 2C audit and review batches
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ngx-issuer-phase2c-audit.csv data/ngx-issuer-phase2c-review-batches docs/weekly/ngx-issuer-phase2c.md
+          git commit -m "Add NGX Phase 2C issuer profile verification"
+          git push origin HEAD:main
