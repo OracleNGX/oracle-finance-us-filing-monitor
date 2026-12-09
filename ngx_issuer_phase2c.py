@@ -8,7 +8,7 @@ Unmatched/ambiguous records remain pending; this script never auto-approves.
 from __future__ import annotations
 import csv, re, time
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import datetime, timezone
+from datetime import datetime, timezone, date
 from pathlib import Path
 from urllib.parse import urlencode
 import requests
