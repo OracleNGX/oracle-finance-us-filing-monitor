@@ -34,9 +34,6 @@ jobs:
 
       - name: Collect China disclosures and build RSS feed
         env:
-          SMTP_USER: ${{ secrets.SMTP_USER }}
-          SMTP_APP_PASSWORD: ${{ secrets.SMTP_APP_PASSWORD }}
-          ALERT_TO: ${{ secrets.ALERT_TO }}
         run: python china_monitor.py
 
       - name: Publish updated China RSS and state
