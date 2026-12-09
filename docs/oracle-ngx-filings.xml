@@ -3,7 +3,13 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Wed, 09 Dec 2026 18:54:07 +0000</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 20:09:15 +0000</lastBuildDate>
+<item>
+<title>TRANS-NATIONWIDE EXPRESS PLC. (TRANSEXPR) | TRANS-NATIONWIDE EXPRESS PLC. EARNINGFORCAST</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf</link>
+<description>EarningForcast | ISIN: NGTRANSEXPR4</description>
+<pubDate>Wed, 09 Dec 2026 19:15:04 +0000</pubDate>
+</item>
 <item>
 <title>SUNU ASSURANCES NIGERIA PLC (SUNUASSUR) | SUNU ASSURANCES NIGERIA PLC EARNINGFORCAST</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/60_Earning_Forecasst_2027-First_Quarter.pdf</link>
@@ -2997,11 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/47190_FORTIS_GLOBAL_INSURANCE_PLC-PUBLIC_NOTICE_OF_SHARE_CAPITAL_RECONSTRUCTION_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
 <description>Corporate Actions | ISIN: NGSTDINSURE7</description>
 <pubDate>Thu, 18 Jun 2026 08:05:02 +0000</pubDate>
-</item>
-<item>
-<title>VFD Group Plc (VFDGROUP) | VFD GROUP PLC-APPOINTMENT OF NEW ACTING CHIEF FINANCIAL OFFICER</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/47193_VFD_GROUP_PLC-APPOINTMENT_OF_NEW_ACTING_CHIEF_FINANCIAL_OFFICER_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
-<description>Corporate Actions | ISIN: NGVFDGROUP04</description>
-<pubDate>Thu, 18 Jun 2026 08:00:02 +0000</pubDate>
 </item>
 </channel></rss>
