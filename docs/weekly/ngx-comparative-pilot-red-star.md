@@ -1,5 +1,5 @@
 # ORACLE FINANCE | NGX COMPARATIVE FUNDAMENTALS PILOT
-Generated: 09 Dec 2026, 23:46 WAT
+Generated: 11 Dec 2026, 18:21 WAT
 
 **Issuer:** Red Star Express Plc (REDSTAREX)
 **Filing:** Q2 FY2027, unaudited, consolidated Group figures
