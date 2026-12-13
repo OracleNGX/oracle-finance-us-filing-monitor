@@ -1,130 +1,148 @@
 # ORACLE FINANCE | COMPARATIVE U.S. FUNDAMENTALS
-Generated: 11 Dec 2026, 18:20 WAT
+Generated: 13 Dec 2026, 18:00 WAT
 
 ## Research scope
 SEC Company Facts standard US-GAAP tags for issuers identified in the current Oracle Finance global filing feed. The engine selects the latest comparable quarterly (10-Q) or annual (10-K) period available for each metric and searches for a matching period approximately one year earlier.
 
 **Interpretation rule:** calculated changes are arithmetic comparisons of reported XBRL values, not forecasts, valuation conclusions or investment recommendations. Metrics are not compared across companies in this report.
 
-## WINTERGREEN ACQUISITION CORP.
-CIK: 0002053927
-Recent filing reference: [US] WTGUU | 4/A | S-4/A - Wintergreen Acquisition Corp. (0002053927) (Filer)
+## HEWLETT PACKARD ENTERPRISE COMPANY
+CIK: 0001645590
+Recent filing reference: [US] HPE-PC | 4 | 4 - Hewlett Packard Enterprise Co (0001645590) (Issuer)
 
 **Comparison basis:** 10-Q reporting periods.
-- **Revenue:** comparable SEC facts unavailable for the selected reporting period.
-- **Net income:** 467,074 USD; period end 2026-09-30; filed 2026-11-13; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 566,442 USD (period end 2025-09-30); calculated change **-17.5%**.
-- **Operating cash flow:** -145,562 USD; period end 2026-03-31; filed 2026-05-14; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -75,157 USD (period end 2025-03-31); calculated change **-93.7%**.
-- **Total assets:** 60,377,913 USD; period end 2026-09-30; filed 2026-11-13; form 10-Q; tag `Assets`. Comparable prior-year value: 58,319,845 USD (period end 2025-09-30); calculated change **+3.5%**.
+- **Revenue:** 12,213,000,000 USD; period end 2026-07-31; filed 2026-09-03; form 10-Q; tag `Revenues`. Comparable prior-year value: 9,136,000,000 USD (period end 2025-07-31); calculated change **+33.7%**.
+- **Net income:** 1,540,000,000 USD; period end 2026-07-31; filed 2026-09-03; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 305,000,000 USD (period end 2025-07-31); calculated change **+404.9%**.
+- **Operating cash flow:** 1,178,000,000 USD; period end 2026-01-31; filed 2026-03-10; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -390,000,000 USD (period end 2025-01-31); calculated change **+402.1%**.
+- **Total assets:** 83,596,000,000 USD; period end 2026-07-31; filed 2026-09-03; form 10-Q; tag `Assets`. Comparable prior-year value: 77,340,000,000 USD (period end 2025-07-31); calculated change **+8.1%**.
 
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0002053927.json
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001645590.json
 
-## Stewards, Inc.
-CIK: 0001795851
-Recent filing reference: [US] SWRD | 4 | 4 - Stewards, Inc. (0001795851) (Issuer)
-
-**Comparison basis:** 10-Q reporting periods.
-- **Revenue:** 3,420,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `Revenues`. Comparable prior-year value: 5,334,000 USD (period end 2025-09-30); calculated change **-35.9%**.
-- **Net income:** -19,355,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -6,412,000 USD (period end 2025-09-30); calculated change **-201.9%**.
-- **Operating cash flow:** comparable SEC facts unavailable for the selected reporting period.
-- **Total assets:** 265,274,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `Assets`. No sufficiently aligned prior-year fact was found; no growth rate calculated.
-
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001795851.json
-
-## JPMORGAN CHASE & CO
-CIK: 0000019617
-Recent filing reference: [US] VYLD | 3 | 424B2 - JPMORGAN CHASE & CO (0000019617) (Filer)
-
-**Comparison basis:** 10-Q reporting periods.
-- **Revenue:** 24,246,000,000 USD; period end 2014-09-30; filed 2014-11-03; form 10-Q; tag `Revenues`. Comparable prior-year value: 23,117,000,000 USD (period end 2013-09-30); calculated change **+4.9%**.
-- **Net income:** 15,305,000,000 USD; period end 2026-09-30; filed 2026-11-03; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 14,393,000,000 USD (period end 2025-09-30); calculated change **+6.3%**.
-- **Operating cash flow:** -211,761,000,000 USD; period end 2026-03-31; filed 2026-05-01; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -251,839,000,000 USD (period end 2025-03-31); calculated change **+15.9%**.
-- **Total assets:** 5,091,545,000,000 USD; period end 2026-09-30; filed 2026-11-03; form 10-Q; tag `Assets`. Comparable prior-year value: 4,560,205,000,000 USD (period end 2025-09-30); calculated change **+11.7%**.
-
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000019617.json
-
-## YPF Sociedad Anonima
-CIK: 0000904851
-Recent filing reference: [US] YPF | 4 | 4 - YPF SOCIEDAD ANONIMA (0000904851) (Issuer)
+## Genius Sports Limited
+CIK: 0001834489
+Recent filing reference: [US] GENI | 4 | 4 - Genius Sports Ltd (0001834489) (Issuer)
 
 No suitable quarterly or annual duration facts were found under the checked standard tags.
 
-## Georgia Banking Company, Inc.
-CIK: 0001070965
-Recent filing reference: [US] GBC | 10-Q | 10-Q - GEORGIA BANKING CO INC (0001070965) (Filer)
+## Sonoco Products Company
+CIK: 0000091767
+Recent filing reference: [US] SON | 4 | 4 - SONOCO PRODUCTS CO (0000091767) (Issuer)
+
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 2,041,575,000 USD; period end 2026-09-27; filed 2026-10-28; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 2,131,108,000 USD (period end 2025-09-28); calculated change **-4.2%**.
+- **Net income:** -732,102,000 USD; period end 2026-09-27; filed 2026-10-28; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 122,918,000 USD (period end 2025-09-28); calculated change **-695.6%**.
+- **Operating cash flow:** -367,928,000 USD; period end 2026-03-29; filed 2026-04-28; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -208,094,000 USD (period end 2025-03-30); calculated change **-76.8%**.
+- **Total assets:** 10,134,941,000 USD; period end 2026-09-27; filed 2026-10-28; form 10-Q; tag `Assets`. Comparable prior-year value: 11,716,124,000 USD (period end 2025-09-28); calculated change **-13.5%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000091767.json
+
+## ATHENA TECHNOLOGY ACQUISITION CORP. II
+CIK: 0001882198
+Recent filing reference: [US] AGXI | 4 | 4 - ACE GREEN HOLDINGS, INC. (0001882198) (Issuer)
 
 **Comparison basis:** 10-Q reporting periods.
 - **Revenue:** comparable SEC facts unavailable for the selected reporting period.
-- **Net income:** 6,263,000 USD; period end 2026-09-30; filed 2026-12-11; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 7,415,000 USD (period end 2025-09-30); calculated change **-15.5%**.
-- **Operating cash flow:** comparable SEC facts unavailable for the selected reporting period.
-- **Total assets:** 3,135,992,000 USD; period end 2026-09-30; filed 2026-12-11; form 10-Q; tag `Assets`. No sufficiently aligned prior-year fact was found; no growth rate calculated.
+- **Net income:** -484,681 USD; period end 2026-09-30; filed 2026-11-25; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 508,085 USD (period end 2025-09-30); calculated change **-195.4%**.
+- **Operating cash flow:** -191,634 USD; period end 2026-03-31; filed 2026-05-15; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -136,561 USD (period end 2025-03-31); calculated change **-40.3%**.
+- **Total assets:** 889,493 USD; period end 2026-09-30; filed 2026-11-25; form 10-Q; tag `Assets`. Comparable prior-year value: 1,516,962 USD (period end 2025-09-30); calculated change **-41.4%**.
 
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001070965.json
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001882198.json
 
-## Sibanye Stillwater Limited
-CIK: 0001786909
-Recent filing reference: [US] SBSW | 6-K | 6-K - Sibanye Stillwater Ltd (0001786909) (Filer)
-
-No suitable quarterly or annual duration facts were found under the checked standard tags.
-
-## TRIO-TECH INTERNATIONAL
-CIK: 0000732026
-Recent filing reference: [US] TRT | 8-K | 8-K - TRIO-TECH INTERNATIONAL (0000732026) (Filer)
+## OPAL FUELS INC.
+CIK: 0001842279
+Recent filing reference: [US] OPAL | 5 | 4 - OPAL Fuels Inc. (0001842279) (Issuer)
 
 **Comparison basis:** 10-Q reporting periods.
-- **Revenue:** 8,112,000 USD; period end 2021-03-31; filed 2021-05-14; form 10-Q; tag `Revenues`. Comparable prior-year value: 8,501,000 USD (period end 2020-03-31); calculated change **-4.6%**.
-- **Net income:** 846,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 77,000 USD (period end 2025-09-30); calculated change **+998.7%**.
-- **Operating cash flow:** -3,295,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 933,000 USD (period end 2025-09-30); calculated change **-453.2%**.
-- **Total assets:** 68,013,000 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `Assets`. Comparable prior-year value: 47,378,000 USD (period end 2025-09-30); calculated change **+43.6%**.
+- **Revenue:** 73,171,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 77,889,000 USD (period end 2025-09-30); calculated change **-6.1%**.
+- **Net income:** 3,287,155 USD; period end 2022-06-30; filed 2022-08-10; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -11,615,669 USD (period end 2021-06-30); calculated change **+128.3%**.
+- **Operating cash flow:** 3,535,000 USD; period end 2026-03-31; filed 2026-11-09; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 22,041,000 USD (period end 2025-03-31); calculated change **-84.0%**.
+- **Total assets:** 1,024,614,000 USD; period end 2026-09-30; filed 2026-11-09; form 10-Q; tag `Assets`. Comparable prior-year value: 916,749,000 USD (period end 2025-09-30); calculated change **+11.8%**.
 
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000732026.json
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001842279.json
 
-## FibroBiologics, Inc.
-CIK: 0001958777
-Recent filing reference: [US] FBLG | 8-K | 8-K - FibroBiologics, Inc. (0001958777) (Filer)
-
-**Comparison basis:** 10-Q reporting periods.
-- **Revenue:** comparable SEC facts unavailable for the selected reporting period.
-- **Net income:** -4,048,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -5,778,000 USD (period end 2025-09-30); calculated change **+29.9%**.
-- **Operating cash flow:** -4,364,000 USD; period end 2026-03-31; filed 2026-04-30; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -5,275,000 USD (period end 2025-03-31); calculated change **+17.3%**.
-- **Total assets:** 6,751,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `Assets`. Comparable prior-year value: 8,744,000 USD (period end 2025-09-30); calculated change **-22.8%**.
-
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001958777.json
-
-## AgomAb Therapeutics NV
-CIK: 0002020932
-Recent filing reference: [US] AGMB | 4 | 4 - AgomAb Therapeutics NV (0002020932) (Issuer)
-
-No suitable quarterly or annual duration facts were found under the checked standard tags.
-
-## GBANK FINANCIAL HOLDINGS INC.
-CIK: 0001791145
-Recent filing reference: [US] GBFH | 4 | 4 - GBank Financial Holdings Inc. (0001791145) (Issuer)
+## NEPHROS, INC.
+CIK: 0001196298
+Recent filing reference: [US] NEPH | 8-K | 8-K - NEPHROS INC (0001196298) (Filer)
 
 **Comparison basis:** 10-Q reporting periods.
-- **Revenue:** comparable SEC facts unavailable for the selected reporting period.
-- **Net income:** 3,853,000 USD; period end 2026-09-30; filed 2026-11-13; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 4,308,000 USD (period end 2025-09-30); calculated change **-10.6%**.
-- **Operating cash flow:** -10,068,000 USD; period end 2026-03-31; filed 2026-05-15; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -5,682,000 USD (period end 2025-03-31); calculated change **-77.2%**.
-- **Total assets:** 1,456,591,000 USD; period end 2026-09-30; filed 2026-11-13; form 10-Q; tag `Assets`. Comparable prior-year value: 1,301,378,000 USD (period end 2025-09-30); calculated change **+11.9%**.
+- **Revenue:** 5,622,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 4,764,000 USD (period end 2025-09-30); calculated change **+18.0%**.
+- **Net income:** 512,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 337,000 USD (period end 2025-09-30); calculated change **+51.9%**.
+- **Operating cash flow:** -1,671,000 USD; period end 2026-03-31; filed 2026-05-07; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 322,000 USD (period end 2025-03-31); calculated change **-618.9%**.
+- **Total assets:** 15,305,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `Assets`. Comparable prior-year value: 13,247,000 USD (period end 2025-09-30); calculated change **+15.5%**.
 
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001791145.json
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001196298.json
 
-## GALECTIN THERAPEUTICS INC.
-CIK: 0001133416
-Recent filing reference: [US] GALT | 4 | 4 - GALECTIN THERAPEUTICS INC (0001133416) (Issuer)
+## Verisk Analytics, Inc.
+CIK: 0001442145
+Recent filing reference: [US] VRSK | 4 | 4 - Verisk Analytics, Inc. (0001442145) (Issuer)
 
 **Comparison basis:** 10-Q reporting periods.
-- **Revenue:** comparable SEC facts unavailable for the selected reporting period.
-- **Net income:** -3,531,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -8,184,000 USD (period end 2025-09-30); calculated change **+56.9%**.
-- **Operating cash flow:** -3,866,000 USD; period end 2026-03-31; filed 2026-05-15; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -7,689,000 USD (period end 2025-03-31); calculated change **+49.7%**.
-- **Total assets:** 13,009,000 USD; period end 2026-09-30; filed 2026-11-16; form 10-Q; tag `Assets`. Comparable prior-year value: 12,865,000 USD (period end 2025-09-30); calculated change **+1.1%**.
+- **Revenue:** 809,000,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 768,300,000 USD (period end 2025-09-30); calculated change **+5.3%**.
+- **Net income:** 219,200,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 225,500,000 USD (period end 2025-09-30); calculated change **-2.8%**.
+- **Operating cash flow:** 267,200,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 403,500,000 USD (period end 2025-09-30); calculated change **-33.8%**.
+- **Total assets:** 4,541,600,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `Assets`. Comparable prior-year value: 6,241,900,000 USD (period end 2025-09-30); calculated change **-27.2%**.
 
-SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001133416.json
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001442145.json
 
-## CREDICORP LTD
-CIK: 0001001290
-Recent filing reference: [US] BAP | 6-K | 6-K - CREDICORP LTD (0001001290) (Filer)
+## AXOS FINANCIAL, INC.
+CIK: 0001299709
+Recent filing reference: [US] AX | 4 | 4 - Axos Financial, Inc. (0001299709) (Issuer)
 
-No suitable quarterly or annual duration facts were found under the checked standard tags.
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 8,354,000 USD; period end 2020-03-31; filed 2020-04-29; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 4,659,000 USD (period end 2019-03-31); calculated change **+79.3%**.
+- **Net income:** 129,648,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 112,352,000 USD (period end 2025-09-30); calculated change **+15.4%**.
+- **Operating cash flow:** 294,897,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 118,433,000 USD (period end 2025-09-30); calculated change **+149.0%**.
+- **Total assets:** 30,844,961,000 USD; period end 2026-09-30; filed 2026-10-29; form 10-Q; tag `Assets`. Comparable prior-year value: 27,431,817,000 USD (period end 2025-09-30); calculated change **+12.4%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001299709.json
+
+## Hess Midstream LP
+CIK: 0001789832
+Recent filing reference: [US] HESM | 13G/A | HESM | 13G/A | SCHEDULE 13G/A - Hess Midstream LP (0001789832) (Subject)
+
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 410,100,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `Revenues`. Comparable prior-year value: 420,900,000 USD (period end 2025-09-30); calculated change **-2.6%**.
+- **Net income:** 99,400,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: 97,700,000 USD (period end 2025-09-30); calculated change **+1.7%**.
+- **Operating cash flow:** 253,300,000 USD; period end 2026-03-31; filed 2026-05-07; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 202,400,000 USD (period end 2025-03-31); calculated change **+25.1%**.
+- **Total assets:** 4,200,600,000 USD; period end 2026-09-30; filed 2026-11-05; form 10-Q; tag `Assets`. Comparable prior-year value: 4,437,700,000 USD (period end 2025-09-30); calculated change **-5.3%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001789832.json
+
+## WILLAMETTE VALLEY VINEYARDS, INC.
+CIK: 0000838875
+Recent filing reference: [US] WVVIP | 4 | 4 - WILLAMETTE VALLEY VINEYARDS INC (0000838875) (Issuer)
+
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 8,901,461 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `Revenues`. Comparable prior-year value: 8,353,200 USD (period end 2025-09-30); calculated change **+6.6%**.
+- **Net income:** -1,050,820 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -1,092,450 USD (period end 2025-09-30); calculated change **+3.8%**.
+- **Operating cash flow:** 794,947 USD; period end 2026-03-31; filed 2026-05-13; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -1,337,263 USD (period end 2025-03-31); calculated change **+159.4%**.
+- **Total assets:** 103,696,237 USD; period end 2026-09-30; filed 2026-11-12; form 10-Q; tag `Assets`. Comparable prior-year value: 107,598,047 USD (period end 2025-09-30); calculated change **-3.6%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000838875.json
+
+## Brand Engagement Network Inc.
+CIK: 0001838163
+Recent filing reference: [US] BNAIW | 4 | 144 - Brand Engagement Network Inc. (0001838163) (Subject)
+
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 1,911,115 USD; period end 2026-09-30; filed 2026-11-23; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 60,120 USD (period end 2025-09-30); calculated change **+3078.8%**.
+- **Net income:** -1,257,228 USD; period end 2026-09-30; filed 2026-11-23; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -2,481,975 USD (period end 2025-09-30); calculated change **+49.3%**.
+- **Operating cash flow:** -3,724,697 USD; period end 2026-03-31; filed 2026-05-15; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: -2,627,862 USD (period end 2025-03-31); calculated change **-41.7%**.
+- **Total assets:** 32,192,924 USD; period end 2026-09-30; filed 2026-11-23; form 10-Q; tag `Assets`. Comparable prior-year value: 16,372,244 USD (period end 2025-09-30); calculated change **+96.6%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0001838163.json
+
+## SYNAPTICS INCORPORATED
+CIK: 0000817720
+Recent filing reference: [US] SYNA | 5 | 144 - SYNAPTICS Inc (0000817720) (Subject)
+
+**Comparison basis:** 10-Q reporting periods.
+- **Revenue:** 294,000,000 USD; period end 2026-09-26; filed 2026-11-05; form 10-Q; tag `RevenueFromContractWithCustomerExcludingAssessedTax`. Comparable prior-year value: 292,500,000 USD (period end 2025-09-27); calculated change **+0.5%**.
+- **Net income:** -17,700,000 USD; period end 2026-09-26; filed 2026-11-05; form 10-Q; tag `NetIncomeLoss`. Comparable prior-year value: -20,600,000 USD (period end 2025-09-27); calculated change **+14.1%**.
+- **Operating cash flow:** -15,500,000 USD; period end 2026-09-26; filed 2026-11-05; form 10-Q; tag `NetCashProvidedByUsedInOperatingActivities`. Comparable prior-year value: 30,200,000 USD (period end 2025-09-27); calculated change **-151.3%**.
+- **Total assets:** 2,053,700,000 USD; period end 2026-09-26; filed 2026-11-05; form 10-Q; tag `Assets`. Comparable prior-year value: 2,577,100,000 USD (period end 2025-09-27); calculated change **-20.3%**.
+
+SEC Company Facts source: https://data.sec.gov/api/xbrl/companyfacts/CIK0000817720.json
 
 ---
 ## Methodology and limitations
