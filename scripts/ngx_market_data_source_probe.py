@@ -65,21 +65,30 @@ def main():
     result["table_found"] = True
     rows = table.find_all("tr")
     parsed = []
-    for tr in rows:
-        cells = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip()
-                 for td in tr.find_all(["td", "th"])]
-        if len(cells) >= len(result["header_columns"]) and cells:
-            parsed.append(cells)
-    result["parsed_rows"] = len(parsed)
     header_map = {name: i for i, name in enumerate(result["header_columns"])}
     trade_idx = header_map.get("trade date")
+    company_idx = header_map.get("company")
+    # Accept common displayed date formats; never count the header label.
+    date_pattern = re.compile(r"^(?:\d{4}[-/]\d{1,2}[-/]\d{1,2}|\d{1,2}[-/]\d{1,2}[-/]\d{4})$")
+    for tr in rows:
+        cells = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip()
+                 for td in tr.find_all("td")]
+        if len(cells) < len(result["header_columns"]):
+            continue
+        if trade_idx is None or company_idx is None or len(cells) <= max(trade_idx, company_idx):
+            continue
+        trade_date = cells[trade_idx]
+        company = cells[company_idx]
+        if not company or company.strip().lower() in {"company", "--"}:
+            continue
+        if not date_pattern.match(trade_date):
+            continue
+        parsed.append(cells)
+    result["parsed_rows"] = len(parsed)
     if trade_idx is not None:
-        dates = sorted({row[trade_idx] for row in parsed
-                        if len(row) > trade_idx and row[trade_idx] and row[trade_idx] != "--"})
+        dates = sorted({row[trade_idx] for row in parsed})
         result["distinct_trade_dates"] = dates
-        result["rows_with_trade_date"] = sum(
-            1 for row in parsed if len(row) > trade_idx and row[trade_idx] and row[trade_idx] != "--"
-        )
+        result["rows_with_trade_date"] = len(parsed)
     result["pagination_detected"] = bool(
         soup.select_one(".dataTables_paginate, .paginate_button, a.next, li.next")
     )
@@ -89,8 +98,8 @@ def main():
     if not result["page_delay_notice_found"]:
         result["notes"].append("Could not verify the 30-minute delay notice from retrieved page text.")
     if result["parsed_rows"] == 0:
-        result["notes"].append("No data rows were parsed.")
-    if result["parsed_rows"] > 0 and result["rows_with_trade_date"] > 0 and not missing:
+        result["notes"].append("No valid market data rows with a company name and recognisable trade date were parsed. The page may populate rows dynamically or use a different date format.")
+    if result["parsed_rows"] > 0 and result["rows_with_trade_date"] == result["parsed_rows"] and not missing:
         result["technical_status"] = "PASS"
     print(json.dumps(result, indent=2))
 
