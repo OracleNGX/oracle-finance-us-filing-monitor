@@ -1,0 +1,44 @@
+name: Oracle Finance Global Markets Bot Test
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  telegram-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify bot identity and send connection test
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_PERFORMANCE_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python - <<'PY'
+          import json, os, urllib.parse, urllib.request
+          token = "".join(os.environ.get("TELEGRAM_BOT_TOKEN", "").split())
+          chat = "".join(os.environ.get("TELEGRAM_CHAT_ID", "").split())
+          if not token or not chat:
+              raise SystemExit("Performance bot token or Telegram chat ID is missing.")
+          def call(method, payload=None):
+              url = f"https://api.telegram.org/bot{token}/{method}"
+              data = urllib.parse.urlencode(payload).encode() if payload else None
+              req = urllib.request.Request(url, data=data)
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  result = json.loads(response.read().decode())
+              if not result.get("ok"):
+                  raise SystemExit(f"Telegram API rejected {method}.")
+              return result["result"]
+          bot = call("getMe")
+          username = bot.get("username", "unknown")
+          print(f"Verified bot identity: @{username}")
+          message = (
+              "ORACLE FINANCE | GLOBAL MARKET PERFORMANCE\\n\\n"
+              "Dedicated performance-reporting bot connection: successful.\\n"
+              "Coverage planned: NGX · U.S. · China · UK.\\n"
+              "Reporting cycles: EOD · EOW · EOM.\\n\\n"
+              "This is a connection test, not a market report.\\n"
+              "Knowledge, Invest Smarter."
+          )
+          sent = call("sendMessage", {"chat_id": chat, "text": message})
+          print("Telegram accepted the test message.")
+          print(f"Message ID: {sent.get('message_id')}")
+          PY
