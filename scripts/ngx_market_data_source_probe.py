@@ -11,7 +11,7 @@ import re
 import requests
 from bs4 import BeautifulSoup
 
-URL = "https://www.ngxgroup.com/exchange/data/equities-price-list/"
+URL = "https://ngxgroup.com/exchange/data/equities-price-list/"
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceSourceValidation/1.0)",
     "Accept": "text/html,application/xhtml+xml",
@@ -42,15 +42,15 @@ def main():
         raise RuntimeError("The NGX price-list endpoint did not return HTML.")
 
     soup = BeautifulSoup(response.text, "html.parser")
-    page_text = re.sub(r"\\s+", " ", soup.get_text(" ", strip=True))
+    page_text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True))
     result["page_delay_notice_found"] = bool(
-        re.search(r"delayed\\s+at\\s+least\\s+30\\s+minutes|delayed\\s+by\\s+30\\s+minutes", page_text, re.I)
+        re.search(r"delayed\s+at\s+least\s+30\s+minutes|delayed\s+by\s+30\s+minutes", page_text, re.I)
     )
 
     table = None
     required = {"company", "previous closing price", "close", "change", "trades", "volume", "value", "trade date"}
     for candidate in soup.find_all("table"):
-        headers = [re.sub(r"\\s+", " ", th.get_text(" ", strip=True)).strip().lower()
+        headers = [re.sub(r"\s+", " ", th.get_text(" ", strip=True)).strip().lower()
                    for th in candidate.find_all("th")]
         joined = " ".join(headers)
         if "company" in joined and "trade date" in joined and "close" in joined:
@@ -66,7 +66,7 @@ def main():
     rows = table.find_all("tr")
     parsed = []
     for tr in rows:
-        cells = [re.sub(r"\\s+", " ", td.get_text(" ", strip=True)).strip()
+        cells = [re.sub(r"\s+", " ", td.get_text(" ", strip=True)).strip()
                  for td in tr.find_all(["td", "th"])]
         if len(cells) >= len(result["header_columns"]) and cells:
             parsed.append(cells)
