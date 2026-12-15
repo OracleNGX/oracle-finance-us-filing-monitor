@@ -1,0 +1,22 @@
+name: Oracle Finance Kobo NGX Free API Probe
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install probe dependency
+        run: pip install requests
+      - name: Validate free delayed NGX market endpoints
+        env:
+          KOBO_API_KEY: ${{ secrets.KOBO_API_KEY }}
+        run: python scripts/kobo_ngx_market_data_probe.py
