@@ -82,6 +82,8 @@ def main():
     reconciled_pct = 0
     checked_change = 0
     checked_pct = 0
+    pct_mismatch_samples = []
+    change_mismatch_samples = []
     invalid_ohlc = 0
 
     for index, row in enumerate(records):
@@ -126,13 +128,19 @@ def main():
         if close is not None and prev is not None:
             if row.get("Change") is not None:
                 checked_change += 1
-                if abs((close - prev) - nums["Change"]) <= 0.011:
+                difference = (close - prev) - nums["Change"]
+                if abs(difference) <= 0.011:
                     reconciled_change += 1
+                elif len(change_mismatch_samples) < 20:
+                    change_mismatch_samples.append({"symbol": symbol, "previous_close": prev, "close": close, "reported_change": nums["Change"], "calculated_change": round(close-prev, 6), "difference": round(difference, 6)})
             if row.get("PercChange") is not None and prev != 0:
                 checked_pct += 1
                 expected_pct = ((close - prev) / prev) * 100
-                if abs(expected_pct - nums["PercChange"]) <= 0.02:
+                difference_pct = expected_pct - nums["PercChange"]
+                if abs(difference_pct) <= 0.02:
                     reconciled_pct += 1
+                elif len(pct_mismatch_samples) < 20:
+                    pct_mismatch_samples.append({"symbol": symbol, "previous_close": prev, "close": close, "reported_percentage": nums["PercChange"], "calculated_percentage": round(expected_pct, 6), "difference_percentage_points": round(difference_pct, 6)})
 
         high, low = nums["HighPrice"], nums["LowPrice"]
         if high is not None and low is not None and high < low:
@@ -166,7 +174,8 @@ def main():
         "null_close_with_positive_trades": null_close_with_trades,
         "null_close_without_positive_trades": null_close_without_trades,
         "change_reconciliation": {"checked": checked_change, "matched": reconciled_change},
-        "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct},
+        "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct, "mismatched": checked_pct - reconciled_pct, "mismatch_samples": pct_mismatch_samples},
+        "change_reconciliation_mismatches": change_mismatch_samples,
         "ohlc_consistency_violations": invalid_ohlc,
         "exception_samples": exceptions,
         "technical_status": "PASS" if len(records) > 0 else "FAILED",
