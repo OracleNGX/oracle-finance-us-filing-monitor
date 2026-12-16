@@ -179,6 +179,8 @@ def main():
         "ohlc_consistency_violations": invalid_ohlc,
         "exception_samples": exceptions,
         "technical_status": "PASS" if len(records) > 0 else "FAILED",
+        "data_quality_status": "PASS" if (checked_pct == reconciled_pct and checked_change == reconciled_change and invalid_ohlc == 0 and not duplicate_symbols and not missing_by_field and not invalid_numeric) else "REVIEW_REQUIRED",
+        "percentage_integrity_status": "PASS" if checked_pct == reconciled_pct else "REVIEW_REQUIRED",
         "publication_rights_status": "NOT_ASSESSED",
         "publication_status": "DO_NOT_PUBLISH_PENDING_RIGHTS_AND_CLOSE_VALIDATION",
         "notes": [
@@ -186,6 +188,7 @@ def main():
             "Intraday observations must not be represented as final closing prices.",
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
+            "Technical retrieval PASS does not mean data-quality PASS; any reconciliation exception sets data_quality_status to REVIEW_REQUIRED.",
             "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them."
         ],
     }
