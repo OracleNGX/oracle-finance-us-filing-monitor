@@ -132,7 +132,7 @@ def main():
                 if abs(difference) <= 0.011:
                     reconciled_change += 1
                 elif len(change_mismatch_samples) < 20:
-                    change_mismatch_samples.append({"symbol": symbol, "previous_close": prev, "close": close, "reported_change": nums["Change"], "calculated_change": round(close-prev, 6), "difference": round(difference, 6)})
+                    change_mismatch_samples.append({"symbol": symbol, "trade_date": trade_date, "previous_close": prev, "opening_price": nums["OpeningPrice"], "high": nums["HighPrice"], "low": nums["LowPrice"], "close": close, "reported_change": nums["Change"], "calculated_change": round(close-prev, 6), "reported_percentage": nums["PercChange"], "trades": trades, "volume": nums["Volume"], "value": nums["Value"], "market": row.get("Market"), "sector": row.get("Sector"), "difference": round(difference, 6)})
             if row.get("PercChange") is not None and prev != 0:
                 checked_pct += 1
                 expected_pct = ((close - prev) / prev) * 100
@@ -140,7 +140,7 @@ def main():
                 if abs(difference_pct) <= 0.02:
                     reconciled_pct += 1
                 elif len(pct_mismatch_samples) < 20:
-                    pct_mismatch_samples.append({"symbol": symbol, "previous_close": prev, "close": close, "reported_percentage": nums["PercChange"], "calculated_percentage": round(expected_pct, 6), "difference_percentage_points": round(difference_pct, 6)})
+                    pct_mismatch_samples.append({"symbol": symbol, "trade_date": trade_date, "previous_close": prev, "opening_price": nums["OpeningPrice"], "high": nums["HighPrice"], "low": nums["LowPrice"], "close": close, "reported_change": nums["Change"], "reported_percentage": nums["PercChange"], "calculated_percentage": round(expected_pct, 6), "trades": trades, "volume": nums["Volume"], "value": nums["Value"], "market": row.get("Market"), "sector": row.get("Sector"), "close_equals_previous_close": close == prev, "difference_percentage_points": round(difference_pct, 6)})
 
         high, low = nums["HighPrice"], nums["LowPrice"]
         if high is not None and low is not None and high < low:
@@ -174,7 +174,7 @@ def main():
         "null_close_with_positive_trades": null_close_with_trades,
         "null_close_without_positive_trades": null_close_without_trades,
         "change_reconciliation": {"checked": checked_change, "matched": reconciled_change},
-        "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct, "mismatched": checked_pct - reconciled_pct, "mismatch_samples": pct_mismatch_samples},
+        "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct, "mismatched": checked_pct - reconciled_pct, "tolerance_percentage_points": 0.02, "mismatch_samples": pct_mismatch_samples},
         "change_reconciliation_mismatches": change_mismatch_samples,
         "ohlc_consistency_violations": invalid_ohlc,
         "exception_samples": exceptions,
@@ -185,7 +185,8 @@ def main():
             "Null closing prices are not treated as zero or replaced with previous close.",
             "Intraday observations must not be represented as final closing prices.",
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
-            "NGX market-data redistribution terms have not been assessed."
+            "NGX market-data redistribution terms have not been assessed.",
+            "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them."
         ],
     }
     print(json.dumps(result, indent=2, default=str))
