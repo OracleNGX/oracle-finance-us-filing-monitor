@@ -1,33 +1,36 @@
 #!/usr/bin/env python3
-"""Read-only diagnostic for NGX's publicly referenced equities data endpoint.
+"""Read-only quality audit of the NGX public equities statistics endpoint.
 
-The endpoint URL is taken from the official NGX price-list page's own
-JavaScript. This probe only tests the public GET response and reports schema
-metadata; it does not publish, persist, or redistribute market data.
+The endpoint is referenced by the official NGX equities price-list page's
+JavaScript. This script fetches one 300-row page, audits the returned records,
+and prints aggregate diagnostics only. It does not publish or redistribute data.
 """
+from collections import Counter
 from datetime import datetime, timezone
 import json
-import re
+import math
 import requests
 
 PAGE_URL = "https://ngxgroup.com/exchange/data/equities-price-list/"
 DATA_URL = "https://doclib.ngxgroup.com/REST/api/statistics/equities/"
 PARAMS = {"market": "", "sector": "", "orderby": "", "pageSize": 300, "pageNo": 0}
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceSourceValidation/1.2)",
+    "User-Agent": "Mozilla/5.0 (compatible; OracleFinanceNGXQualityAudit/1.0)",
     "Accept": "application/json, text/plain, */*",
     "Referer": PAGE_URL,
 }
 TIMEOUT = (15, 45)
+REQUIRED = ["Symbol", "TradeDate", "PrevClosingPrice", "ClosePrice",
+            "Change", "PercChange", "Trades", "Volume", "Value"]
+NUMERIC = ["PrevClosingPrice", "OpeningPrice", "HighPrice", "LowPrice",
+           "ClosePrice", "Change", "PercChange", "Trades", "Volume", "Value"]
 
 
 def find_records(payload):
     if isinstance(payload, list):
-        return payload
+        if not payload or isinstance(payload[0], dict):
+            return payload
     if isinstance(payload, dict):
-        for key, value in payload.items():
-            if isinstance(value, list) and value and isinstance(value[0], dict):
-                return value
         for value in payload.values():
             found = find_records(value)
             if found is not None:
@@ -35,54 +38,147 @@ def find_records(payload):
     return None
 
 
-def main():
-    result = {
-        "source_page": PAGE_URL,
-        "data_endpoint": DATA_URL,
-        "retrieved_at_utc": datetime.now(timezone.utc).isoformat(),
-        "http_status": None,
-        "content_type": None,
-        "response_type": None,
-        "top_level_keys": [],
-        "record_count": 0,
-        "sample_record_keys": [],
-        "sample_record": None,
-        "pagination_metadata": {},
-        "technical_status": "FAILED",
-        "publication_rights_status": "NOT_ASSESSED",
-        "notes": [],
-    }
-    response = requests.get(DATA_URL, params=PARAMS, headers=HEADERS, timeout=TIMEOUT)
-    result["http_status"] = response.status_code
-    result["content_type"] = response.headers.get("Content-Type", "")
-    response.raise_for_status()
-    try:
-        payload = response.json()
-    except ValueError:
-        result["response_type"] = "non_json"
-        result["notes"].append("Endpoint returned a non-JSON response; body not reproduced.")
-        print(json.dumps(result, indent=2))
-        return
+def parse_date(value):
+    if value is None:
+        return None
+    raw = str(value).strip()
+    for fmt in ("%Y-%m-%dT%H:%M:%S", "%Y-%m-%d", "%d %b %y"):
+        try:
+            return datetime.strptime(raw[:19] if "T" in fmt else raw, fmt).date().isoformat()
+        except ValueError:
+            pass
+    return None
 
-    result["response_type"] = type(payload).__name__
-    if isinstance(payload, dict):
-        result["top_level_keys"] = list(payload.keys())[:40]
-        for key, value in payload.items():
-            if not isinstance(value, (dict, list)):
-                result["pagination_metadata"][key] = value
+
+def number(value):
+    if value is None or value == "":
+        return None
+    try:
+        result = float(value)
+        return result if math.isfinite(result) else None
+    except (TypeError, ValueError):
+        return None
+
+
+def main():
+    response = requests.get(DATA_URL, params=PARAMS, headers=HEADERS, timeout=TIMEOUT)
+    response.raise_for_status()
+    payload = response.json()
     records = find_records(payload)
     if records is None:
-        result["notes"].append("No list of record objects was identifiable in the JSON response.")
-    else:
-        result["record_count"] = len(records)
-        if records:
-            result["sample_record_keys"] = list(records[0].keys())[:80]
-            # Limit sample to one record and avoid excessive output.
-            result["sample_record"] = {
-                key: value for key, value in list(records[0].items())[:30]
-            }
-        result["technical_status"] = "PASS" if records else "INCOMPLETE"
+        raise RuntimeError("No record array found in NGX endpoint response")
 
+    symbols = []
+    dates = []
+    missing_by_field = Counter()
+    invalid_numeric = Counter()
+    exceptions = []
+    duplicate_symbols = []
+    date_counter = Counter()
+    valid_close_count = 0
+    null_close_with_trades = 0
+    null_close_without_trades = 0
+    reconciled_change = 0
+    reconciled_pct = 0
+    checked_change = 0
+    checked_pct = 0
+    invalid_ohlc = 0
+
+    for index, row in enumerate(records):
+        symbol = str(row.get("Symbol") or "").strip().upper()
+        if symbol:
+            symbols.append(symbol)
+        trade_date = parse_date(row.get("TradeDate"))
+        if trade_date:
+            dates.append(trade_date)
+            date_counter[trade_date] += 1
+        else:
+            missing_by_field["TradeDate_invalid_or_missing"] += 1
+            if len(exceptions) < 20:
+                exceptions.append({"row": index, "symbol": symbol or None,
+                                   "issue": "invalid_or_missing_trade_date",
+                                   "raw_trade_date": row.get("TradeDate")})
+
+        for field in REQUIRED:
+            if row.get(field) is None or row.get(field) == "":
+                missing_by_field[field] += 1
+
+        nums = {field: number(row.get(field)) for field in NUMERIC}
+        for field in NUMERIC:
+            raw = row.get(field)
+            if raw not in (None, "") and nums[field] is None:
+                invalid_numeric[field] += 1
+
+        close = nums["ClosePrice"]
+        prev = nums["PrevClosingPrice"]
+        trades = nums["Trades"]
+        if close is not None:
+            valid_close_count += 1
+        elif trades is not None and trades > 0:
+            null_close_with_trades += 1
+            if len(exceptions) < 20:
+                exceptions.append({"row": index, "symbol": symbol or None,
+                                   "issue": "null_close_despite_positive_trade_count",
+                                   "trades": trades, "volume": nums["Volume"]})
+        else:
+            null_close_without_trades += 1
+
+        if close is not None and prev is not None:
+            if row.get("Change") is not None:
+                checked_change += 1
+                if abs((close - prev) - nums["Change"]) <= 0.011:
+                    reconciled_change += 1
+            if row.get("PercChange") is not None and prev != 0:
+                checked_pct += 1
+                expected_pct = ((close - prev) / prev) * 100
+                if abs(expected_pct - nums["PercChange"]) <= 0.02:
+                    reconciled_pct += 1
+
+        high, low = nums["HighPrice"], nums["LowPrice"]
+        if high is not None and low is not None and high < low:
+            invalid_ohlc += 1
+            if len(exceptions) < 20:
+                exceptions.append({"row": index, "symbol": symbol or None,
+                                   "issue": "high_below_low", "high": high, "low": low})
+        if close is not None and high is not None and close > high + 0.011:
+            invalid_ohlc += 1
+        if close is not None and low is not None and close < low - 0.011:
+            invalid_ohlc += 1
+
+    counts = Counter(symbols)
+    duplicate_symbols = sorted([s for s, count in counts.items() if count > 1])
+    result = {
+        "source_page": PAGE_URL,
+        "endpoint": DATA_URL,
+        "retrieved_at_utc": datetime.now(timezone.utc).isoformat(),
+        "http_status": response.status_code,
+        "content_type": response.headers.get("Content-Type", ""),
+        "requested_page_size": PARAMS["pageSize"],
+        "record_count": len(records),
+        "unique_nonblank_symbols": len(counts),
+        "blank_symbol_rows": len(records) - len(symbols),
+        "duplicate_symbols": duplicate_symbols[:30],
+        "trade_date_counts": dict(sorted(date_counter.items())),
+        "distinct_trade_dates": len(date_counter),
+        "missing_or_invalid_by_field": dict(missing_by_field),
+        "invalid_numeric_by_field": dict(invalid_numeric),
+        "valid_close_records": valid_close_count,
+        "null_close_with_positive_trades": null_close_with_trades,
+        "null_close_without_positive_trades": null_close_without_trades,
+        "change_reconciliation": {"checked": checked_change, "matched": reconciled_change},
+        "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct},
+        "ohlc_consistency_violations": invalid_ohlc,
+        "exception_samples": exceptions,
+        "technical_status": "PASS" if len(records) > 0 else "FAILED",
+        "publication_rights_status": "NOT_ASSESSED",
+        "publication_status": "DO_NOT_PUBLISH_PENDING_RIGHTS_AND_CLOSE_VALIDATION",
+        "notes": [
+            "Null closing prices are not treated as zero or replaced with previous close.",
+            "Intraday observations must not be represented as final closing prices.",
+            "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
+            "NGX market-data redistribution terms have not been assessed."
+        ],
+    }
     print(json.dumps(result, indent=2, default=str))
 
 
