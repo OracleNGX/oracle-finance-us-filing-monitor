@@ -73,3 +73,10 @@ This register is an initial desk assessment, not a legal opinion, a completed ve
 4. Test LSEG/LSE delayed files and index data access/terms.
 5. Implement source adapters only after each route passes technical and usage qualification.
 6. Run a shadow EOD report, compare figures with provider pages, and publish only after QA sign-off.
+
+### NGX endpoint discovery — technical finding (15 December 2026)
+The official NGX equities price-list page's JavaScript references the following JSON endpoint:
+`https://doclib.ngxgroup.com/REST/api/statistics/equities/`
+The request observed in the page source uses `market`, `sector`, `orderby`, `pageSize` and `pageNo` parameters. A manual diagnostic run returned HTTP 200 and 147 equity records with fields including Symbol, PrevClosingPrice, OpeningPrice, HighPrice, LowPrice, ClosePrice, Change, PercChange, Trades, Volume, Value, Market, Sector and TradeDate.
+
+This establishes technical accessibility at the time tested, not a documented public API commitment, guaranteed completeness, service-level agreement, or permission for systematic extraction or redistribution. The endpoint must remain a test source until NGX terms and the Market Data Agreement are reviewed. A mid-session sample contained a null ClosePrice despite positive Trades and Volume; therefore intraday snapshots cannot be used as final closing data. The quality-audit script checks nulls, duplicates, trade dates, numeric validity, OHLC consistency and arithmetic reconciliation. No Telegram publication is enabled.
