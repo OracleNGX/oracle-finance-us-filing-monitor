@@ -7,6 +7,7 @@ and prints aggregate diagnostics only. It does not publish or redistribute data.
 """
 from collections import Counter
 from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 import json
 import math
 import requests
@@ -155,10 +156,22 @@ def main():
 
     counts = Counter(symbols)
     duplicate_symbols = sorted([s for s, count in counts.items() if count > 1])
+    local_now = datetime.now(ZoneInfo("Africa/Lagos"))
+    local_time = local_now.time()
+    if local_time < datetime.strptime("14:30", "%H:%M").time():
+        session_phase = "INTRADAY"
+    elif local_time < datetime.strptime("16:00", "%H:%M").time():
+        session_phase = "POST_SESSION_PRE_FINAL_CAPTURE"
+    else:
+        session_phase = "POST_CLOSE_CANDIDATE_REQUIRES_OFFICIAL_RECONCILIATION"
+
     result = {
         "source_page": PAGE_URL,
         "endpoint": DATA_URL,
         "retrieved_at_utc": datetime.now(timezone.utc).isoformat(),
+        "retrieved_at_lagos": local_now.isoformat(),
+        "session_phase": session_phase,
+        "is_confirmed_eod_dataset": False,
         "http_status": response.status_code,
         "content_type": response.headers.get("Content-Type", ""),
         "requested_page_size": PARAMS["pageSize"],
@@ -185,7 +198,8 @@ def main():
         "publication_status": "DO_NOT_PUBLISH_PENDING_RIGHTS_AND_CLOSE_VALIDATION",
         "notes": [
             "Null closing prices are not treated as zero or replaced with previous close.",
-            "Intraday observations must not be represented as final closing prices.",
+            "Intraday and post-session pre-final-capture observations must not be represented as final closing prices.",
+            "A post-close candidate is not an approved EOD dataset until it is reconciled against the NGX Daily Official List for the same trade date.",
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
             "Technical retrieval PASS does not mean data-quality PASS; any reconciliation exception sets data_quality_status to REVIEW_REQUIRED.",
