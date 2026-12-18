@@ -3,7 +3,127 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Fri, 18 Dec 2026 10:28:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 11:07:22 +0000</lastBuildDate>
+<item>
+<title>[US] MFG | 6-K | 6-K - MIZUHO FINANCIAL GROUP INC (0001335730) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1335730/000119312526502000/0001193125-26-502000-index.htm</link>
+<description>Issuer: MIZUHO FINANCIAL GROUP INC. Listing: MFG / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:03:36 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BVC | 6-K | 6-K - BitVentures Ltd (0001785680) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1785680/000143774926040230/0001437749-26-040230-index.htm</link>
+<description>Issuer: BitVentures Ltd. Listing: BVC / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:03:31 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SMHI | 8-K | 8-K - SEACOR Marine Holdings Inc. (0001690334) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1690334/000119312526501998/0001193125-26-501998-index.htm</link>
+<description>Issuer: SEACOR Marine Holdings Inc.. Listing: SMHI / NYSE. Filing type: SEC Form 8-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:02:15 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] HERE | 6-K | 6-K - Here Group Ltd (0001932770) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1932770/000121390026130652/0001213900-26-130652-index.htm</link>
+<description>Issuer: Here Group Ltd. Listing: HERE / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:02:08 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] JG | 5 | 4 - Aurora Mobile Ltd (0001737339) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1737339/000110465926138765/0001104659-26-138765-index.htm</link>
+<description>Issuer: Aurora Mobile Ltd. Listing: JG / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Fri, 18 Dec 2026 11:02:05 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CNEY | 20-F/A | 20-F/A - CN ENERGY GROUP. INC. (0001780785) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1780785/000147793226007608/0001477932-26-007608-index.htm</link>
+<description>Issuer: CN ENERGY GROUP. INC.. Listing: CNEY / NASDAQ. Filing type: SEC Form 20-F/A.</description>
+<pubDate>Fri, 18 Dec 2026 11:02:03 +0000</pubDate>
+<category>US</category>
+<classification>Financial results</classification>
+<priority>P2</priority>
+<priorityLabel>Significant</priorityLabel>
+</item>
+<item>
+<title>[US] NAMI | 6-K | 6-K - Jinxin Technology Holding Co (0001967631) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1967631/000121390026130651/0001213900-26-130651-index.htm</link>
+<description>Issuer: Jinxin Technology Holding Co. Listing: NAMI / NASDAQ. Filing type: SEC Form 6-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:01:50 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] FJET | 8-K | 8-K - Starfighters Space, Inc. (0001947016) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1947016/000106299326006609/0001062993-26-006609-index.htm</link>
+<description>Issuer: Starfighters Space, Inc.. Listing: FJET / NYSE. Filing type: SEC Form 8-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:01:32 +0000</pubDate>
+<category>US</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[US] LARK | 4 | 4 - LANDMARK BANCORP INC (0001141688) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1141688/000149315226057281/0001493152-26-057281-index.htm</link>
+<description>Issuer: LANDMARK BANCORP INC. Listing: LARK / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Fri, 18 Dec 2026 11:01:31 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] AVR | 4 | 4 - Anteris Technologies Global Corp. (0002011514) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2011514/000114036126048690/0001140361-26-048690-index.htm</link>
+<description>Issuer: Anteris Technologies Global Corp.. Listing: AVR / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Fri, 18 Dec 2026 11:01:13 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BUR | 5 | 4 - Burford Capital Ltd (0001714174) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1714174/000171417426000123/0001714174-26-000123-index.htm</link>
+<description>Issuer: Burford Capital Ltd. Listing: BUR / NYSE. Filing type: SEC Form 5.</description>
+<pubDate>Fri, 18 Dec 2026 11:00:43 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CMCL | 6-K | 6-K - Caledonia Mining Corp Plc (0000766011) (Filer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/766011/000168316826009627/0001683168-26-009627-index.htm</link>
+<description>Issuer: Caledonia Mining Corp Plc. Listing: CMCL / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Fri, 18 Dec 2026 11:00:07 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
 <item>
 <title>[US] NMM | 4 | 4 - Navios Maritime Partners L.P. (0001415921) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1415921/000119312526501828/0001193125-26-501828-index.htm</link>
@@ -145,7 +265,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | SCHEDULE 13D/A - MediaAlpha, Inc. (0001818383) (Subject)</title>
+<title>[US] MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | MAX | 13D/A | SCHEDULE 13D/A - MediaAlpha, Inc. (0001818383) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1818383/000181838326000297/0001818383-26-000297-index.htm</link>
 <description>Issuer: MediaAlpha, Inc.. Listing: MAX / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 18 Dec 2026 01:21:04 +0000</pubDate>
@@ -385,7 +505,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | 4/A - BrasilAgro - Brazilian Agricultural Real Estate Co (0001499849) (Issuer)</title>
+<title>[US] LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | LND | 4/A | 4/A - BrasilAgro - Brazilian Agricultural Real Estate Co (0001499849) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1499849/000211976426000063/0002119764-26-000063-index.htm</link>
 <description>Issuer: BrasilAgro - Brazilian Agricultural Real Estate Co. Listing: LND / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 17 Dec 2026 23:47:20 +0000</pubDate>
@@ -435,7 +555,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | SCHEDULE 13G/A - ABEONA THERAPEUTICS INC. (0000318306) (Subject)</title>
+<title>[US] ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | ABEO | 13G/A | SCHEDULE 13G/A - ABEONA THERAPEUTICS INC. (0000318306) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/318306/000207367926000184/0002073679-26-000184-index.htm</link>
 <description>Issuer: ABEONA THERAPEUTICS INC.. Listing: ABEO / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Thu, 17 Dec 2026 23:40:11 +0000</pubDate>
@@ -1175,7 +1295,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | 3/A - Columbia Financial, Inc./MD/ (0002115119) (Issuer)</title>
+<title>[US] CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | CLBK | 3/A | 3/A - Columbia Financial, Inc./MD/ (0002115119) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2115119/000158619526000005/0001586195-26-000005-index.htm</link>
 <description>Issuer: Columbia Financial, Inc./MD/. Listing: CLBK / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Thu, 17 Dec 2026 21:24:28 +0000</pubDate>
@@ -1415,7 +1535,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | SCHEDULE 13D/A - INCOME OPPORTUNITY REALTY INVESTORS INC /TX/ (0000949961) (Subject)</title>
+<title>[US] IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | IOR | 13D/A | SCHEDULE 13D/A - INCOME OPPORTUNITY REALTY INVESTORS INC /TX/ (0000949961) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/949961/000127334826000015/0001273348-26-000015-index.htm</link>
 <description>Issuer: INCOME OPPORTUNITY REALTY INVESTORS INC /TX/. Listing: IOR / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 19:33:02 +0000</pubDate>
@@ -1475,7 +1595,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | 4/A - WESTERN ALLIANCE BANCORPORATION (0001212545) (Issuer)</title>
+<title>[US] WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | WAL-PA | 4/A | 4/A - WESTERN ALLIANCE BANCORPORATION (0001212545) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1212545/000162828026080022/0001628280-26-080022-index.htm</link>
 <description>Issuer: WESTERN ALLIANCE BANCORPORATION. Listing: WAL-PA / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 17 Dec 2026 18:54:38 +0000</pubDate>
@@ -1625,7 +1745,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | S-1/A - Our Bond, Inc. (0001756064) (Filer)</title>
+<title>[US] OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | OBAI | S-1/A | S-1/A - Our Bond, Inc. (0001756064) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1756064/000149315226057180/0001493152-26-057180-index.htm</link>
 <description>Issuer: Our Bond, Inc.. Listing: OBAI / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Thu, 17 Dec 2026 17:37:34 +0000</pubDate>
@@ -1745,7 +1865,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
+<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1824403/000114036126048461/0001140361-26-048461-index.htm</link>
 <description>Issuer: Reservoir Media, Inc.. Listing: RSVR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 15:38:43 +0000</pubDate>
@@ -1795,7 +1915,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
+<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1824403/000114036126048443/0001140361-26-048443-index.htm</link>
 <description>Issuer: Reservoir Media, Inc.. Listing: RSVR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 15:02:55 +0000</pubDate>
@@ -1805,7 +1925,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | 8-K/A - BioRestorative Therapies, Inc. (0001505497) (Filer)</title>
+<title>[US] BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | BRTX | 8-K/A | 8-K/A - BioRestorative Therapies, Inc. (0001505497) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1505497/000121390026130310/0001213900-26-130310-index.htm</link>
 <description>Issuer: BioRestorative Therapies, Inc.. Listing: BRTX / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 17 Dec 2026 14:25:13 +0000</pubDate>
@@ -1905,7 +2025,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
+<title>[US] RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | RSVR | 13D/A | SCHEDULE 13D/A - Reservoir Media, Inc. (0001824403) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1824403/000114036126048436/0001140361-26-048436-index.htm</link>
 <description>Issuer: Reservoir Media, Inc.. Listing: RSVR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 14:16:01 +0000</pubDate>
@@ -2265,7 +2385,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | SCHEDULE 13G/A - Vista Energy, S.A.B. de C.V. (0001762506) (Subject)</title>
+<title>[US] VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | VIST | 13G/A | SCHEDULE 13G/A - Vista Energy, S.A.B. de C.V. (0001762506) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1762506/000117184326008126/0001171843-26-008126-index.htm</link>
 <description>Issuer: Vista Energy, S.A.B. de C.V.. Listing: VIST / NYSE. Filing type: SEC Form 13G/A.</description>
 <pubDate>Thu, 17 Dec 2026 12:23:36 +0000</pubDate>
@@ -2605,7 +2725,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SCHEDULE 13D/A - SIEBERT FINANCIAL CORP (0000065596) (Subject)</title>
+<title>[US] SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SIEB | 13D/A | SCHEDULE 13D/A - SIEBERT FINANCIAL CORP (0000065596) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/65596/000121390026130241/0001213900-26-130241-index.htm</link>
 <description>Issuer: SIEBERT FINANCIAL CORP. Listing: SIEB / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 11:04:08 +0000</pubDate>
@@ -2705,7 +2825,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | 8-K/A - HUBSPOT INC (0001404655) (Filer)</title>
+<title>[US] HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | HUBS | 8-K/A | 8-K/A - HUBSPOT INC (0001404655) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm</link>
 <description>Issuer: HUBSPOT INC. Listing: HUBS / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 17 Dec 2026 11:00:24 +0000</pubDate>
@@ -2755,7 +2875,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | SCHEDULE 13D/A - IMMERSION CORP (0001058811) (Subject)</title>
+<title>[US] IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | IMMR | 13D/A | SCHEDULE 13D/A - IMMERSION CORP (0001058811) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1058811/000119312526500196/0001193125-26-500196-index.htm</link>
 <description>Issuer: IMMERSION CORP. Listing: IMMR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 02:49:29 +0000</pubDate>
@@ -2815,7 +2935,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | SCHEDULE 13D/A - LOBO TECHNOLOGIES LTD. (0001932072) (Subject)</title>
+<title>[US] LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | LOBO | 13D/A | SCHEDULE 13D/A - LOBO TECHNOLOGIES LTD. (0001932072) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1932072/000149315226057101/0001493152-26-057101-index.htm</link>
 <description>Issuer: LOBO TECHNOLOGIES LTD.. Listing: LOBO / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 02:38:27 +0000</pubDate>
@@ -2915,7 +3035,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | 3/A - LOBO TECHNOLOGIES LTD. (0001932072) (Issuer)</title>
+<title>[US] LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | LOBO | 3/A | 3/A - LOBO TECHNOLOGIES LTD. (0001932072) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1932072/000149315226057099/0001493152-26-057099-index.htm</link>
 <description>Issuer: LOBO TECHNOLOGIES LTD.. Listing: LOBO / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Thu, 17 Dec 2026 02:34:49 +0000</pubDate>
@@ -2925,7 +3045,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | SCHEDULE 13D/A - NEW GERMANY FUND INC (0000858706) (Subject)</title>
+<title>[US] GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | GF | 13D/A | SCHEDULE 13D/A - NEW GERMANY FUND INC (0000858706) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/858706/000106299326006584/0001062993-26-006584-index.htm</link>
 <description>Issuer: NEW GERMANY FUND INC. Listing: GF / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 17 Dec 2026 02:19:18 +0000</pubDate>
@@ -3535,7 +3655,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SCHEDULE 13D/A - SpyGlass Pharma, Inc. (0001778922) (Subject)</title>
+<title>[US] SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SGP | 13D/A | SCHEDULE 13D/A - SpyGlass Pharma, Inc. (0001778922) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1778922/000107261326000972/0001072613-26-000972-index.htm</link>
 <description>Issuer: SpyGlass Pharma, Inc.. Listing: SGP / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 16 Dec 2026 23:52:54 +0000</pubDate>
@@ -3925,7 +4045,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | 4/A - Precipio, Inc. (0001043961) (Issuer)</title>
+<title>[US] PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | PRPO | 4/A | 4/A - Precipio, Inc. (0001043961) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1043961/000110465926137954/0001104659-26-137954-index.htm</link>
 <description>Issuer: Precipio, Inc.. Listing: PRPO / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 16 Dec 2026 22:54:22 +0000</pubDate>
@@ -4105,7 +4225,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | 8-K/A - MDU RESOURCES GROUP INC (0000067716) (Filer)</title>
+<title>[US] MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | MDU | 8-K/A | 8-K/A - MDU RESOURCES GROUP INC (0000067716) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/67716/000006771626000097/0000067716-26-000097-index.htm</link>
 <description>Issuer: MDU RESOURCES GROUP INC. Listing: MDU / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Wed, 16 Dec 2026 22:17:03 +0000</pubDate>
@@ -4125,7 +4245,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | S-4/A - ENDRA Life Sciences Inc. (0001681682) (Filer)</title>
+<title>[US] NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | NDRA | 4/A | S-4/A - ENDRA Life Sciences Inc. (0001681682) (Filer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1681682/000119312526499567/0001193125-26-499567-index.htm</link>
 <description>Issuer: ENDRA Life Sciences Inc.. Listing: NDRA / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 16 Dec 2026 22:16:06 +0000</pubDate>
@@ -4335,7 +4455,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | SCHEDULE 13D/A - MBX Biosciences, Inc. (0001776111) (Subject)</title>
+<title>[US] MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | MBX | 13D/A | SCHEDULE 13D/A - MBX Biosciences, Inc. (0001776111) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1776111/000123191926001732/0001231919-26-001732-index.htm</link>
 <description>Issuer: MBX Biosciences, Inc.. Listing: MBX / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 16 Dec 2026 21:43:17 +0000</pubDate>
@@ -4735,7 +4855,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | SCHEDULE 13D/A - REPUBLIC BANCORP INC /KY/ (0000921557) (Subject)</title>
+<title>[US] RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | SCHEDULE 13D/A - REPUBLIC BANCORP INC /KY/ (0000921557) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/921557/000110465926137798/0001104659-26-137798-index.htm</link>
 <description>Issuer: REPUBLIC BANCORP INC /KY/. Listing: RBCAA / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 16 Dec 2026 18:28:34 +0000</pubDate>
@@ -4785,7 +4905,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | SCHEDULE 13D/A - REPUBLIC BANCORP INC /KY/ (0000921557) (Subject)</title>
+<title>[US] RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | RBCAA | 13D/A | SCHEDULE 13D/A - REPUBLIC BANCORP INC /KY/ (0000921557) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/921557/000110465926137776/0001104659-26-137776-index.htm</link>
 <description>Issuer: REPUBLIC BANCORP INC /KY/. Listing: RBCAA / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 16 Dec 2026 17:51:02 +0000</pubDate>
@@ -4875,132 +4995,12 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | SCHEDULE 13G/A - Cardiol Therapeutics Inc. (0001702123) (Subject)</title>
+<title>[US] CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | CRDL | 13G/A | SCHEDULE 13G/A - Cardiol Therapeutics Inc. (0001702123) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1702123/000187971326000004/0001879713-26-000004-index.htm</link>
 <description>Issuer: Cardiol Therapeutics Inc.. Listing: CRDL / NASDAQ. Filing type: SEC Form 13G/A.</description>
 <pubDate>Wed, 16 Dec 2026 16:44:55 +0000</pubDate>
 <category>US</category>
 <classification>Ownership &amp; control disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] CHD | 5 | 4 - CHURCH &amp; DWIGHT CO INC /DE/ (0000313927) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/313927/000031392726000377/0000313927-26-000377-index.htm</link>
-<description>Issuer: CHURCH &amp; DWIGHT CO INC /DE/. Listing: CHD / NYSE. Filing type: SEC Form 5.</description>
-<pubDate>Wed, 16 Dec 2026 16:44:29 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] DRTSW | 4 | 4 - Alpha Tau Medical Ltd. (0001871321) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1871321/000121390026129999/0001213900-26-129999-index.htm</link>
-<description>Issuer: Alpha Tau Medical Ltd.. Listing: DRTSW / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 16:36:32 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] VEL | 5 | 4 - Velocity Financial, Inc. (0001692376) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1692376/000121465926015498/0001214659-26-015498-index.htm</link>
-<description>Issuer: Velocity Financial, Inc.. Listing: VEL / NYSE. Filing type: SEC Form 5.</description>
-<pubDate>Wed, 16 Dec 2026 16:35:02 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SHIP | 4 | 144 - Seanergy Maritime Holdings Corp. (0001448397) (Subject)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1448397/000194984626000735/0001949846-26-000735-index.htm</link>
-<description>Issuer: Seanergy Maritime Holdings Corp.. Listing: SHIP / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 16:02:05 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] MYE | 4 | 4 - MYERS INDUSTRIES INC (0000069488) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/69488/000119312526498888/0001193125-26-498888-index.htm</link>
-<description>Issuer: MYERS INDUSTRIES INC. Listing: MYE / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 16:01:18 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] MT | 6-K | 6-K - ArcelorMittal (0001243429) (Filer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1243429/000124342926000127/0001243429-26-000127-index.htm</link>
-<description>Issuer: ArcelorMittal. Listing: MT / NYSE. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 16 Dec 2026 15:55:42 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] PPG | 4 | 4 - PPG INDUSTRIES INC (0000079879) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/79879/000007987926000369/0000079879-26-000369-index.htm</link>
-<description>Issuer: PPG INDUSTRIES INC. Listing: PPG / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 15:51:14 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TRMB | 5 | 144 - TRIMBLE INC. (0000864749) (Subject)</title>
-<link>https://www.sec.gov/Archives/edgar/data/864749/000195917326008857/0001959173-26-008857-index.htm</link>
-<description>Issuer: TRIMBLE INC.. Listing: TRMB / NASDAQ. Filing type: SEC Form 5.</description>
-<pubDate>Wed, 16 Dec 2026 15:23:01 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TEO | 6-K | 6-K - TELECOM ARGENTINA SA (0000932470) (Filer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/932470/000110465926137710/0001104659-26-137710-index.htm</link>
-<description>Issuer: TELECOM ARGENTINA SA. Listing: TEO / NYSE. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 16 Dec 2026 15:19:25 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TARS | 4 | 144 - Tarsus Pharmaceuticals, Inc. (0001819790) (Subject)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1819790/000195917326008856/0001959173-26-008856-index.htm</link>
-<description>Issuer: Tarsus Pharmaceuticals, Inc.. Listing: TARS / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 15:15:12 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] AFL | 4 | 4 - AFLAC INC (0000004977) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/4977/000110465926137670/0001104659-26-137670-index.htm</link>
-<description>Issuer: AFLAC INC. Listing: AFL / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 14:30:27 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] EFC-PD | 4 | 4 - Ellington Financial Inc. (0001411342) (Issuer)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1411342/000162828026079488/0001628280-26-079488-index.htm</link>
-<description>Issuer: Ellington Financial Inc.. Listing: EFC-PD / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 16 Dec 2026 14:26:07 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
 <priority>P3</priority>
 <priorityLabel>Monitoring</priorityLabel>
 </item>
