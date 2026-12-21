@@ -1,5 +1,14 @@
 name: Oracle Finance Global filings aggregator
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'docs/oracle-us-filings.xml'
+      - 'docs/oracle-china-filings.xml'
+      - 'docs/oracle-ngx-filings.xml'
+      - 'global_feed_aggregator.py'
+      - 'telegram_alerts.py'
+      - '.github/workflows/global-feed.yml'
   workflow_dispatch:
   schedule:
     - cron: "*/15 * * * 1-5"
