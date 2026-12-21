@@ -86,6 +86,11 @@ def main():
     pct_mismatch_samples = []
     change_mismatch_samples = []
     invalid_ohlc = 0
+    traded_rows_missing_volume = 0
+    traded_rows_missing_value = 0
+    moved_rows_missing_change = 0
+    moved_rows_missing_percentage = 0
+    ambiguous_breadth_rows = 0
 
     for index, row in enumerate(records):
         symbol = str(row.get("Symbol") or "").strip().upper()
@@ -102,9 +107,14 @@ def main():
                                    "issue": "invalid_or_missing_trade_date",
                                    "raw_trade_date": row.get("TradeDate")})
 
-        for field in REQUIRED:
-            if row.get(field) is None or row.get(field) == "":
-                missing_by_field[field] += 1
+        # Treat optional activity fields according to trading semantics below.
+        # A blank Change/PercChange on an unchanged or non-traded security is not
+        # automatically a missing-data defect; blank Volume/Value is expected
+        # when Trades is zero.
+        if not symbol:
+            missing_by_field["Symbol"] += 1
+        if not trade_date:
+            missing_by_field["TradeDate"] += 1
 
         nums = {field: number(row.get(field)) for field in NUMERIC}
         for field in NUMERIC:
@@ -126,7 +136,27 @@ def main():
         else:
             null_close_without_trades += 1
 
+        if trades is not None and trades > 0:
+            if nums["Volume"] is None:
+                traded_rows_missing_volume += 1
+            if nums["Value"] is None:
+                traded_rows_missing_value += 1
+
+        price_moved = close is not None and prev is not None and abs(close - prev) > 0.0000001
+        if price_moved and row.get("Change") in (None, ""):
+            moved_rows_missing_change += 1
+        if price_moved and row.get("PercChange") in (None, ""):
+            moved_rows_missing_percentage += 1
+
         if close is not None and prev is not None:
+            # A source-reported percentage can diverge from the percentage
+            # calculated from displayed rounded prices. Preserve both values;
+            # flag the row for review rather than silently rewriting either.
+            # Such rows are excluded from any derived breadth calculation.
+            if (row.get("PercChange") not in (None, "") and
+                    abs(((close - prev) / prev) * 100 - nums["PercChange"]) > 0.02
+                    if prev != 0 else False):
+                ambiguous_breadth_rows += 1
             if row.get("Change") is not None:
                 checked_change += 1
                 difference = (close - prev) - nums["Change"]
@@ -188,12 +218,25 @@ def main():
         "null_close_without_positive_trades": null_close_without_trades,
         "change_reconciliation": {"checked": checked_change, "matched": reconciled_change},
         "percentage_reconciliation": {"checked": checked_pct, "matched": reconciled_pct, "mismatched": checked_pct - reconciled_pct, "tolerance_percentage_points": 0.02, "mismatch_samples": pct_mismatch_samples},
+        "activity_completeness": {
+            "traded_rows_missing_volume": traded_rows_missing_volume,
+            "traded_rows_missing_value": traded_rows_missing_value,
+            "moved_rows_missing_change": moved_rows_missing_change,
+            "moved_rows_missing_percentage": moved_rows_missing_percentage,
+        },
+        "ambiguous_breadth_rows_due_to_percentage_divergence": ambiguous_breadth_rows,
         "change_reconciliation_mismatches": change_mismatch_samples,
         "ohlc_consistency_violations": invalid_ohlc,
         "exception_samples": exceptions,
         "technical_status": "PASS" if len(records) > 0 else "FAILED",
-        "data_quality_status": "PASS" if (checked_pct == reconciled_pct and checked_change == reconciled_change and invalid_ohlc == 0 and not duplicate_symbols and not missing_by_field and not invalid_numeric) else "REVIEW_REQUIRED",
-        "percentage_integrity_status": "PASS" if checked_pct == reconciled_pct else "REVIEW_REQUIRED",
+        "data_quality_status": "PASS" if (
+            checked_change == reconciled_change and invalid_ohlc == 0 and
+            not duplicate_symbols and not missing_by_field and not invalid_numeric and
+            null_close_with_trades == 0 and traded_rows_missing_volume == 0 and
+            traded_rows_missing_value == 0 and moved_rows_missing_change == 0 and
+            moved_rows_missing_percentage == 0
+        ) else "REVIEW_REQUIRED",
+        "percentage_integrity_status": "PASS" if checked_pct == reconciled_pct else "SOURCE_REPORTED_DIVERGENCES_REVIEW",
         "publication_rights_status": "NOT_ASSESSED",
         "publication_status": "DO_NOT_PUBLISH_PENDING_RIGHTS_AND_CLOSE_VALIDATION",
         "notes": [
@@ -202,8 +245,11 @@ def main():
             "A post-close candidate is not an approved EOD dataset until it is reconciled against the NGX Daily Official List for the same trade date.",
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
-            "Technical retrieval PASS does not mean data-quality PASS; any reconciliation exception sets data_quality_status to REVIEW_REQUIRED.",
-            "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them."
+            "Technical retrieval PASS does not mean publication approval; data-quality checks, official-session reconciliation and redistribution rights are separate gates.",
+            "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them.",
+            "Blank Change/PercChange fields are treated as potentially normal for unchanged securities; they are required only where the displayed close differs from previous close.",
+            "Blank Volume/Value fields are treated as expected only when Trades is zero; missing activity values on traded rows remain hard exceptions.",
+            "Rows where source-reported percentage differs from the calculation using displayed rounded prices are marked ambiguous and must be excluded from derived breadth until resolved."
         ],
     }
     print(json.dumps(result, indent=2, default=str))
