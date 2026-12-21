@@ -1,25 +1,25 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:09:09+00:00",
+  "retrieved_at_utc": "2026-12-21T23:10:52+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
-  "active_listed_equity_with_sec_cik": 5186,
-  "active_common_equity_with_sec_cik": 4975,
+  "active_listed_equity_with_sec_cik": 5185,
+  "active_common_equity_with_sec_cik": 4974,
   "active_depositary_equity_with_sec_cik": 211,
-  "manual_review_rows": 156,
-  "excluded_non_common_rows": 3066,
+  "manual_review_rows": 147,
+  "excluded_non_common_rows": 3076,
   "active_by_exchange": {
     "NASDAQ": 3372,
-    "NYSE": 1814
+    "NYSE": 1813
   },
   "review_reasons": {
     "Special equity structure requires manual classification": 45,
     "Exchange description explicitly identifies common/ordinary shares; SEC CIK mapping not found": 7,
-    "Security description does not establish common-stock status": 97,
-    "Listed ADS/ADR represents underlying foreign issuer equity; SEC CIK mapping not found": 7
+    "Security description does not establish common-stock status": 91,
+    "Listed ADS/ADR represents underlying foreign issuer equity; SEC CIK mapping not found": 4
   },
   "coverage_warning": "Not a complete certified security master. Review unresolved instruments and SEC CIK gaps before declaring exhaustive coverage."
 }
