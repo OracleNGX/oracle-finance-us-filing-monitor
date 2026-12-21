@@ -4,11 +4,9 @@ import re
 import json
 import time
 import hashlib
-import smtplib
 import html
 from pathlib import Path
-from datetime import datetime, timezone
-from email.message import EmailMessage
+from datetime import datetime, timezone, timedelta
 from email.utils import format_datetime, parsedate_to_datetime
 
 import requests
@@ -51,11 +49,6 @@ DOCS_DIR.mkdir(parents=True, exist_ok=True)
 if not USER_AGENT:
     raise RuntimeError(
         "Missing SEC_USER_AGENT. Add it under GitHub Actions repository secrets."
-    )
-
-if not RSS_URL:
-    raise RuntimeError(
-        "Missing SEC_LATEST_FILINGS_RSS. Add it under GitHub Actions repository variables."
     )
 
 session = requests.Session()
@@ -136,17 +129,67 @@ def load_issuer_map():
 
 def fetch_sec_feed():
     """Fetch the SEC RSS/Atom feed using the declared SEC User-Agent."""
+    if not RSS_URL:
+        print("SEC RSS supplement not configured; relying on SEC daily master indexes.")
+        return []
     response = session.get(RSS_URL, timeout=30)
     response.raise_for_status()
-
     parsed = feedparser.parse(response.content)
-
     if parsed.bozo and not parsed.entries:
-        raise RuntimeError(
-            f"SEC RSS feed could not be parsed: {parsed.bozo_exception}"
-        )
-
+        raise RuntimeError(f"SEC RSS feed could not be parsed: {parsed.bozo_exception}")
     return parsed.entries
+
+
+def fetch_sec_master_indexes(issuers, lookback_days=7):
+    """Collect watched filings from SEC daily master indexes for recent dates."""
+    today = datetime.now(timezone.utc).date()
+    results = []
+    visited = set()
+    for offset in range(lookback_days + 1):
+        day = today - timedelta(days=offset)
+        quarter = ((day.month - 1) // 3) + 1
+        index_url = (
+            f"https://www.sec.gov/Archives/edgar/daily-index/{day.year}/"
+            f"QTR{quarter}/master.{day:%Y%m%d}.idx"
+        )
+        try:
+            response = session.get(index_url, timeout=45)
+            if response.status_code == 404:
+                print(f"Daily master index not published yet: {day.isoformat()}")
+                continue
+            response.raise_for_status()
+        except requests.RequestException as exc:
+            raise RuntimeError(
+                f"SEC daily master index request failed for {day.isoformat()}: {exc}"
+            ) from exc
+
+        for line in response.text.splitlines():
+            parts = line.strip().split("|")
+            if len(parts) != 5 or not parts[0].strip().isdigit():
+                continue
+            cik, company, form, filed, filename = [part.strip() for part in parts]
+            cik = normalize_cik(cik)
+            form = form.upper()
+            base_form = re.sub(r"/A$", "", form)
+            if cik not in issuers or (form not in WATCH_FORMS and base_form not in WATCH_FORMS):
+                continue
+            link = "https://www.sec.gov/Archives/" + filename.lstrip("/")
+            if link in visited:
+                continue
+            visited.add(link)
+            try:
+                filed_dt = datetime.strptime(filed, "%Y-%m-%d").replace(tzinfo=timezone.utc)
+                published = format_datetime(filed_dt)
+            except ValueError:
+                published = format_datetime(datetime.now(timezone.utc))
+            results.append({
+                "id": link,
+                "link": link,
+                "title": f"{form} - {company} ({cik})",
+                "published": published,
+            })
+    print(f"SEC daily master-index filings matched to the U.S. issuer universe: {len(results)}")
+    return results
 
 
 def extract_cik(entry):
@@ -381,55 +424,6 @@ def write_rss_feed(new_items, issuers):
     OUTPUT_FILE.write_text("\n".join(xml), encoding="utf-8")
 
 
-def send_email(items):
-    """Send one email containing all new matched filings."""
-    user = os.environ.get("SMTP_USER", "").strip()
-    password = os.environ.get("SMTP_APP_PASSWORD", "").strip()
-    recipient = os.environ.get("ALERT_TO", "").strip()
-
-    if not user or not password or not recipient:
-        print(
-            "WARNING: New filings were found, but email was not sent. "
-            "Check SMTP_USER, SMTP_APP_PASSWORD and ALERT_TO secrets."
-        )
-        return
-
-    host = os.environ.get("SMTP_HOST", "smtp.gmail.com")
-    port = int(os.environ.get("SMTP_PORT", "465"))
-
-    message = EmailMessage()
-    message["Subject"] = (
-        f"[ORACLE FINANCE US FILINGS] {len(items)} new filing(s)"
-    )
-    message["From"] = user
-    message["To"] = recipient
-
-    lines = [
-        "ORACLE FINANCE — NEW SEC FILING ALERTS",
-        "",
-        f"New matched filings: {len(items)}",
-        "",
-    ]
-
-    for item in items:
-        lines.extend([
-            f"{item['ticker']} ({item['exchange']}) — {item['form']}",
-            item["name"],
-            item["title"],
-            item["date"],
-            item["link"],
-            "",
-        ])
-
-    message.set_content("\n".join(lines))
-
-    with smtplib.SMTP_SSL(host, port, timeout=30) as server:
-        server.login(user, password)
-        server.send_message(message)
-
-    print(f"Email alert sent to {recipient}.")
-
-
 def main():
     print("Starting Oracle Finance US filing monitor...")
 
@@ -437,7 +431,9 @@ def main():
     print(f"Loaded {len(issuers)} SEC-mapped NYSE/Nasdaq issuer records.")
 
     entries = fetch_sec_feed()
-    print(f"SEC feed entries received: {len(entries)}")
+    print(f"SEC RSS supplement entries received: {len(entries)}")
+    master_entries = fetch_sec_master_indexes(issuers)
+    entries = list(entries) + master_entries
 
     seen_ids = load_seen_state()
     seen_set = set(seen_ids)
@@ -487,17 +483,12 @@ def main():
     write_rss_feed(fresh_items, issuers)
 
     if fresh_items:
-        try:
-            send_email(fresh_items)
-        except Exception as exc:
-            # Email is a secondary delivery channel. A temporary SMTP failure
-            # must not prevent the updated RSS feed and state from being published.
-            print(
-                "WARNING: Email delivery failed; continuing with RSS publication. "
-                f"Error: {type(exc).__name__}: {exc}"
-            )
+        print(
+            f"Prepared {len(fresh_items)} new U.S. filing item(s) for the unified "
+            "Telegram delivery workflow. No email is sent by this monitor."
+        )
     else:
-        print("No new matched filings found in this feed check.")
+        print("No new matched U.S. filings found in this check.")
 
     print(
         "Completed. "
