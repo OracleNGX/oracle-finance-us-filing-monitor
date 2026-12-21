@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:26:59+00:00",
+  "retrieved_at_utc": "2026-12-21T23:32:36+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
@@ -7,32 +7,33 @@
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
   "eligible_listed_equity": 5262,
-  "eligible_with_sec_cik": 5255,
-  "eligible_without_sec_cik": 7,
+  "eligible_with_sec_cik": 5260,
+  "eligible_without_sec_cik": 2,
   "eligible_common_equity": 4949,
   "eligible_depositary_equity": 313,
-  "manual_review_rows": 32,
-  "excluded_non_common_rows": 3114,
+  "manual_review_rows": 4,
+  "excluded_non_common_rows": 3142,
   "eligibility_by_exchange": {
     "NASDAQ": 3382,
     "NYSE": 1880
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5255,
-    "NO_SEC_CIK_MAPPING": 7
+    "SEC_CIK_AVAILABLE": 5260,
+    "NO_SEC_CIK_MAPPING": 2
   },
   "sec_mapping_source_counts": {
     "https://www.sec.gov/files/company_tickers_exchange.json": 5255,
-    "": 7
+    "CURATED_REGULATORY_OVERRIDE": 7
+  },
+  "primary_filing_channel_counts": {
+    "SEC_EDGAR": 5256,
+    "FDIC": 5,
+    "OCC": 1
   },
   "review_reasons": {
-    "Partnership units are not ordinary common shares; instrument-level policy review required": 22,
-    "Depositary shares do not identify the underlying common-equity class; verify underlying security": 4,
     "When-issued common stock; listing lifecycle requires confirmation": 2,
     "Partnership or when-issued structure requires instrument-level confirmation": 1,
-    "Limited partnership interests; retained for instrument-level review": 1,
-    "Limited partnership interests; outside ordinary common-stock universe": 1,
-    "Government-sponsored issuer; equity eligibility not established": 1
+    "Depositary shares do not identify the underlying common-equity class; verify underlying security": 1
   },
   "coverage_warning": "Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."
 }
