@@ -15,7 +15,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: oracle-finance-global-filings-aggregator
+  group: oracle-finance-repository-writes
   cancel-in-progress: false
 jobs:
   aggregate:
@@ -47,7 +47,8 @@ jobs:
           fi
           if ! git diff --cached --quiet; then
             git commit -m "Update Oracle Finance global filings feed and alert state"
-            git push origin HEAD:main
+            git pull --rebase origin main
+          git push origin HEAD:main
           else
             echo "No changes to publish."
           fi
