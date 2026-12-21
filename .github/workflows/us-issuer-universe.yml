@@ -15,7 +15,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: oracle-finance-us-issuer-universe
+  group: oracle-finance-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -44,7 +44,8 @@ jobs:
           git add data/us-issuer-universe.csv data/us-issuer-universe-review.csv data/us-issuer-universe-excluded.csv data/us-issuer-universe-summary.json
           if ! git diff --cached --quiet; then
             git commit -m "Refresh U.S. NYSE and Nasdaq issuer universe"
-            git push origin HEAD:main
+            git pull --rebase origin main
+          git push origin HEAD:main
           else
             echo "No universe changes to publish."
           fi
