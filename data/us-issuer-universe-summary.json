@@ -1,25 +1,35 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:11:28+00:00",
+  "retrieved_at_utc": "2026-12-21T23:15:30+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
-  "active_listed_equity_with_sec_cik": 5185,
-  "active_common_equity_with_sec_cik": 4974,
-  "active_depositary_equity_with_sec_cik": 211,
-  "manual_review_rows": 147,
-  "excluded_non_common_rows": 3076,
-  "active_by_exchange": {
-    "NASDAQ": 3372,
-    "NYSE": 1813
+  "eligible_listed_equity": 5531,
+  "eligible_with_sec_cik": 5524,
+  "eligible_without_sec_cik": 7,
+  "eligible_common_equity": 5216,
+  "eligible_depositary_equity": 315,
+  "manual_review_rows": 23,
+  "excluded_non_common_rows": 2854,
+  "eligibility_by_exchange": {
+    "NASDAQ": 3626,
+    "NYSE": 1905
+  },
+  "sec_coverage_by_status": {
+    "SEC_CIK_AVAILABLE": 5524,
+    "NO_SEC_CIK_MAPPING": 7
   },
   "review_reasons": {
-    "Special equity structure requires manual classification": 45,
-    "Exchange description explicitly identifies common/ordinary shares; SEC CIK mapping not found": 7,
-    "Security description does not establish common-stock status": 91,
-    "Listed ADS/ADR represents underlying foreign issuer equity; SEC CIK mapping not found": 4
+    "Partnership or when-issued structure requires instrument-level confirmation": 5,
+    "When-issued common stock; listing lifecycle requires confirmation": 2,
+    "Security type not established by exchange description or issuer mapping": 11,
+    "Investment trust/closed-end fund structure; confirm current instrument category": 1,
+    "Complex holding-company beneficial-interest structure; retain for instrument-level review": 1,
+    "Limited partnership interests; retained for instrument-level review": 1,
+    "Limited partnership interests; outside ordinary common-stock universe": 1,
+    "Government-sponsored issuer; equity eligibility not established": 1
   },
-  "coverage_warning": "Not a complete certified security master. Review unresolved instruments and SEC CIK gaps before declaring exhaustive coverage."
+  "coverage_warning": "Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."
 }
