@@ -33,7 +33,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Collect NGX corporate disclosures and build RSS feed
-        env:
         run: python ngx_monitor.py
 
       - name: Publish updated NGX RSS and state
