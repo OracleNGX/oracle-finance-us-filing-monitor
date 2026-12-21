@@ -121,12 +121,10 @@ EXPLICIT_EXCLUDE = {
     "BST","BSTZ","BTT","BTX","BTZ","BUI","EARN","ECAT","ECC","EFT","EIC","EOT","ETX",
     "FINS","GDV","GGZ","GNT","GRX","HQH","HQL","PIM","PMM","PMO","PPT","SOR","VLT",
     "CCZ","GJH","GJO","GJP","GJR","GJS","GJT","JBK","KTN","PYT","XFLT","ASA",
-    "EQH$A","MET$E","MS$F","NLY$F","SCE$L","SCE$M","SCE$N","STT$G","TFC$I","CDZIP","MNSBP","WAFDP","TVE","HESM","NRP",
+    "EQH$A","MET$E","MS$F","NLY$F","SCE$L","SCE$M","SCE$N","STT$G","TFC$I","CDZIP","MNSBP","WAFDP","TVE","HESM","NRP","CEG","SNDK","PAGP",
 }
 EXPLICIT_REVIEW = {
     "XFLT": "Closed-end alternative-income fund; excluded from common-equity universe",
-    "CEG": "When-issued common stock; listing lifecycle requires confirmation",
-    "SNDK": "When-issued common stock; listing lifecycle requires confirmation",
 }
 
 def get_text(url):
@@ -229,10 +227,10 @@ def classify_security(symbol, name, etf_flag="N", sec_match=None):
         if re.search(r"\b(LIMITED PARTNER|PARTNERSHIP)\b", label, re.I):
             return "INELIGIBLE", "EXCLUDED_NON_COMMON", "Limited-partnership unit; outside ordinary common-equity universe"
         return "INELIGIBLE", "EXCLUDED_NON_COMMON", "Unit security (including SPAC or corporate units), not common or ordinary shares"
+    if sym in EXPLICIT_INCLUDE:
+        return "ELIGIBLE", ("DEPOSITARY_EQUITY" if sym in {"CIG.C","PAC","IRS"} else "COMMON_EQUITY"), EXPLICIT_INCLUDE[sym]
     if re.search(r"\bDEPOSITARY SHARES?\b", label, re.I) and not DEPOSITARY_EQUITY.search(label):
         return "REVIEW", "REVIEW_REQUIRED", "Depositary shares do not identify the underlying common-equity class; verify underlying security"
-    if sym in EXPLICIT_INCLUDE:
-        return "ELIGIBLE", ("DEPOSITARY_EQUITY" if sym in {"CIG.C","PAC"} else "COMMON_EQUITY"), EXPLICIT_INCLUDE[sym]
     if SPECIAL_REVIEW.search(label):
         return "REVIEW", "REVIEW_REQUIRED", "Partnership or when-issued structure requires instrument-level confirmation"
     if DEPOSITARY_EQUITY.search(label):
