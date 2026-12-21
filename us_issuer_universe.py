@@ -38,6 +38,7 @@ SPECIAL_REVIEW = re.compile(r"\b(LIMITED PARTNERSHIP|PARTNERSHIP UNITS?|TRACKING
 
 # Explicit review-queue decisions. These are security-type decisions, not CIK assertions.
 EXPLICIT_INCLUDE = {
+    "CODI": "Listed holding-company common shares of beneficial interest",
     "DHC": "REIT common shares of beneficial interest",
     "ILPT": "REIT common shares of beneficial interest",
     "OPI": "REIT common shares of beneficial interest",
@@ -116,7 +117,7 @@ EXPLICIT_EXCLUDE = {
     "BCAT","BCX","BDJ","BGR","BGT","BGY","BIT","BKT","BLW","BME","BMEZ","BMN","BOE",
     "BST","BSTZ","BTT","BTX","BTZ","BUI","EARN","ECAT","ECC","EFT","EIC","EOT","ETX",
     "FINS","GDV","GGZ","GNT","GRX","HQH","HQL","PIM","PMM","PMO","PPT","SOR","VLT",
-    "CCZ","GJH","GJO","GJP","GJR","GJS","GJT","JBK","KTN","PYT","XFLT",
+    "CCZ","GJH","GJO","GJP","GJR","GJS","GJT","JBK","KTN","PYT","XFLT","ASA",
     "EQH$A","MET$E","MS$F","NLY$F","SCE$L","SCE$M","SCE$N","STT$G","TFC$I",
 }
 EXPLICIT_REVIEW = {
@@ -124,9 +125,7 @@ EXPLICIT_REVIEW = {
     "XFLT": "Closed-end alternative-income fund; excluded from common-equity universe",
     "CEG": "When-issued common stock; listing lifecycle requires confirmation",
     "SNDK": "When-issued common stock; listing lifecycle requires confirmation",
-    "CODI": "Complex holding-company beneficial-interest structure; retain for instrument-level review",
     "NRP": "Limited partnership interests; outside ordinary common-stock universe",
-    "ASA": "Investment trust/closed-end fund structure; confirm current instrument category",
     "TVE": "Government-sponsored issuer; equity eligibility not established",
 }
 
@@ -220,14 +219,14 @@ def main():
             "instrument_class":instrument,"sec_coverage_status":coverage,
             "universe_status":("ELIGIBLE_SEC_COVERED" if eligibility=="ELIGIBLE" and coverage=="SEC_CIK_AVAILABLE"
                 else "ELIGIBLE_NON_SEC_MAPPED" if eligibility=="ELIGIBLE" else "REVIEW_REQUIRED" if eligibility=="REVIEW" else "EXCLUDED"),
-            "classification_reason":reason,"listing_source":item["source"],"sec_mapping_source":SEC_TICKERS,
+            "classification_reason":reason,"classification_method":("CURATED_OVERRIDE" if item["symbol"].upper() in EXPLICIT_INCLUDE or item["symbol"].upper() in EXPLICIT_EXCLUDE or item["symbol"].upper() in EXPLICIT_REVIEW else "RULE_BASED"),"listing_source":item["source"],"sec_mapping_source":SEC_TICKERS,
             "retrieved_at_utc":retrieved}
         if eligibility=="ELIGIBLE": eligible.append(record)
         elif eligibility=="REVIEW": review.append(record)
         else: excluded.append(record)
 
     fields=["symbol","company_name","exchange","market_tier","cik","sec_company_name","equity_eligibility",
-        "instrument_class","sec_coverage_status","universe_status","classification_reason","listing_source",
+        "instrument_class","sec_coverage_status","universe_status","classification_reason","classification_method","listing_source",
         "sec_mapping_source","retrieved_at_utc"]
     def write_csv(path,rows):
         with path.open("w",newline="",encoding="utf-8") as f:
