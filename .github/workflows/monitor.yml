@@ -49,7 +49,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/oracle-us-filings.xml data/seen.json
+          git add docs/oracle-us-filings.xml data/seen.json data/sec-index-coverage.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Oracle Finance US filings feed"
             git push origin HEAD:main
