@@ -112,6 +112,7 @@ EXPLICIT_INCLUDE = {
     "YUM": "Operating-company listed equity; SEC issuer mapping present",
     "CHT": "Foreign issuer listed equity; SEC issuer mapping present",
     "CIG.C": "Listed depositary receipt representing foreign issuer equity",
+    "ARR": "Mortgage REIT listed common equity",
 }
 EXPLICIT_EXCLUDE = {
     "BCAT","BCX","BDJ","BGR","BGT","BGY","BIT","BKT","BLW","BME","BMEZ","BMN","BOE",
