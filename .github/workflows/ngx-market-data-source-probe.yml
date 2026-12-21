@@ -1,6 +1,10 @@
 name: Oracle Finance NGX Market Data Source Probe
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - "scripts/ngx_market_data_source_probe.py"
+      - ".github/workflows/ngx-market-data-source-probe.yml"
   schedule:
     # 16:30 WAT (15:30 UTC): after the NGX post-close capture window.
     - cron: "30 15 * * 1-5"
