@@ -16,7 +16,7 @@ import feedparser
 
 # ------------------------------------------------------------
 # Oracle Finance — US Stock-Market Filing Monitor
-# Sources: SEC company ticker/exchange directory + SEC RSS feed
+# Sources: audited NYSE/Nasdaq universe + SEC Atom feed + SEC daily master indexes
 # Output: docs/oracle-us-filings.xml
 # State:  data/seen.json
 # ------------------------------------------------------------
@@ -423,7 +423,8 @@ def main():
     print("Starting Oracle Finance US filing monitor...")
 
     issuers = load_issuer_map()
-    print(f"Loaded {len(issuers)} SEC-mapped NYSE/Nasdaq issuer records.")
+    print(f"Loaded {len(issuers)} SEC EDGAR issuers from the audited U.S. universe.")
+    print("FDIC and OCC issuers are deliberately excluded from this EDGAR collector and tracked in the alternative-regulator register.")
 
     entries = fetch_sec_feed()
     print(f"SEC RSS supplement entries received: {len(entries)}")
