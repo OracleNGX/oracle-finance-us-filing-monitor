@@ -34,7 +34,7 @@ COMMON_TERMS = re.compile(
     r"REGISTERED SHARES?|CAPITAL STOCK|CLASS [A-Z0-9]+ SHARES?|NEW YORK REGISTRY SHARES?)\b", re.I
 )
 DEPOSITARY_EQUITY = re.compile(r"\b(AMERICAN DEPOSITARY SHARES?|AMERICAN DEPOSITORY SHARES?|ADSs?|ADRs?)\b", re.I)
-SPECIAL_REVIEW = re.compile(r"\b(LIMITED PARTNERSHIP|PARTNERSHIP UNITS?|TRACKING STOCK|WHEN[- ]ISSUED)\b", re.I)
+SPECIAL_REVIEW = re.compile(r"\b(LIMITED PARTNERSHIP|PARTNERSHIP UNITS?|LIMITED PARTNER INTERESTS?|COMMON UNITS?|TRACKING STOCK|WHEN[- ]ISSUED)\b", re.I)
 
 # Explicit review-queue decisions. These are security-type decisions, not CIK assertions.
 EXPLICIT_INCLUDE = {
@@ -172,6 +172,12 @@ def classify_security(symbol, name, etf_flag="N", sec_match=None):
         return "INELIGIBLE", "EXCLUDED_NON_COMMON", "ETF, fund, preferred, debt, structured product or other excluded instrument"
     if sym in EXPLICIT_REVIEW:
         return "REVIEW", "REVIEW_REQUIRED", EXPLICIT_REVIEW[sym]
+    if re.search(r"\b(UNITS?|CORPORATE UNITS?)\b", label, re.I):
+        if re.search(r"\b(LIMITED PARTNER|PARTNERSHIP)\b", label, re.I):
+            return "REVIEW", "REVIEW_REQUIRED", "Partnership units are not ordinary common shares; instrument-level policy review required"
+        return "INELIGIBLE", "EXCLUDED_NON_COMMON", "Unit security (including SPAC or corporate units), not common or ordinary shares"
+    if re.search(r"\bDEPOSITARY SHARES?\b", label, re.I) and not DEPOSITARY_EQUITY.search(label):
+        return "REVIEW", "REVIEW_REQUIRED", "Depositary shares do not identify the underlying common-equity class; verify underlying security"
     if sym in EXPLICIT_INCLUDE:
         return "ELIGIBLE", ("DEPOSITARY_EQUITY" if sym in {"CIG.C","PAC"} else "COMMON_EQUITY"), EXPLICIT_INCLUDE[sym]
     if SPECIAL_REVIEW.search(label):
