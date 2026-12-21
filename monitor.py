@@ -1,5 +1,6 @@
 
 import os
+import csv
 import re
 import json
 import time
@@ -30,7 +31,7 @@ OUTPUT_FILE = DOCS_DIR / "oracle-us-filings.xml"
 SEC_TICKERS_URL = "https://www.sec.gov/files/company_tickers_exchange.json"
 
 USER_AGENT = os.environ.get("SEC_USER_AGENT", "").strip()
-RSS_URL = os.environ.get("SEC_LATEST_FILINGS_RSS", "").strip()
+RSS_URL = os.environ.get("SEC_LATEST_FILINGS_RSS", "https://www.sec.gov/cgi-bin/browse-edgar?action=getcurrent&CIK=&type=&company=&dateb=&owner=include&start=0&count=100&output=atom").strip()
 
 DEFAULT_FORMS = (
     "8-K,10-Q,10-K,4,3,5,SC 13D,SC 13G,13D,13G,"
@@ -66,66 +67,39 @@ def normalize_cik(value):
 
 
 def load_issuer_map():
-    """
-    Load SEC issuer records and retain records whose exchange is
-    NYSE or Nasdaq.
-
-    The SEC directory currently uses a column-oriented format:
-    {"fields": [...], "data": [[...], [...]]}
-    This function also tolerates row-oriented formats.
-    """
-    response = session.get(SEC_TICKERS_URL, timeout=30)
-    response.raise_for_status()
-    raw = response.json()
-
-    if (
-        isinstance(raw, dict)
-        and isinstance(raw.get("fields"), list)
-        and isinstance(raw.get("data"), list)
-    ):
-        fields = raw["fields"]
-        rows = [
-            dict(zip(fields, row))
-            for row in raw["data"]
-            if isinstance(row, (list, tuple))
-        ]
-    elif isinstance(raw, dict) and isinstance(raw.get("data"), list):
-        rows = raw["data"]
-    elif isinstance(raw, dict):
-        rows = list(raw.values())
-    elif isinstance(raw, list):
-        rows = raw
-    else:
-        raise RuntimeError("Unrecognized SEC ticker-directory format.")
-
+    """Load only eligible, SEC-mapped issuers from the audited NYSE/Nasdaq universe."""
+    universe_file = DATA_DIR / "us-issuer-universe.csv"
+    if not universe_file.exists():
+        raise RuntimeError("Missing audited U.S. issuer universe CSV.")
     issuers = {}
-
-    for row in rows:
-        if not isinstance(row, dict):
-            continue
-
-        exchange = str(row.get("exchange") or "").strip().upper()
-        if exchange not in {"NYSE", "NASDAQ"}:
-            continue
-
-        cik = normalize_cik(row.get("cik_str") or row.get("cik"))
-        ticker = str(row.get("ticker") or "").strip().upper()
-        name = str(row.get("name") or row.get("title") or "").strip()
-
-        if cik and ticker:
-            issuers[cik] = {
-                "ticker": ticker,
-                "name": name,
-                "exchange": exchange,
-            }
-
+    with universe_file.open("r", newline="", encoding="utf-8-sig") as handle:
+        for row in csv.DictReader(handle):
+            if row.get("equity_eligibility") != "ELIGIBLE":
+                continue
+            if row.get("sec_coverage_status") != "SEC_CIK_AVAILABLE":
+                continue
+            cik = normalize_cik(row.get("cik"))
+            ticker = str(row.get("symbol") or "").strip().upper()
+            if not cik or not ticker:
+                continue
+            issuer = issuers.setdefault(cik, {
+                "ticker": "",
+                "tickers": [],
+                "name": str(row.get("sec_company_name") or row.get("company_name") or "").strip(),
+                "exchange": "",
+                "exchanges": [],
+            })
+            if ticker not in issuer["tickers"]:
+                issuer["tickers"].append(ticker)
+            exchange = str(row.get("exchange") or "").strip().upper()
+            if exchange and exchange not in issuer["exchanges"]:
+                issuer["exchanges"].append(exchange)
+    for issuer in issuers.values():
+        issuer["ticker"] = ", ".join(issuer["tickers"])
+        issuer["exchange"] = ", ".join(issuer["exchanges"])
     if not issuers:
-        raise RuntimeError(
-            "The SEC directory returned no NYSE/Nasdaq issuer records."
-        )
-
+        raise RuntimeError("The audited universe contains no SEC-mapped eligible issuers.")
     return issuers
-
 
 def fetch_sec_feed():
     """Fetch the SEC RSS/Atom feed using the declared SEC User-Agent."""
@@ -154,8 +128,11 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         )
         try:
             response = session.get(index_url, timeout=45)
-            if response.status_code == 404:
-                print(f"Daily master index not published yet: {day.isoformat()}")
+            if response.status_code in (403, 404):
+                print(
+                    f"Daily master index temporarily unavailable ({response.status_code}): "
+                    f"{day.isoformat()}; continuing to the next date."
+                )
                 continue
             response.raise_for_status()
         except requests.RequestException as exc:
