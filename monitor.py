@@ -124,6 +124,9 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
     visited = set()
     for offset in range(lookback_days + 1):
         day = today - timedelta(days=offset)
+        if day.weekday() >= 5:
+            coverage.append({"date": day.isoformat(), "status": "NON_BUSINESS_DAY", "http_status": None, "matched_filings": 0})
+            continue
         quarter = ((day.month - 1) // 3) + 1
         index_url = (
             f"https://www.sec.gov/Archives/edgar/daily-index/{day.year}/"
@@ -132,7 +135,7 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         try:
             response = session.get(index_url, timeout=45)
             if response.status_code in (403, 404):
-                status = "ACCESS_DENIED" if response.status_code == 403 else "NOT_PUBLISHED"
+                status = ("PENDING_PUBLICATION" if day == today else "ACCESS_DENIED") if response.status_code == 403 else "NOT_PUBLISHED"
                 coverage.append({"date": day.isoformat(), "status": status, "http_status": response.status_code, "matched_filings": 0})
                 print(
                     f"Daily master index unavailable ({response.status_code}): "
@@ -180,6 +183,8 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         "successful_dates": sum(x["status"] == "SUCCESS" for x in coverage),
         "access_denied_dates": sum(x["status"] == "ACCESS_DENIED" for x in coverage),
         "not_published_dates": sum(x["status"] == "NOT_PUBLISHED" for x in coverage),
+        "pending_publication_dates": sum(x["status"] == "PENDING_PUBLICATION" for x in coverage),
+        "non_business_dates": sum(x["status"] == "NON_BUSINESS_DAY" for x in coverage),
         "matched_filings": len(results),
     }, indent=2), encoding="utf-8")
     print(f"SEC daily master-index filings matched to the U.S. EDGAR issuer universe: {len(results)}")
@@ -386,7 +391,7 @@ def write_rss_feed(new_items, issuers):
 
     for item in combined:
         title = (
-            f"{item.get('ticker', '')} | "
+            f"{item.get('ticker', )} | "
             f"{item.get('form', '')} | "
             f"{item.get('title', 'SEC filing')}"
         ).strip(" |")
