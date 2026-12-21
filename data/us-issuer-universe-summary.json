@@ -1,30 +1,31 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:17:59+00:00",
+  "retrieved_at_utc": "2026-12-21T23:18:57+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
-  "eligible_listed_equity": 5532,
-  "eligible_with_sec_cik": 5525,
+  "eligible_listed_equity": 5262,
+  "eligible_with_sec_cik": 5255,
   "eligible_without_sec_cik": 7,
-  "eligible_common_equity": 4950,
-  "eligible_depositary_equity": 315,
-  "manual_review_rows": 21,
-  "excluded_non_common_rows": 2855,
+  "eligible_common_equity": 4948,
+  "eligible_depositary_equity": 313,
+  "manual_review_rows": 32,
+  "excluded_non_common_rows": 3114,
   "eligibility_by_exchange": {
-    "NASDAQ": 3626,
-    "NYSE": 1906
+    "NASDAQ": 3382,
+    "NYSE": 1880
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5525,
+    "SEC_CIK_AVAILABLE": 5255,
     "NO_SEC_CIK_MAPPING": 7
   },
   "review_reasons": {
-    "Partnership or when-issued structure requires instrument-level confirmation": 5,
+    "Partnership units are not ordinary common shares; instrument-level policy review required": 22,
+    "Depositary shares do not identify the underlying common-equity class; verify underlying security": 4,
     "When-issued common stock; listing lifecycle requires confirmation": 2,
-    "Security type not established by exchange description or issuer mapping": 11,
+    "Partnership or when-issued structure requires instrument-level confirmation": 1,
     "Limited partnership interests; retained for instrument-level review": 1,
     "Limited partnership interests; outside ordinary common-stock universe": 1,
     "Government-sponsored issuer; equity eligibility not established": 1
