@@ -4,7 +4,7 @@
 <title>Oracle Finance — US Market Filings</title>
 <link>https://www.sec.gov/</link>
 <description>SEC filing alerts for SEC-mapped NYSE and Nasdaq issuers monitored by Oracle Finance.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:34:10 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:34:30 +0000</lastBuildDate>
 <item>
 <title>SJT | 4 | 4 - SAN JUAN BASIN ROYALTY TRUST (0000319655) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/319655/000110465926139750/0001104659-26-139750-index.htm</link>
@@ -84,7 +84,7 @@
 <pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
 </item>
 <item>
-<title>NNI | 13D/A | NNI | 13D/A | SCHEDULE 13D/A - NELNET INC (0001258602) (Subject)</title>
+<title>NNI | 13D/A | NNI | 13D/A | NNI | 13D/A | SCHEDULE 13D/A - NELNET INC (0001258602) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1258602/000100888626000275/0001008886-26-000275-index.htm</link>
 <description>Issuer: NELNET INC. Listing: NNI / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:21:26 +0000</pubDate>
@@ -204,7 +204,7 @@
 <pubDate>Mon, 21 Dec 2026 23:07:03 +0000</pubDate>
 </item>
 <item>
-<title>VOR | 13D/A | VOR | 13D/A | SCHEDULE 13D/A - Vor Biopharma Inc. (0001817229) (Subject)</title>
+<title>VOR | 13D/A | VOR | 13D/A | VOR | 13D/A | SCHEDULE 13D/A - Vor Biopharma Inc. (0001817229) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1817229/000134682426000318/0001346824-26-000318-index.htm</link>
 <description>Issuer: Vor Biopharma Inc.. Listing: VOR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:06:02 +0000</pubDate>
@@ -246,13 +246,13 @@
 <pubDate>Mon, 21 Dec 2026 23:01:31 +0000</pubDate>
 </item>
 <item>
-<title>VOD | 13D/A | VOD | 13D/A | SCHEDULE 13D/A - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Subject)</title>
+<title>VOD | 13D/A | VOD | 13D/A | VOD | 13D/A | SCHEDULE 13D/A - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/839923/000110465926139741/0001104659-26-139741-index.htm</link>
 <description>Issuer: VODAFONE GROUP PUBLIC LTD CO. Listing: VOD / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:00:10 +0000</pubDate>
 </item>
 <item>
-<title>BRSP | 13D/A | BRSP | 13D/A | SCHEDULE 13D/A - BrightSpire Capital, Inc. (0001717547) (Subject)</title>
+<title>BRSP | 13D/A | BRSP | 13D/A | BRSP | 13D/A | SCHEDULE 13D/A - BrightSpire Capital, Inc. (0001717547) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1717547/000092189526003355/0000921895-26-003355-index.htm</link>
 <description>Issuer: BrightSpire Capital, Inc.. Listing: BRSP / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:00:08 +0000</pubDate>
@@ -474,7 +474,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>GPI | 8-K/A | GPI | 8-K/A | 8-K/A - GROUP 1 AUTOMOTIVE INC (0001031203)</title>
+<title>GPI | 8-K/A | GPI | 8-K/A | GPI | 8-K/A | 8-K/A - GROUP 1 AUTOMOTIVE INC (0001031203)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1031203/0001031203-26-000160.txt</link>
 <description>Issuer: GROUP 1 AUTOMOTIVE INC. Listing: GPI / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -522,7 +522,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>FIX | 8-K/A | FIX | 8-K/A | 8-K/A - COMFORT SYSTEMS USA INC (0001035983)</title>
+<title>FIX | 8-K/A | FIX | 8-K/A | FIX | 8-K/A | 8-K/A - COMFORT SYSTEMS USA INC (0001035983)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1035983/0001104659-26-139134.txt</link>
 <description>Issuer: COMFORT SYSTEMS USA INC. Listing: FIX / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -684,7 +684,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>MCO | 3/A | MCO | 3/A | 3/A - MOODYS CORP /DE/ (0001059556)</title>
+<title>MCO | 3/A | MCO | 3/A | MCO | 3/A | 3/A - MOODYS CORP /DE/ (0001059556)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1059556/0001762769-26-000009.txt</link>
 <description>Issuer: MOODYS CORP /DE/. Listing: MCO / NYSE. Filing type: SEC Form 3/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1122,7 +1122,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>GNW | 8-K/A | GNW | 8-K/A | 8-K/A - GENWORTH FINANCIAL INC (0001276520)</title>
+<title>GNW | 8-K/A | GNW | 8-K/A | GNW | 8-K/A | 8-K/A - GENWORTH FINANCIAL INC (0001276520)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1276520/0001276520-26-000056.txt</link>
 <description>Issuer: GENWORTH FINANCIAL INC. Listing: GNW / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1212,7 +1212,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>LNSR | 10-K/A | LNSR | 10-K/A | 10-K/A - LENSAR, Inc. (0001320350)</title>
+<title>LNSR | 10-K/A | LNSR | 10-K/A | LNSR | 10-K/A | 10-K/A - LENSAR, Inc. (0001320350)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1320350/0001193125-26-503186.txt</link>
 <description>Issuer: LENSAR, Inc.. Listing: LNSR / NASDAQ. Filing type: SEC Form 10-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1668,7 +1668,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>PLAY | 4/A | PLAY | 4/A | 4/A - Dave &amp; Buster&#x27;s Entertainment, Inc. (0001525769)</title>
+<title>PLAY | 4/A | PLAY | 4/A | PLAY | 4/A | 4/A - Dave &amp; Buster&#x27;s Entertainment, Inc. (0001525769)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1525769/0001193125-26-503502.txt</link>
 <description>Issuer: Dave &amp; Buster&#x27;s Entertainment, Inc.. Listing: PLAY / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1836,7 +1836,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>HTB | 8-K/A | HTB | 8-K/A | 8-K/A - HomeTrust Bancshares, Inc. (0001538263)</title>
+<title>HTB | 8-K/A | HTB | 8-K/A | HTB | 8-K/A | 8-K/A - HomeTrust Bancshares, Inc. (0001538263)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1538263/0001538263-26-000131.txt</link>
 <description>Issuer: HomeTrust Bancshares, Inc.. Listing: HTB / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -2100,7 +2100,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>OMDA | 8-K/A | OMDA | 8-K/A | 8-K/A - Omada Health, Inc. (0001611115)</title>
+<title>OMDA | 8-K/A | OMDA | 8-K/A | OMDA | 8-K/A | 8-K/A - Omada Health, Inc. (0001611115)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1611115/0001628280-26-080419.txt</link>
 <description>Issuer: Omada Health, Inc.. Listing: OMDA / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -2346,7 +2346,7 @@
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
 </item>
 <item>
-<title>ONT | 4/A | ONT | 4/A | 4/A - Onterris, Inc. (0001643615)</title>
+<title>ONT | 4/A | ONT | 4/A | ONT | 4/A | 4/A - Onterris, Inc. (0001643615)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1643615/0001193125-26-503389.txt</link>
 <description>Issuer: Onterris, Inc.. Listing: ONT / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
