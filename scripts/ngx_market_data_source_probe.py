@@ -242,7 +242,7 @@ def main():
         "notes": [
             "Null closing prices are not treated as zero or replaced with previous close.",
             "Intraday and post-session pre-final-capture observations must not be represented as final closing prices.",
-            "A post-close candidate is not an approved EOD dataset until it is reconciled against the NGX Daily Official List for the same trade date.",
+            "A post-close candidate is not an approved EOD dataset until its session date, security universe and relevant activity fields are cross-checked against NGX's same-date official documents; do not assume Daily Official List Current Market Price or Business Done Price is identical to the price-list Close field.",
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
             "Technical retrieval PASS does not mean publication approval; data-quality checks, official-session reconciliation and redistribution rights are separate gates.",
