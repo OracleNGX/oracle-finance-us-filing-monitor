@@ -1,0 +1,23 @@
+{
+  "retrieved_at_utc": "2026-12-21T23:03:48+00:00",
+  "source_directories": {
+    "nasdaq_listed_rows": 5588,
+    "other_listed_rows": 7724
+  },
+  "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
+  "deduplicated_nyse_nasdaq_listings": 8409,
+  "active_common_equity_with_sec_cik": 4943,
+  "manual_review_rows": 504,
+  "excluded_non_common_rows": 2962,
+  "active_by_exchange": {
+    "NASDAQ": 3185,
+    "NYSE": 1758
+  },
+  "review_reasons": {
+    "Security description does not establish common-stock status": 258,
+    "Depositary security; verify underlying equity and issuer scope": 193,
+    "Special equity structure requires manual classification": 46,
+    "Exchange description explicitly identifies common/ordinary shares; SEC CIK mapping not found": 7
+  },
+  "coverage_warning": "Not a complete certified security master. Review unresolved instruments and SEC CIK gaps before declaring exhaustive coverage."
+}
