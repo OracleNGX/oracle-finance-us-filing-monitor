@@ -3,7 +3,147 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Mon, 21 Dec 2026 23:32:51 +0000</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 23:44:10 +0000</lastBuildDate>
+<item>
+<title>[US] PTEN | 5 | 4 - PATTERSON UTI ENERGY INC (0000889900) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/889900/000164551126000009/0001645511-26-000009-index.htm</link>
+<description>Issuer: PATTERSON UTI ENERGY INC. Listing: PTEN / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:32 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000105.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000103.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000099.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000101.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000096.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:10 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] IRS | 6-K | 6-K - IRSA INVESTMENTS &amp; REPRESENTATIONS INC (0000933267)</title>
+<link>https://www.sec.gov/Archives/edgar/data/933267/0000933267-26-000109.txt</link>
+<description>Issuer: IRSA INVESTMENTS &amp; REPRESENTATIONS INC. Listing: IRS / NYSE. Filing type: SEC Form 6-K.</description>
+<pubDate>Mon, 21 Dec 2026 23:34:09 +0000</pubDate>
+<category>US</category>
+<classification>Foreign issuer disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SJT | 4 | 4 - SAN JUAN BASIN ROYALTY TRUST (0000319655) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/319655/000110465926139750/0001104659-26-139750-index.htm</link>
+<description>Issuer: SAN JUAN BASIN ROYALTY TRUST. Listing: SJT / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:33:49 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SBAC | 4 | 4 - SBA COMMUNICATIONS CORP (0001034054) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1034054/000129329326000006/0001293293-26-000006-index.htm</link>
+<description>Issuer: SBA COMMUNICATIONS CORP. Listing: SBAC / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:30:08 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SBAC | 4 | 4 - SBA COMMUNICATIONS CORP (0001034054) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1034054/000150465426000004/0001504654-26-000004-index.htm</link>
+<description>Issuer: SBA COMMUNICATIONS CORP. Listing: SBAC / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:30:06 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NWN | 4 | 4 - Northwest Natural Holding Co (0001733998) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1733998/000173399826000167/0001733998-26-000167-index.htm</link>
+<description>Issuer: Northwest Natural Holding Co. Listing: NWN / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:28:46 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GSAT | 4 | 4 - Globalstar, Inc. (0001366868) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1366868/000176422526000008/0001764225-26-000008-index.htm</link>
+<description>Issuer: Globalstar, Inc.. Listing: GSAT / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:28:23 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] RZLT | 4 | 4 - Rezolute, Inc. (0001509261) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1509261/000091228226001712/0000912282-26-001712-index.htm</link>
+<description>Issuer: Rezolute, Inc.. Listing: RZLT / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:26:03 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CVX | 4 | 4 - CHEVRON CORP (0000093410) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/93410/000009341026000229/0000093410-26-000229-index.htm</link>
+<description>Issuer: CHEVRON CORP. Listing: CVX / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Mon, 21 Dec 2026 23:25:15 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
 <item>
 <title>[US] TWIN | 4 | 4 - TWIN DISC INC (0000100378)</title>
 <link>https://www.sec.gov/Archives/edgar/data/100378/0001437749-26-040298.txt</link>
@@ -315,7 +455,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GPI | 8-K/A | 8-K/A - GROUP 1 AUTOMOTIVE INC (0001031203)</title>
+<title>[US] GPI | 8-K/A | GPI | 8-K/A | GPI | 8-K/A | GPI | 8-K/A | 8-K/A - GROUP 1 AUTOMOTIVE INC (0001031203)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1031203/0001031203-26-000160.txt</link>
 <description>Issuer: GROUP 1 AUTOMOTIVE INC. Listing: GPI / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -395,7 +535,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] FIX | 8-K/A | 8-K/A - COMFORT SYSTEMS USA INC (0001035983)</title>
+<title>[US] FIX | 8-K/A | FIX | 8-K/A | FIX | 8-K/A | FIX | 8-K/A | 8-K/A - COMFORT SYSTEMS USA INC (0001035983)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1035983/0001104659-26-139134.txt</link>
 <description>Issuer: COMFORT SYSTEMS USA INC. Listing: FIX / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -665,7 +805,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] MCO | 3/A | 3/A - MOODYS CORP /DE/ (0001059556)</title>
+<title>[US] MCO | 3/A | MCO | 3/A | MCO | 3/A | MCO | 3/A | 3/A - MOODYS CORP /DE/ (0001059556)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1059556/0001762769-26-000009.txt</link>
 <description>Issuer: MOODYS CORP /DE/. Listing: MCO / NYSE. Filing type: SEC Form 3/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1395,7 +1535,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GNW | 8-K/A | 8-K/A - GENWORTH FINANCIAL INC (0001276520)</title>
+<title>[US] GNW | 8-K/A | GNW | 8-K/A | GNW | 8-K/A | GNW | 8-K/A | 8-K/A - GENWORTH FINANCIAL INC (0001276520)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1276520/0001276520-26-000056.txt</link>
 <description>Issuer: GENWORTH FINANCIAL INC. Listing: GNW / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -1545,7 +1685,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] LNSR | 10-K/A | 10-K/A - LENSAR, Inc. (0001320350)</title>
+<title>[US] LNSR | 10-K/A | LNSR | 10-K/A | LNSR | 10-K/A | LNSR | 10-K/A | 10-K/A - LENSAR, Inc. (0001320350)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1320350/0001193125-26-503186.txt</link>
 <description>Issuer: LENSAR, Inc.. Listing: LNSR / NASDAQ. Filing type: SEC Form 10-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -2305,7 +2445,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PLAY | 4/A | 4/A - Dave &amp; Buster&#x27;s Entertainment, Inc. (0001525769)</title>
+<title>[US] PLAY | 4/A | PLAY | 4/A | PLAY | 4/A | PLAY | 4/A | 4/A - Dave &amp; Buster&#x27;s Entertainment, Inc. (0001525769)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1525769/0001193125-26-503502.txt</link>
 <description>Issuer: Dave &amp; Buster&#x27;s Entertainment, Inc.. Listing: PLAY / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -2585,7 +2725,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] HTB | 8-K/A | 8-K/A - HomeTrust Bancshares, Inc. (0001538263)</title>
+<title>[US] HTB | 8-K/A | HTB | 8-K/A | HTB | 8-K/A | HTB | 8-K/A | 8-K/A - HomeTrust Bancshares, Inc. (0001538263)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1538263/0001538263-26-000131.txt</link>
 <description>Issuer: HomeTrust Bancshares, Inc.. Listing: HTB / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -3025,7 +3165,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] OMDA | 8-K/A | 8-K/A - Omada Health, Inc. (0001611115)</title>
+<title>[US] OMDA | 8-K/A | OMDA | 8-K/A | OMDA | 8-K/A | OMDA | 8-K/A | 8-K/A - Omada Health, Inc. (0001611115)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1611115/0001628280-26-080419.txt</link>
 <description>Issuer: Omada Health, Inc.. Listing: OMDA / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -3435,7 +3575,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ONT | 4/A | 4/A - Onterris, Inc. (0001643615)</title>
+<title>[US] ONT | 4/A | ONT | 4/A | ONT | 4/A | ONT | 4/A | 4/A - Onterris, Inc. (0001643615)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1643615/0001193125-26-503389.txt</link>
 <description>Issuer: Onterris, Inc.. Listing: ONT / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
@@ -4525,147 +4665,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] WQEY | 6-K | 6-K - WISeQey Corp. (0001738699)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1738699/0001213900-26-130722.txt</link>
-<description>Issuer: WISeQey Corp.. Listing: WQEY / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ELVR | 6-K | 6-K - Elevra Lithium Ltd (0001739016)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1739016/0001140361-26-048852.txt</link>
-<description>Issuer: Elevra Lithium Ltd. Listing: ELVR / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] CI | 4 | 4 - Cigna Group (0001739940)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1739940/0001739940-26-000076.txt</link>
-<description>Issuer: Cigna Group. Listing: CI / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] INAB | 8-K | 8-K - IN8BIO, INC. (0001740279)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1740279/0001193125-26-502173.txt</link>
-<description>Issuer: IN8BIO, INC.. Listing: INAB / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] TC | 6-K | 6-K - Token Cat Ltd (0001743340)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1743340/0001213900-26-130932.txt</link>
-<description>Issuer: Token Cat Ltd. Listing: TC / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] GNLN | 8-K | 8-K - Greenlane Holdings, Inc. (0001743745)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1743745/0001493152-26-057301.txt</link>
-<description>Issuer: Greenlane Holdings, Inc.. Listing: GNLN / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] BEAM | 4 | 4 - Beam Therapeutics Inc. (0001745999)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1745999/0001193125-26-502178.txt</link>
-<description>Issuer: Beam Therapeutics Inc.. Listing: BEAM / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BFC | 8-K | 8-K - Bank First Corp (0001746109)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1746109/0001104659-26-139106.txt</link>
-<description>Issuer: Bank First Corp. Listing: BFC / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] APP | 8-K | 8-K - AppLovin Corp (0001751008)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1751008/0001751008-26-000082.txt</link>
-<description>Issuer: AppLovin Corp. Listing: APP / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] OBT | 4 | 4 - Orange County Bancorp, Inc. /DE/ (0001754226)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1754226/0001437749-26-040284.txt</link>
-<description>Issuer: Orange County Bancorp, Inc. /DE/. Listing: OBT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TMDX | 4 | 4 - TransMedics Group, Inc. (0001756262)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1756262/0001193125-26-503539.txt</link>
-<description>Issuer: TransMedics Group, Inc.. Listing: TMDX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ATER | 8-K | 8-K - Aterian, Inc. (0001757715)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1757715/0001437749-26-040313.txt</link>
-<description>Issuer: Aterian, Inc.. Listing: ATER / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] NBTX | 6-K | 6-K - Nanobiotix S.A. (0001760854)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1760854/0001171843-26-008149.txt</link>
-<description>Issuer: Nanobiotix S.A.. Listing: NBTX / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BNKK | 8-K | 8-K - BONK, INC. (0001760903)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1760903/0001493152-26-057395.txt</link>
-<description>Issuer: BONK, INC.. Listing: BNKK / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Mon, 21 Dec 2026 23:25:04 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] NNI | 13D/A | SCHEDULE 13D/A - NELNET INC (0001258602) (Subject)</title>
+<title>[US] NNI | 13D/A | NNI | 13D/A | NNI | 13D/A | NNI | 13D/A | SCHEDULE 13D/A - NELNET INC (0001258602) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1258602/000100888626000275/0001008886-26-000275-index.htm</link>
 <description>Issuer: NELNET INC. Listing: NNI / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:21:26 +0000</pubDate>
@@ -4865,7 +4865,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] VOR | 13D/A | SCHEDULE 13D/A - Vor Biopharma Inc. (0001817229) (Subject)</title>
+<title>[US] VOR | 13D/A | VOR | 13D/A | VOR | 13D/A | VOR | 13D/A | SCHEDULE 13D/A - Vor Biopharma Inc. (0001817229) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1817229/000134682426000318/0001346824-26-000318-index.htm</link>
 <description>Issuer: Vor Biopharma Inc.. Listing: VOR / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:06:02 +0000</pubDate>
@@ -4935,7 +4935,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] VOD | 13D/A | SCHEDULE 13D/A - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Subject)</title>
+<title>[US] VOD | 13D/A | VOD | 13D/A | VOD | 13D/A | VOD | 13D/A | SCHEDULE 13D/A - VODAFONE GROUP PUBLIC LTD CO (0000839923) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/839923/000110465926139741/0001104659-26-139741-index.htm</link>
 <description>Issuer: VODAFONE GROUP PUBLIC LTD CO. Listing: VOD / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:00:10 +0000</pubDate>
@@ -4945,7 +4945,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BRSP | 13D/A | SCHEDULE 13D/A - BrightSpire Capital, Inc. (0001717547) (Subject)</title>
+<title>[US] BRSP | 13D/A | BRSP | 13D/A | BRSP | 13D/A | BRSP | 13D/A | SCHEDULE 13D/A - BrightSpire Capital, Inc. (0001717547) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1717547/000092189526003355/0000921895-26-003355-index.htm</link>
 <description>Issuer: BrightSpire Capital, Inc.. Listing: BRSP / NYSE. Filing type: SEC Form 13D/A.</description>
 <pubDate>Mon, 21 Dec 2026 23:00:08 +0000</pubDate>
