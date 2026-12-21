@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:15:47+00:00",
+  "retrieved_at_utc": "2026-12-21T23:16:04+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
@@ -9,7 +9,7 @@
   "eligible_listed_equity": 5532,
   "eligible_with_sec_cik": 5525,
   "eligible_without_sec_cik": 7,
-  "eligible_common_equity": 5217,
+  "eligible_common_equity": 4950,
   "eligible_depositary_equity": 315,
   "manual_review_rows": 21,
   "excluded_non_common_rows": 2855,
