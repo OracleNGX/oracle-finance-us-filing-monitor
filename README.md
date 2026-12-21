@@ -1,54 +1,47 @@
-# Oracle Finance US Filing Monitor — starter kit
+# Oracle Finance — U.S. SEC Filing Monitor
 
-This starter polls a SEC Latest Filings RSS search feed, filters entries against SEC's exchange/ticker/CIK mapping for NYSE and Nasdaq, sends Gmail alerts, and writes an RSS 2.0 feed at `docs/oracle-us-filings.xml`.
+## Scope
+Monitors eligible listed equity issuers on the Nasdaq and NYSE directories. The approved universe is generated from Nasdaq Trader's listed-security directories and matched to SEC issuer identifiers.
 
-## Important coverage caveat
+## Current audited universe
+- 8,408 deduplicated Nasdaq/NYSE listing records.
+- 5,262 eligible listed-equity records: 4,949 common equity and 313 depositary equity.
+- 5,255 eligible records have an SEC CIK mapping; 7 eligible listed equities remain without a confirmed mapping.
+- 32 instruments remain in manual review.
+- 3,114 non-common instruments are excluded.
 
-This is a practical starter, not a guarantee of exhaustive real-time coverage. The SEC ticker/exchange mapping is periodically updated and is not a definitive security-master classification of every common-stock class. Validate the issuer universe against the NYSE and Nasdaq listing directories, explicitly exclude ETFs, preferreds, warrants, units, rights and other non-common securities, and reconcile against SEC daily indexes. RSS feeds are best-effort notification sources; daily index reconciliation is required for completeness. Foreign private issuers may file 6-K/20-F; include those forms if desired.
+The exchange-directory output is an operational universe, not a certified security master. Partnership units, ambiguous depositary shares, when-issued listings and other unresolved structures remain outside the automatically approved coverage set.
 
-## Setup
+## Collection method
+1. The monitor loads only eligible, SEC-mapped records from `data/us-issuer-universe.csv`.
+2. It polls the SEC current-filings Atom feed as a near-real-time supplement.
+3. It reconciles the last eight calendar dates against SEC daily master indexes when those files are available.
+4. It deduplicates filings by accession URL, retains a bounded seen-state, and publishes `docs/oracle-us-filings.xml`.
+5. The global feed aggregator classifies the U.S. records alongside the other market feeds. Telegram delivery is handled by the unified Telegram workflow.
 
-1. Create a **public** GitHub repository from this folder (GitHub Pages is free for public repositories).
-2. In SEC EDGAR Latest Filings search, choose the desired filing types, set company to all, then use the RSS link above the results. Copy the actual RSS URL.
-3. In GitHub repo Settings → Secrets and variables → Actions, add:
-   - Secret `SEC_USER_AGENT`: `Oracle Finance filing monitor contact officialoraclefinance@gmail.com`
-   - Variable `SEC_LATEST_FILINGS_RSS`: the RSS URL copied from SEC EDGAR.
-   - Secret `SMTP_USER`: the Gmail account used to send alerts.
-   - Secret `SMTP_APP_PASSWORD`: a Google App Password (requires 2-Step Verification; never use your normal Gmail password).
-   - Secret `ALERT_TO`: `officialoraclefinance@gmail.com` (or another approved destination).
-4. Enable GitHub Actions and Pages. Configure Pages to deploy from branch `main`, folder `/docs`.
-5. Run Actions → Oracle Finance US filing monitor → Run workflow. Check the action log and open the published `oracle-us-filings.xml` feed URL.
-6. Subscribe to the published RSS URL in Inoreader or another RSS reader.
+SEC daily indexes can be temporarily unavailable while a date's index is being published or when SEC access is restricted. The monitor skips a temporarily unavailable date and continues with the remaining dates and the current-filings feed. A successful run therefore does not imply that every daily index was accessible; review the run log for skipped dates.
 
-## Run locally
+## Filing forms monitored
+8-K, 10-Q, 10-K, Forms 3/4/5, Schedules 13D/13G (including amendments), S-1, S-3, DEF 14A, 6-K, 20-F and 40-F.
 
-```bash
-python -m venv .venv
-source .venv/bin/activate
-pip install -r requirements.txt
-export SEC_USER_AGENT='Oracle Finance contact officialoraclefinance@gmail.com'
-export SEC_LATEST_FILINGS_RSS='PASTE_SEC_RSS_URL'
-export SMTP_USER='sender@gmail.com'
-export SMTP_APP_PASSWORD='GMAIL_APP_PASSWORD'
-export ALERT_TO='officialoraclefinance@gmail.com'
-python monitor.py
-```
+## Telegram-only delivery
+The U.S. monitor does not send email. It publishes the U.S. feed; `.github/workflows/global-feed.yml` aggregates the market feeds and sends new items through the Telegram bot.
 
-## Testing checklist
+Required GitHub Actions secrets:
+- `SEC_USER_AGENT`: a descriptive application name and monitored contact email.
+- `TELEGRAM_BOT_TOKEN`: the bot token used by the global filing-alert bot.
+- `TELEGRAM_CHAT_ID`: the destination chat ID.
 
-- Confirm SEC RSS URL returns entries and is not an HTML search page.
-- Confirm issuer map contains known NYSE and Nasdaq tickers.
-- Confirm non-NYSE/Nasdaq issuers are excluded.
-- Trigger a manual workflow and confirm one email arrives.
-- Confirm duplicate run does not resend the same filing.
-- Confirm RSS XML parses in an RSS reader.
-- Compare a sample of alerts against SEC Latest Filings and the day's master index.
-- Test an 8-K, 10-Q/10-K, Form 4, and 13D/13G separately.
-- Monitor GitHub Actions failures and SEC rate-limit responses.
+No SMTP credentials are required by the U.S. monitor.
 
-## Operational notes
+## Automation
+- U.S. issuer universe refresh: weekdays, plus code-triggered and manual runs.
+- U.S. filing monitor: every 15 minutes on weekdays, plus code-triggered and manual runs.
+- Global feed aggregation and Telegram delivery: every 15 minutes on weekdays.
 
-- Scheduled GitHub Actions jobs are not guaranteed to start at the exact cron minute; use the run logs to measure actual latency.
-- The current workflow runs every 15 minutes on weekdays. SEC filings are generally accepted/disseminated during weekday US business hours, with after-hours processing and index timing exceptions.
-- Do not parallelize requests to SEC.gov. Respect the SEC's current fair-access limit and declared User-Agent policy.
-- Add daily SEC master-index reconciliation before describing the system as complete or audit-grade.
+## Operational limitations
+- SEC CIK coverage is separate from equity eligibility. The 7 eligible securities without a confirmed CIK are not yet covered by EDGAR monitoring.
+- RSS/Atom is a supplementary discovery channel, not a completeness guarantee.
+- SEC daily-index availability and publication timing can vary.
+- The published RSS feed is capped at the most recent 500 items; the seen-state retains filing identifiers to prevent repeat processing.
+- Filing alerts identify disclosures; they do not infer price impact or constitute personalized investment advice.
