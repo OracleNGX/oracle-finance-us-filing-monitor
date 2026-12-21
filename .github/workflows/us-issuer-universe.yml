@@ -1,6 +1,12 @@
 name: Oracle Finance U.S. issuer universe
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'us_issuer_universe.py'
+      - '.github/workflows/us-issuer-universe.yml'
+      - 'requirements.txt'
   workflow_dispatch:
   schedule:
     - cron: "25 22 * * 1-5"
