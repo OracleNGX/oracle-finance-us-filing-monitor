@@ -1,39 +1,35 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:32:36+00:00",
+  "retrieved_at_utc": "2026-12-21T23:33:12+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
-  "eligible_listed_equity": 5262,
-  "eligible_with_sec_cik": 5260,
+  "eligible_listed_equity": 5263,
+  "eligible_with_sec_cik": 5261,
   "eligible_without_sec_cik": 2,
   "eligible_common_equity": 4949,
-  "eligible_depositary_equity": 313,
-  "manual_review_rows": 4,
-  "excluded_non_common_rows": 3142,
+  "eligible_depositary_equity": 314,
+  "manual_review_rows": 0,
+  "excluded_non_common_rows": 3145,
   "eligibility_by_exchange": {
     "NASDAQ": 3382,
-    "NYSE": 1880
+    "NYSE": 1881
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5260,
+    "SEC_CIK_AVAILABLE": 5261,
     "NO_SEC_CIK_MAPPING": 2
   },
   "sec_mapping_source_counts": {
-    "https://www.sec.gov/files/company_tickers_exchange.json": 5255,
+    "https://www.sec.gov/files/company_tickers_exchange.json": 5256,
     "CURATED_REGULATORY_OVERRIDE": 7
   },
   "primary_filing_channel_counts": {
-    "SEC_EDGAR": 5256,
+    "SEC_EDGAR": 5257,
     "FDIC": 5,
     "OCC": 1
   },
-  "review_reasons": {
-    "When-issued common stock; listing lifecycle requires confirmation": 2,
-    "Partnership or when-issued structure requires instrument-level confirmation": 1,
-    "Depositary shares do not identify the underlying common-equity class; verify underlying security": 1
-  },
+  "review_reasons": {},
   "coverage_warning": "Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."
 }
