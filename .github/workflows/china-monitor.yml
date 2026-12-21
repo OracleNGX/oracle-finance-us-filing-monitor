@@ -33,7 +33,6 @@ jobs:
         run: pip install -r requirements.txt
 
       - name: Collect China disclosures and build RSS feed
-        env:
         run: python china_monitor.py
 
       - name: Publish updated China RSS and state
