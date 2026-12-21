@@ -230,8 +230,10 @@ def main():
         "exception_samples": exceptions,
         "technical_status": "PASS" if len(records) > 0 else "FAILED",
         "data_quality_status": "PASS" if (
-            checked_change == reconciled_change and invalid_ohlc == 0 and
-            not duplicate_symbols and not missing_by_field and not invalid_numeric and
+            checked_change == reconciled_change and
+            checked_pct > 0 and checked_pct == reconciled_pct and
+            invalid_ohlc == 0 and not duplicate_symbols and
+            not missing_by_field and not invalid_numeric and
             null_close_with_trades == 0 and traded_rows_missing_volume == 0 and
             traded_rows_missing_value == 0 and moved_rows_missing_change == 0 and
             moved_rows_missing_percentage == 0
@@ -246,6 +248,7 @@ def main():
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
             "Technical retrieval PASS does not mean publication approval; data-quality checks, official-session reconciliation and redistribution rights are separate gates.",
+            "Any percentage reconciliation mismatch is a hard data-quality failure (REVIEW_REQUIRED); a successful HTTP fetch must never produce a data-quality PASS while percentage integrity is unresolved.",
             "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them.",
             "Blank Change/PercChange fields are treated as potentially normal for unchanged securities; they are required only where the displayed close differs from previous close.",
             "Blank Volume/Value fields are treated as expected only when Trades is zero; missing activity values on traded rows remain hard exceptions.",
