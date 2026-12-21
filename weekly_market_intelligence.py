@@ -614,7 +614,7 @@ def main():
     filename = OUTDIR / f"{now.date().isoformat()}-{edition}.md"
     complete = report + "\n\n---\n\n## LinkedIn editorial draft\n\n" + linkedin + "\n\n## X editorial draft\n\n" + xpost + "\n\n## WhatsApp editorial draft\n\n" + whatsapp
     filename.write_text(complete + "\n", encoding="utf-8")
-    telegram_text = f"ORACLE FINANCE — {label}\n\n{report}\n\nLINKEDIN DRAFT\n{linkedin}\n\nX DRAFT\n{xpost}\n\nWHATSAPP DRAFT\n{whatsapp}"
+    telegram_text = (\n        "ORACLE FINANCE | FINANCIAL INTELLIGENCE\\n"\n        "EDITORIAL EDITION\\n\\n"\n        + linkedin.strip()\n    )
     send_telegram(telegram_text)
     state["last_sent"] = key
     STATE.parent.mkdir(parents=True, exist_ok=True)
