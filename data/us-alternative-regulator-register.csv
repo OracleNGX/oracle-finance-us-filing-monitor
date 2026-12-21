@@ -1,0 +1,8 @@
+symbol,issuer,exchange,primary_filing_channel,channel_reference,monitoring_status,coverage_note
+FRBA,First Bank,NASDAQ,FDIC,https://efr.fdic.gov/fcxweb/efr/index.html,REGISTERED_NOT_AUTOMATED,FDIC Securities Exchange Act filings system is the primary disclosure route for FDIC-supervised banks
+HIFS,Hingham Institution for Savings,NASDAQ,FDIC,https://www.hinghamsavings.com/investor-materials,REGISTERED_NOT_AUTOMATED,Issuer states Forms 8 and ownership filings use FDIC; annual and quarterly reports are published through its investor materials
+NBN,Northeast Bank,NASDAQ,FDIC,https://investor.northeastbank.com/,REGISTERED_NOT_AUTOMATED,Issuer annual and quarterly reports identify FDIC as filing authority
+RCBC,River City Bank,NASDAQ,FDIC,https://investors.rivercitybank.com/shareholder-services/investor-faqs,REGISTERED_NOT_AUTOMATED,Issuer investor FAQ directs securities filings to FDIC eFR
+SSBI,Summit State Bank,NASDAQ,FDIC,https://efr.fdic.gov/fcxweb/efr/index.html,REGISTERED_NOT_AUTOMATED,Issuer annual report uses FDIC Form 10-K and identifies its common stock as SSBI
+TOWN,TowneBank,NASDAQ,SEC_EDGAR,https://www.sec.gov/edgar/browse/?CIK=1092058&owner=exclude,SEC_MONITOR,SEC CIK 0001092058; monitored through EDGAR daily index and current filings feed
+ASBH,American Savings Bank N.A.,NYSE,OCC,https://ir.asbhawaii.com/financials/securities-filings/,REGISTERED_NOT_AUTOMATED,Issuer directs securities filings to OCC reading room; bank registration and periodic reporting are OCC-based
