@@ -78,6 +78,8 @@ def load_issuer_map():
                 continue
             if row.get("sec_coverage_status") != "SEC_CIK_AVAILABLE":
                 continue
+            if row.get("primary_filing_channel", "SEC_EDGAR") != "SEC_EDGAR":
+                continue
             cik = normalize_cik(row.get("cik"))
             ticker = str(row.get("symbol") or "").strip().upper()
             if not cik or not ticker:
@@ -118,6 +120,7 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
     """Collect watched filings from SEC daily master indexes for recent dates."""
     today = datetime.now(timezone.utc).date()
     results = []
+    coverage = []
     visited = set()
     for offset in range(lookback_days + 1):
         day = today - timedelta(days=offset)
@@ -129,9 +132,11 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         try:
             response = session.get(index_url, timeout=45)
             if response.status_code in (403, 404):
+                status = "ACCESS_DENIED" if response.status_code == 403 else "NOT_PUBLISHED"
+                coverage.append({"date": day.isoformat(), "status": status, "http_status": response.status_code, "matched_filings": 0})
                 print(
-                    f"Daily master index temporarily unavailable ({response.status_code}): "
-                    f"{day.isoformat()}; continuing to the next date."
+                    f"Daily master index unavailable ({response.status_code}): "
+                    f"{day.isoformat()} [{status}]; continuing to the next date."
                 )
                 continue
             response.raise_for_status()
@@ -140,6 +145,7 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
                 f"SEC daily master index request failed for {day.isoformat()}: {exc}"
             ) from exc
 
+        matched_before = len(results)
         for line in response.text.splitlines():
             parts = line.strip().split("|")
             if len(parts) != 5 or not parts[0].strip().isdigit():
@@ -165,7 +171,19 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
                 "title": f"{form} - {company} ({cik})",
                 "published": published,
             })
-    print(f"SEC daily master-index filings matched to the U.S. issuer universe: {len(results)}")
+        coverage.append({"date": day.isoformat(), "status": "SUCCESS", "http_status": response.status_code, "matched_filings": len(results) - matched_before})
+    coverage_path = DATA_DIR / "sec-index-coverage.json"
+    coverage_path.write_text(json.dumps({
+        "checked_at_utc": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "lookback_calendar_days": lookback_days + 1,
+        "dates": coverage,
+        "successful_dates": sum(x["status"] == "SUCCESS" for x in coverage),
+        "access_denied_dates": sum(x["status"] == "ACCESS_DENIED" for x in coverage),
+        "not_published_dates": sum(x["status"] == "NOT_PUBLISHED" for x in coverage),
+        "matched_filings": len(results),
+    }, indent=2), encoding="utf-8")
+    print(f"SEC daily master-index filings matched to the U.S. EDGAR issuer universe: {len(results)}")
+    print(f"SEC daily-index coverage: {sum(x['status'] == 'SUCCESS' for x in coverage)}/{len(coverage)} dates successful; audit saved to {coverage_path}")
     return results
 
 
