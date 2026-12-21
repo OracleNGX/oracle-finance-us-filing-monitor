@@ -6,8 +6,10 @@ on:
       - "scripts/ngx_market_data_source_probe.py"
       - ".github/workflows/ngx-market-data-source-probe.yml"
   schedule:
-    # 16:30 WAT (15:30 UTC): after the NGX post-close capture window.
-    - cron: "30 15 * * 1-5"
+    # Primary post-close capture: 16:45 WAT (15:45 UTC).
+    - cron: "45 15 * * 1-5"
+    # Backup capture: 17:15 WAT (16:15 UTC), in case the primary is delayed or missed.
+    - cron: "15 16 * * 1-5"
 permissions:
   contents: read
 jobs:
