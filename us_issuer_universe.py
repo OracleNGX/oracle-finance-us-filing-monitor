@@ -183,7 +183,7 @@ def classify_security(symbol, name, etf_flag="N", sec_match=None):
     # Most exchange directory rows omit the words 'common stock'. A mapped SEC registrant
     # with a plain issuer name is treated as common equity unless the name indicates a fund.
     if sec_match and not re.search(r"\b(TRUST|FUND|INCOME|MUNICIPAL|TERM TRUST|CAPITAL ALLOCATION)\b", label, re.I):
-        return "ELIGIBLE", "COMMON_EQUITY", "Plain issuer description with matching SEC-listed issuer record"
+        return "ELIGIBLE", "LISTED_EQUITY_UNSPECIFIED", "Plain issuer description with matching SEC-listed issuer record; exact common-share versus depositary form not stated in directory"
     return "REVIEW", "REVIEW_REQUIRED", "Security type not established by exchange description or issuer mapping"
 
 def main():
