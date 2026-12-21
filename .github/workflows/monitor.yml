@@ -16,7 +16,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: oracle-finance-us-filing-monitor
+  group: oracle-finance-repository-writes
   cancel-in-progress: false
 
 jobs:
@@ -52,7 +52,8 @@ jobs:
           git add docs/oracle-us-filings.xml data/seen.json data/sec-index-coverage.json
           if ! git diff --cached --quiet; then
             git commit -m "Update Oracle Finance US filings feed"
-            git push origin HEAD:main
+            git pull --rebase origin main
+          git push origin HEAD:main
           else
             echo "No changes to publish."
           fi
