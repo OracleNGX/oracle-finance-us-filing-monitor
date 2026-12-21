@@ -18,6 +18,7 @@ DATA.mkdir(exist_ok=True)
 NASDAQ_LISTED = "https://www.nasdaqtrader.com/dynamic/SymDir/nasdaqlisted.txt"
 OTHER_LISTED = "https://www.nasdaqtrader.com/dynamic/SymDir/otherlisted.txt"
 SEC_TICKERS = "https://www.sec.gov/files/company_tickers_exchange.json"
+SEC_ALL_TICKERS = "https://www.sec.gov/files/company_tickers.json"
 UA = os.getenv("SEC_USER_AGENT", "Oracle Finance issuer universe contact officialoraclefinance@gmail.com")
 
 SESSION = requests.Session()
@@ -165,6 +166,47 @@ def sec_rows(raw):
         out[(norm_symbol(ticker), ex)] = {"cik": str(cik).zfill(10), "sec_name": str(name or "").strip()}
     return out
 
+
+def sec_all_ticker_rows(raw):
+    """Build a ticker index from SEC's broader company_tickers.json directory."""
+    if not isinstance(raw, dict):
+        raise RuntimeError("Unexpected SEC company_tickers.json structure")
+    out = {}
+    for row in raw.values():
+        if not isinstance(row, dict):
+            continue
+        ticker = norm_symbol(row.get("ticker"))
+        cik = str(row.get("cik_str") or "").zfill(10)
+        name = str(row.get("title") or "").strip()
+        if ticker and cik and name:
+            out.setdefault(ticker, []).append({"cik": cik, "sec_name": name})
+    return out
+
+
+def name_tokens(value):
+    text = re.sub(r"[^A-Z0-9 ]", " ", str(value or "").upper())
+    ignored = {"THE", "INC", "INCORPORATED", "CORP", "CORPORATION", "LTD", "LIMITED",
+               "NA", "NATIONAL", "ASSOCIATION", "COMPANY", "CO"}
+    return {token for token in text.split() if token and token not in ignored}
+
+
+def fallback_sec_match(symbol, listing_name, all_tickers):
+    """Use a unique exact-ticker SEC directory match only when issuer names agree."""
+    candidates = all_tickers.get(norm_symbol(symbol), [])
+    listing_tokens = name_tokens(listing_name)
+    matched = []
+    for candidate in candidates:
+        sec_tokens = name_tokens(candidate["sec_name"])
+        overlap = len(listing_tokens & sec_tokens) / max(1, len(listing_tokens))
+        if overlap >= 0.5:
+            matched.append(candidate)
+    unique = {item["cik"]: item for item in matched}
+    if len(unique) == 1:
+        item = next(iter(unique.values())).copy()
+        item["mapping_source"] = SEC_ALL_TICKERS
+        return item
+    return {}
+
 def classify_security(symbol, name, etf_flag="N", sec_match=None):
     label = str(name or "").strip()
     sym = str(symbol or "").upper()
@@ -198,6 +240,7 @@ def main():
     nasdaq = parse_pipe(get_text(NASDAQ_LISTED))
     other = parse_pipe(get_text(OTHER_LISTED))
     sec = sec_rows(get_json(SEC_TICKERS))
+    sec_all = sec_all_ticker_rows(get_json(SEC_ALL_TICKERS))
     listings = []
     for row in nasdaq:
         symbol = (row.get("Symbol") or "").strip()
@@ -218,6 +261,8 @@ def main():
     eligible, review, excluded = [], [], []
     for item in sorted(dedup.values(),key=lambda x:(x["exchange"],x["symbol"])):
         sec_match=sec.get((norm_symbol(item["symbol"]),item["exchange"]),{})
+        if not sec_match:
+            sec_match=fallback_sec_match(item["symbol"],item["name"],sec_all)
         eligibility, instrument, reason=classify_security(item["symbol"],item["name"],item["etf"],sec_match)
         coverage="SEC_CIK_AVAILABLE" if sec_match.get("cik") else "NO_SEC_CIK_MAPPING"
         record={"symbol":item["symbol"],"company_name":item["name"],"exchange":item["exchange"],
@@ -226,7 +271,7 @@ def main():
             "instrument_class":instrument,"sec_coverage_status":coverage,
             "universe_status":("ELIGIBLE_SEC_COVERED" if eligibility=="ELIGIBLE" and coverage=="SEC_CIK_AVAILABLE"
                 else "ELIGIBLE_NON_SEC_MAPPED" if eligibility=="ELIGIBLE" else "REVIEW_REQUIRED" if eligibility=="REVIEW" else "EXCLUDED"),
-            "classification_reason":reason,"classification_method":("CURATED_OVERRIDE" if item["symbol"].upper() in EXPLICIT_INCLUDE or item["symbol"].upper() in EXPLICIT_EXCLUDE or item["symbol"].upper() in EXPLICIT_REVIEW else "RULE_BASED"),"listing_source":item["source"],"sec_mapping_source":SEC_TICKERS,
+            "classification_reason":reason,"classification_method":("CURATED_OVERRIDE" if item["symbol"].upper() in EXPLICIT_INCLUDE or item["symbol"].upper() in EXPLICIT_EXCLUDE or item["symbol"].upper() in EXPLICIT_REVIEW else "RULE_BASED"),"listing_source":item["source"],"sec_mapping_source":sec_match.get("mapping_source",SEC_TICKERS) if sec_match else "",
             "retrieved_at_utc":retrieved}
         if eligibility=="ELIGIBLE": eligible.append(record)
         elif eligibility=="REVIEW": review.append(record)
@@ -251,6 +296,7 @@ def main():
         "manual_review_rows":len(review),"excluded_non_common_rows":len(excluded),
         "eligibility_by_exchange":dict(Counter(x["exchange"] for x in eligible)),
         "sec_coverage_by_status":dict(Counter(x["sec_coverage_status"] for x in eligible)),
+        "sec_mapping_source_counts":dict(Counter(x["sec_mapping_source"] for x in eligible)),
         "review_reasons":dict(Counter(x["classification_reason"] for x in review)),
         "coverage_warning":"Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."}
     (DATA/"us-issuer-universe-summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
