@@ -164,7 +164,7 @@ def main():
                     reconciled_change += 1
                 elif len(change_mismatch_samples) < 20:
                     change_mismatch_samples.append({"symbol": symbol, "trade_date": trade_date, "previous_close": prev, "opening_price": nums["OpeningPrice"], "high": nums["HighPrice"], "low": nums["LowPrice"], "close": close, "reported_change": nums["Change"], "calculated_change": round(close-prev, 6), "reported_percentage": nums["PercChange"], "trades": trades, "volume": nums["Volume"], "value": nums["Value"], "market": row.get("Market"), "sector": row.get("Sector"), "difference": round(difference, 6)})
-            if row.get("PercChange") is not None and prev != 0:
+            if nums["PercChange"] is not None and prev != 0:
                 checked_pct += 1
                 expected_pct = ((close - prev) / prev) * 100
                 difference_pct = expected_pct - nums["PercChange"]
@@ -238,7 +238,11 @@ def main():
             traded_rows_missing_value == 0 and moved_rows_missing_change == 0 and
             moved_rows_missing_percentage == 0
         ) else "REVIEW_REQUIRED",
-        "percentage_integrity_status": "PASS" if checked_pct == reconciled_pct else "SOURCE_REPORTED_DIVERGENCES_REVIEW",
+        "percentage_integrity_status": (
+            "NOT_VERIFIABLE" if checked_pct == 0 else
+            "PASS" if checked_pct == reconciled_pct else
+            "SOURCE_REPORTED_DIVERGENCES_REVIEW"
+        ),
         "publication_rights_status": "NOT_ASSESSED",
         "publication_status": "DO_NOT_PUBLISH_PENDING_RIGHTS_AND_CLOSE_VALIDATION",
         "notes": [
@@ -248,6 +252,7 @@ def main():
             "This diagnostic audits the returned page; confirm total-count/pagination semantics before asserting universe completeness.",
             "NGX market-data redistribution terms have not been assessed.",
             "Technical retrieval PASS does not mean publication approval; data-quality checks, official-session reconciliation and redistribution rights are separate gates.",
+            "Percentage reconciliation ignores blank or non-numeric source values safely; if no numeric percentage values can be checked, percentage integrity is NOT_VERIFIABLE and data quality cannot PASS.",
             "Any percentage reconciliation mismatch is a hard data-quality failure (REVIEW_REQUIRED); a successful HTTP fetch must never produce a data-quality PASS while percentage integrity is unresolved.",
             "Percentage mismatches are retained with full price, activity and session fields for diagnosis; do not suppress or silently overwrite them.",
             "Blank Change/PercChange fields are treated as potentially normal for unchanged securities; they are required only where the displayed close differs from previous close.",
