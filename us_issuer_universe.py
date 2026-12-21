@@ -113,6 +113,7 @@ EXPLICIT_INCLUDE = {
     "YUM": "Operating-company listed equity; SEC issuer mapping present",
     "CHT": "Foreign issuer listed equity; SEC issuer mapping present",
     "CIG.C": "Listed depositary receipt representing foreign issuer equity",
+    "IRS": "Global depositary shares representing ten ordinary common shares",
     "ARR": "Mortgage REIT listed common equity",
 }
 EXPLICIT_EXCLUDE = {
@@ -120,15 +121,12 @@ EXPLICIT_EXCLUDE = {
     "BST","BSTZ","BTT","BTX","BTZ","BUI","EARN","ECAT","ECC","EFT","EIC","EOT","ETX",
     "FINS","GDV","GGZ","GNT","GRX","HQH","HQL","PIM","PMM","PMO","PPT","SOR","VLT",
     "CCZ","GJH","GJO","GJP","GJR","GJS","GJT","JBK","KTN","PYT","XFLT","ASA",
-    "EQH$A","MET$E","MS$F","NLY$F","SCE$L","SCE$M","SCE$N","STT$G","TFC$I",
+    "EQH$A","MET$E","MS$F","NLY$F","SCE$L","SCE$M","SCE$N","STT$G","TFC$I","CDZIP","MNSBP","WAFDP","TVE","HESM","NRP",
 }
 EXPLICIT_REVIEW = {
-    "HESM": "Limited partnership interests; retained for instrument-level review",
     "XFLT": "Closed-end alternative-income fund; excluded from common-equity universe",
     "CEG": "When-issued common stock; listing lifecycle requires confirmation",
     "SNDK": "When-issued common stock; listing lifecycle requires confirmation",
-    "NRP": "Limited partnership interests; outside ordinary common-stock universe",
-    "TVE": "Government-sponsored issuer; equity eligibility not established",
 }
 
 def get_text(url):
@@ -207,6 +205,18 @@ def fallback_sec_match(symbol, listing_name, all_tickers):
         return item
     return {}
 
+# Primary securities-disclosure channel overrides for federally regulated banks.
+# CIK presence is an identifier, not proof that periodic reports are filed in EDGAR.
+CURATED_ISSUER_CHANNELS = {
+    "FRBA": {"cik":"0000710507","sec_name":"FIRST BANK","channel":"FDIC"},
+    "HIFS": {"cik":"0002044671","sec_name":"HINGHAM INSTITUTION FOR SAVINGS","channel":"FDIC"},
+    "NBN": {"cik":"0000811831","sec_name":"NORTHEAST BANK","channel":"FDIC"},
+    "RCBC": {"cik":"","sec_name":"RIVER CITY BANK","channel":"FDIC"},
+    "SSBI": {"cik":"0000354204","sec_name":"SUMMIT STATE BANK","channel":"FDIC"},
+    "TOWN": {"cik":"0001092058","sec_name":"TOWNEBANK","channel":"SEC_EDGAR"},
+    "ASBH": {"cik":"","sec_name":"AMERICAN SAVINGS BANK, N.A.","channel":"OCC"},
+}
+
 def classify_security(symbol, name, etf_flag="N", sec_match=None):
     label = str(name or "").strip()
     sym = str(symbol or "").upper()
@@ -217,7 +227,7 @@ def classify_security(symbol, name, etf_flag="N", sec_match=None):
         return "REVIEW", "REVIEW_REQUIRED", EXPLICIT_REVIEW[sym]
     if re.search(r"\b(UNITS?|CORPORATE UNITS?)\b", label, re.I):
         if re.search(r"\b(LIMITED PARTNER|PARTNERSHIP)\b", label, re.I):
-            return "REVIEW", "REVIEW_REQUIRED", "Partnership units are not ordinary common shares; instrument-level policy review required"
+            return "INELIGIBLE", "EXCLUDED_NON_COMMON", "Limited-partnership unit; outside ordinary common-equity universe"
         return "INELIGIBLE", "EXCLUDED_NON_COMMON", "Unit security (including SPAC or corporate units), not common or ordinary shares"
     if re.search(r"\bDEPOSITARY SHARES?\b", label, re.I) and not DEPOSITARY_EQUITY.search(label):
         return "REVIEW", "REVIEW_REQUIRED", "Depositary shares do not identify the underlying common-equity class; verify underlying security"
@@ -263,15 +273,20 @@ def main():
         sec_match=sec.get((norm_symbol(item["symbol"]),item["exchange"]),{})
         if not sec_match:
             sec_match=fallback_sec_match(item["symbol"],item["name"],sec_all)
+        channel_info=CURATED_ISSUER_CHANNELS.get(item["symbol"].upper(),{})
+        if channel_info:
+            sec_match={**sec_match,**{k:v for k,v in channel_info.items() if k in {"cik","sec_name"}}}
         eligibility, instrument, reason=classify_security(item["symbol"],item["name"],item["etf"],sec_match)
         coverage="SEC_CIK_AVAILABLE" if sec_match.get("cik") else "NO_SEC_CIK_MAPPING"
+        reporting_channel=channel_info.get("channel","SEC_EDGAR")
         record={"symbol":item["symbol"],"company_name":item["name"],"exchange":item["exchange"],
             "market_tier":item["market_tier"],"cik":sec_match.get("cik",""),
             "sec_company_name":sec_match.get("sec_name",""),"equity_eligibility":eligibility,
             "instrument_class":instrument,"sec_coverage_status":coverage,
             "universe_status":("ELIGIBLE_SEC_COVERED" if eligibility=="ELIGIBLE" and coverage=="SEC_CIK_AVAILABLE"
                 else "ELIGIBLE_NON_SEC_MAPPED" if eligibility=="ELIGIBLE" else "REVIEW_REQUIRED" if eligibility=="REVIEW" else "EXCLUDED"),
-            "classification_reason":reason,"classification_method":("CURATED_OVERRIDE" if item["symbol"].upper() in EXPLICIT_INCLUDE or item["symbol"].upper() in EXPLICIT_EXCLUDE or item["symbol"].upper() in EXPLICIT_REVIEW else "RULE_BASED"),"listing_source":item["source"],"sec_mapping_source":sec_match.get("mapping_source",SEC_TICKERS) if sec_match else "",
+            "classification_reason":reason,"classification_method":("CURATED_OVERRIDE" if item["symbol"].upper() in EXPLICIT_INCLUDE or item["symbol"].upper() in EXPLICIT_EXCLUDE or item["symbol"].upper() in EXPLICIT_REVIEW else "RULE_BASED"),"listing_source":item["source"],"sec_mapping_source":("CURATED_REGULATORY_OVERRIDE" if channel_info else sec_match.get("mapping_source",SEC_TICKERS) if sec_match else ""),
+            "primary_filing_channel":reporting_channel,
             "retrieved_at_utc":retrieved}
         if eligibility=="ELIGIBLE": eligible.append(record)
         elif eligibility=="REVIEW": review.append(record)
@@ -279,7 +294,7 @@ def main():
 
     fields=["symbol","company_name","exchange","market_tier","cik","sec_company_name","equity_eligibility",
         "instrument_class","sec_coverage_status","universe_status","classification_reason","classification_method","listing_source",
-        "sec_mapping_source","retrieved_at_utc"]
+        "sec_mapping_source","primary_filing_channel","retrieved_at_utc"]
     def write_csv(path,rows):
         with path.open("w",newline="",encoding="utf-8") as f:
             w=csv.DictWriter(f,fieldnames=fields);w.writeheader();w.writerows(rows)
@@ -297,6 +312,7 @@ def main():
         "eligibility_by_exchange":dict(Counter(x["exchange"] for x in eligible)),
         "sec_coverage_by_status":dict(Counter(x["sec_coverage_status"] for x in eligible)),
         "sec_mapping_source_counts":dict(Counter(x["sec_mapping_source"] for x in eligible)),
+        "primary_filing_channel_counts":dict(Counter(x["primary_filing_channel"] for x in eligible)),
         "review_reasons":dict(Counter(x["classification_reason"] for x in review)),
         "coverage_warning":"Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."}
     (DATA/"us-issuer-universe-summary.json").write_text(json.dumps(summary,indent=2)+"\n",encoding="utf-8")
