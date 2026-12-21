@@ -1,32 +1,30 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:15:30+00:00",
+  "retrieved_at_utc": "2026-12-21T23:15:47+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
   "deduplicated_nyse_nasdaq_listings": 8408,
-  "eligible_listed_equity": 5531,
-  "eligible_with_sec_cik": 5524,
+  "eligible_listed_equity": 5532,
+  "eligible_with_sec_cik": 5525,
   "eligible_without_sec_cik": 7,
-  "eligible_common_equity": 5216,
+  "eligible_common_equity": 5217,
   "eligible_depositary_equity": 315,
-  "manual_review_rows": 23,
-  "excluded_non_common_rows": 2854,
+  "manual_review_rows": 21,
+  "excluded_non_common_rows": 2855,
   "eligibility_by_exchange": {
     "NASDAQ": 3626,
-    "NYSE": 1905
+    "NYSE": 1906
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5524,
+    "SEC_CIK_AVAILABLE": 5525,
     "NO_SEC_CIK_MAPPING": 7
   },
   "review_reasons": {
     "Partnership or when-issued structure requires instrument-level confirmation": 5,
     "When-issued common stock; listing lifecycle requires confirmation": 2,
     "Security type not established by exchange description or issuer mapping": 11,
-    "Investment trust/closed-end fund structure; confirm current instrument category": 1,
-    "Complex holding-company beneficial-interest structure; retain for instrument-level review": 1,
     "Limited partnership interests; retained for instrument-level review": 1,
     "Limited partnership interests; outside ordinary common-stock universe": 1,
     "Government-sponsored issuer; equity eligibility not established": 1
