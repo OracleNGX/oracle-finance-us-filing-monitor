@@ -28,15 +28,17 @@ SESSION = requests.Session()
 SESSION.headers.update({"User-Agent": UA, "Accept-Encoding": "gzip, deflate", "Accept": "text/plain,application/json,*/*"})
 
 EXCLUDE_TERMS = re.compile(
-    r"\b(ETF|ETN|ETC|FUND|TRUST UNITS|UNITS|WARRANTS?|RIGHTS?|PREFERRED|"
+    r"\b(ETF|ETN|ETC|FUND|TRUST UNITS?|UNITS?|WARRANTS?|RIGHTS?|PREFERRED|"
     r"DEPOSITARY PREFERRED|NOTES?|BONDS?|DEBENTURES?|SUBORDINATED DEBT|"
-    r"CONVERTIBLE DEBT|SUBSCRIPTION RECEIPTS?)\b", re.I
+    r"CONVERTIBLE DEBT|SUBSCRIPTION RECEIPTS?|TANGIBLE EQUITY UNITS?)\b", re.I
 )
 COMMON_TERMS = re.compile(
     r"\b(COMMON STOCK|COMMON SHARES?|CLASS [A-Z0-9]+ COMMON|"
-    r"ORDINARY SHARES?|CLASS [A-Z0-9]+ ORDINARY|ORDINARY SHARE)\b", re.I
+    r"ORDINARY SHARES?|ORDINARY SHARE|ORD SHARES?|CLASS [A-Z0-9]+ ORDINARY|"
+    r"SUBORDINATE VOTING SHARES?|LIMITED VOTING SHARES?|REGISTERED SHARES?|"
+    r"CAPITAL STOCK|CLASS [A-Z0-9]+ SHARES?|NEW YORK REGISTRY SHARES?)\b", re.I
 )
-DEPOSITARY_EQUITY = re.compile(r"\b(AMERICAN DEPOSITARY SHARES?|ADS|ADR)\b", re.I)
+DEPOSITARY_EQUITY = re.compile(r"\b(AMERICAN DEPOSITARY SHARES?|AMERICAN DEPOSITORY SHARES?|ADS|ADRs?|DEPOSITARY SHARES?)\b", re.I)
 SPECIAL_REVIEW = re.compile(r"\b(LIMITED PARTNERSHIP|PARTNERSHIP UNITS?|BENEFICIAL INTEREST|"
                             r"DEPOSITARY RECEIPTS?|TRACKING STOCK|WHEN[- ]ISSUED)\b", re.I)
 
@@ -51,7 +53,7 @@ def get_json(url):
     return r.json()
 
 def parse_pipe(text):
-    lines = [line for line in text.splitlines() if line.strip()]
+    lines = [line for line in text.splitlines() if line.strip() and not line.lstrip().startswith("File Creation Time:")]
     if not lines:
         raise RuntimeError("Empty exchange directory")
     reader = csv.DictReader(io.StringIO("\n".join(lines)), delimiter="|")
@@ -85,7 +87,7 @@ def classify_security(name, etf_flag="N"):
     if COMMON_TERMS.search(label):
         return "INCLUDE_COMMON_EQUITY", "Exchange description explicitly identifies common/ordinary shares"
     if DEPOSITARY_EQUITY.search(label):
-        return "REVIEW_REQUIRED", "Depositary security; verify underlying equity and issuer scope"
+        return "INCLUDE_DEPOSITARY_EQUITY", "Listed ADS/ADR represents underlying foreign issuer equity"
     return "REVIEW_REQUIRED", "Security description does not establish common-stock status"
 
 def main():
@@ -136,12 +138,12 @@ def main():
             "exchange": item["exchange"], "market_tier": item["market_tier"],
             "cik": sec_match.get("cik", ""),
             "sec_company_name": sec_match.get("sec_name", ""),
-            "universe_status": status if sec_match else ("SEC_CIK_MISSING" if status == "INCLUDE_COMMON_EQUITY" else status),
-            "classification_reason": reason if sec_match else reason + ("; SEC CIK mapping not found" if status == "INCLUDE_COMMON_EQUITY" else ""),
+            "universe_status": status if sec_match else ("SEC_CIK_MISSING" if status in {"INCLUDE_COMMON_EQUITY", "INCLUDE_DEPOSITARY_EQUITY"} else status),
+            "classification_reason": reason if sec_match else reason + ("; SEC CIK mapping not found" if status in {"INCLUDE_COMMON_EQUITY", "INCLUDE_DEPOSITARY_EQUITY"} else ""),
             "listing_source": item["source"], "sec_mapping_source": SEC_TICKERS,
             "retrieved_at_utc": retrieved,
         }
-        if status == "INCLUDE_COMMON_EQUITY" and sec_match:
+        if status in {"INCLUDE_COMMON_EQUITY", "INCLUDE_DEPOSITARY_EQUITY"} and sec_match:
             active.append(record)
         elif status == "EXCLUDE_NON_COMMON":
             excluded.append(record)
@@ -165,7 +167,9 @@ def main():
         "source_directories": {"nasdaq_listed_rows": len(nasdaq), "other_listed_rows": len(other)},
         "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
         "deduplicated_nyse_nasdaq_listings": len(dedup),
-        "active_common_equity_with_sec_cik": len(active),
+        "active_listed_equity_with_sec_cik": len(active),
+        "active_common_equity_with_sec_cik": sum(x["universe_status"] == "INCLUDE_COMMON_EQUITY" for x in active),
+        "active_depositary_equity_with_sec_cik": sum(x["universe_status"] == "INCLUDE_DEPOSITARY_EQUITY" for x in active),
         "manual_review_rows": len(review),
         "excluded_non_common_rows": len(excluded),
         "active_by_exchange": dict(Counter(x["exchange"] for x in active)),
