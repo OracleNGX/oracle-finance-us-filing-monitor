@@ -1,5 +1,5 @@
 {
-  "retrieved_at_utc": "2026-12-21T23:23:18+00:00",
+  "retrieved_at_utc": "2026-12-21T23:26:59+00:00",
   "source_directories": {
     "nasdaq_listed_rows": 5587,
     "other_listed_rows": 7723
@@ -20,6 +20,10 @@
   "sec_coverage_by_status": {
     "SEC_CIK_AVAILABLE": 5255,
     "NO_SEC_CIK_MAPPING": 7
+  },
+  "sec_mapping_source_counts": {
+    "https://www.sec.gov/files/company_tickers_exchange.json": 5255,
+    "": 7
   },
   "review_reasons": {
     "Partnership units are not ordinary common shares; instrument-level policy review required": 22,
