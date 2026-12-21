@@ -40,7 +40,7 @@ The SEC monitor loads only eligible listings whose `primary_filing_channel` is `
 3. Accession-URL deduplication and a bounded seen-state.
 4. Published U.S. RSS feed at `docs/oracle-us-filings.xml`.
 
-The monitor writes `data/sec-index-coverage.json` with a date-by-date status, HTTP status and matched filing count. HTTP 403 is recorded as `ACCESS_DENIED`; HTTP 404 is recorded as `NOT_PUBLISHED`. A successful workflow run is not proof of complete index coverage if any date is access-denied or unavailable. Review this audit before claiming full daily coverage.
+The monitor writes `data/sec-index-coverage.json` with a date-by-date status, HTTP status and matched filing count. A 403 for the current UTC date is recorded as `PENDING_PUBLICATION` because the daily index may not yet have been published; a 403 for an earlier date is recorded as `ACCESS_DENIED`; HTTP 404 is recorded as `NOT_PUBLISHED`; weekends are `NON_BUSINESS_DAY`. A successful workflow run is not proof of complete index coverage if any prior business date remains unavailable. Review this audit before claiming full daily coverage.
 
 ## Filing forms
 The SEC collector watches 8-K, 10-Q, 10-K, Forms 3/4/5, Schedules 13D/13G (including amendments), S-1, S-3, DEF 14A, 6-K, 20-F and 40-F.
