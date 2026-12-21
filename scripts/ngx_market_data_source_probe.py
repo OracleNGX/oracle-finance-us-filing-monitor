@@ -154,10 +154,10 @@ def main():
             # flag the row for review rather than silently rewriting either.
             # Such rows are excluded from any derived breadth calculation.
             if (row.get("PercChange") not in (None, "") and
-                    abs(((close - prev) / prev) * 100 - nums["PercChange"]) > 0.02
-                    if prev != 0 else False):
+                    nums["PercChange"] is not None and prev != 0 and
+                    abs(((close - prev) / prev) * 100 - nums["PercChange"]) > 0.02):
                 ambiguous_breadth_rows += 1
-            if row.get("Change") is not None:
+            if row.get("Change") not in (None, "") and nums["Change"] is not None:
                 checked_change += 1
                 difference = (close - prev) - nums["Change"]
                 if abs(difference) <= 0.011:
