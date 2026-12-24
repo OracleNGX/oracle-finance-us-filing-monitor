@@ -3,11 +3,461 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Thu, 24 Dec 2026 00:47:18 +0000</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 06:52:20 +0000</lastBuildDate>
+<item>
+<title>[China] 301622 | 英思特 | 投资者关系活动记录表</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742075.PDF</link>
+<description>英思特</description>
+<pubDate>Thu, 24 Dec 2026 03:40:27 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] AGLT | 13D/A | SCHEDULE 13D/A - Agility Robotics, Inc. (0002074973) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2074973/000121390026132672/0001213900-26-132672-index.htm</link>
+<description>Issuer: Agility Robotics, Inc.. Listing: AGLT / NASDAQ. Filing type: SEC Form 13D/A.</description>
+<pubDate>Thu, 24 Dec 2026 01:00:53 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ADPT | 5 | 4 - Adaptive Biotechnologies Corp (0001478320) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1478320/000178066026000026/0001780660-26-000026-index.htm</link>
+<description>Issuer: Adaptive Biotechnologies Corp. Listing: ADPT / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:42:18 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] API | 4 | 4 - Agora, Inc. (0001802883) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1802883/000119312526508951/0001193125-26-508951-index.htm</link>
+<description>Issuer: Agora, Inc.. Listing: API / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:41:56 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] OPRX | 5 | 4 - OptimizeRx Corp (0001448431) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1448431/000162828026081193/0001628280-26-081193-index.htm</link>
+<description>Issuer: OptimizeRx Corp. Listing: OPRX / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:41:17 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] OPRX | 5 | 4 - OptimizeRx Corp (0001448431) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1448431/000162828026081192/0001628280-26-081192-index.htm</link>
+<description>Issuer: OptimizeRx Corp. Listing: OPRX / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:40:57 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] HTFL | 4 | 4 - Heartflow, Inc. (0001464521) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1464521/000146452126000182/0001464521-26-000182-index.htm</link>
+<description>Issuer: Heartflow, Inc.. Listing: HTFL / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:40:30 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] OPRX | 5 | 4 - OptimizeRx Corp (0001448431) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1448431/000162828026081190/0001628280-26-081190-index.htm</link>
+<description>Issuer: OptimizeRx Corp. Listing: OPRX / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:40:23 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CMCT | 3 | 3 - Creative Media &amp; Community Trust Corp (0000908311) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/908311/000216959226000003/0002169592-26-000003-index.htm</link>
+<description>Issuer: Creative Media &amp; Community Trust Corp. Listing: CMCT / NASDAQ. Filing type: SEC Form 3.</description>
+<pubDate>Thu, 24 Dec 2026 00:25:26 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CMCT | 3 | 3 - Creative Media &amp; Community Trust Corp (0000908311) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/908311/000214161926000003/0002141619-26-000003-index.htm</link>
+<description>Issuer: Creative Media &amp; Community Trust Corp. Listing: CMCT / NASDAQ. Filing type: SEC Form 3.</description>
+<pubDate>Thu, 24 Dec 2026 00:24:34 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] PLSE | 4 | 4 - PULSE BIOSCIENCES, INC. (0001625101) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1625101/000119312526508939/0001193125-26-508939-index.htm</link>
+<description>Issuer: PULSE BIOSCIENCES, INC.. Listing: PLSE / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:23:44 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CMCT | 3 | 3 - Creative Media &amp; Community Trust Corp (0000908311) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/908311/000149854726000108/0001498547-26-000108-index.htm</link>
+<description>Issuer: Creative Media &amp; Community Trust Corp. Listing: CMCT / NASDAQ. Filing type: SEC Form 3.</description>
+<pubDate>Thu, 24 Dec 2026 00:23:42 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CMCT | 5 | 3 - Creative Media &amp; Community Trust Corp (0000908311) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/908311/000190163126000004/0001901631-26-000004-index.htm</link>
+<description>Issuer: Creative Media &amp; Community Trust Corp. Listing: CMCT / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:22:02 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] AGRO | 13D/A | SCHEDULE 13D/A - Adecoagro S.A. (0001499505) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1499505/000110465926140695/0001104659-26-140695-index.htm</link>
+<description>Issuer: Adecoagro S.A.. Listing: AGRO / NYSE. Filing type: SEC Form 13D/A.</description>
+<pubDate>Thu, 24 Dec 2026 00:20:48 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] MCHB | 4/A | 4/A - Mechanics Bancorp (0001518715) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1518715/000151871526000082/0001518715-26-000082-index.htm</link>
+<description>Issuer: Mechanics Bancorp. Listing: MCHB / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Thu, 24 Dec 2026 00:13:42 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1921865/000147793226007724/0001477932-26-007724-index.htm</link>
+<description>Issuer: ASP Isotopes Inc.. Listing: ASPI / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:13:20 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1921865/000147793226007723/0001477932-26-007723-index.htm</link>
+<description>Issuer: ASP Isotopes Inc.. Listing: ASPI / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:12:43 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1921865/000147793226007722/0001477932-26-007722-index.htm</link>
+<description>Issuer: ASP Isotopes Inc.. Listing: ASPI / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:12:11 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1921865/000147793226007721/0001477932-26-007721-index.htm</link>
+<description>Issuer: ASP Isotopes Inc.. Listing: ASPI / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:11:38 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ASPI | 4 | 4 - ASP Isotopes Inc. (0001921865) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1921865/000147793226007720/0001477932-26-007720-index.htm</link>
+<description>Issuer: ASP Isotopes Inc.. Listing: ASPI / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:10:54 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CIFR | 4 | 4 - Cipher Digital Inc. (0001819989) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1819989/000188761626000028/0001887616-26-000028-index.htm</link>
+<description>Issuer: Cipher Digital Inc.. Listing: CIFR / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:08:02 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CIFR | 4 | 4 - Cipher Digital Inc. (0001819989) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1819989/000188762726000016/0001887627-26-000016-index.htm</link>
+<description>Issuer: Cipher Digital Inc.. Listing: CIFR / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:07:26 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CIFR | 4 | 4 - Cipher Digital Inc. (0001819989) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1819989/000188762326000027/0001887623-26-000027-index.htm</link>
+<description>Issuer: Cipher Digital Inc.. Listing: CIFR / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:06:28 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001560/0001731122-26-001560-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:04:54 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ANET | 4 | 4 - Arista Networks, Inc. (0001596532) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1596532/000159653226000342/0001596532-26-000342-index.htm</link>
+<description>Issuer: Arista Networks, Inc.. Listing: ANET / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:04:43 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ANET | 4 | 4 - Arista Networks, Inc. (0001596532) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1596532/000159653226000341/0001596532-26-000341-index.htm</link>
+<description>Issuer: Arista Networks, Inc.. Listing: ANET / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:04:36 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001559/0001731122-26-001559-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:04:28 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BRSP | 5 | 4 - BrightSpire Capital, Inc. (0001717547) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1717547/000172640226000005/0001726402-26-000005-index.htm</link>
+<description>Issuer: BrightSpire Capital, Inc.. Listing: BRSP / NYSE. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:03:55 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001558/0001731122-26-001558-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:03:49 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] AVGO | 5 | 4 - Broadcom Inc. (0001730168) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1730168/000173016826000104/0001730168-26-000104-index.htm</link>
+<description>Issuer: Broadcom Inc.. Listing: AVGO / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:03:09 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 4/A | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001557/0001731122-26-001557-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Thu, 24 Dec 2026 00:03:07 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001556/0001731122-26-001556-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:02:36 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BRSP | 5 | 4 - BrightSpire Capital, Inc. (0001717547) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1717547/000136942326000005/0001369423-26-000005-index.htm</link>
+<description>Issuer: BrightSpire Capital, Inc.. Listing: BRSP / NYSE. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:02:11 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001555/0001731122-26-001555-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:02:09 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 4/A | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001554/0001731122-26-001554-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Thu, 24 Dec 2026 00:01:31 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001553/0001731122-26-001553-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:01:01 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] BRSP | 5 | 4 - BrightSpire Capital, Inc. (0001717547) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1717547/000180456526000005/0001804565-26-000005-index.htm</link>
+<description>Issuer: BrightSpire Capital, Inc.. Listing: BRSP / NYSE. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:25 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CRWD | 5 | 4 - CrowdStrike Holdings, Inc. (0001535527) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1535527/000192160226000014/0001921602-26-000014-index.htm</link>
+<description>Issuer: CrowdStrike Holdings, Inc.. Listing: CRWD / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:15 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 5 | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001552/0001731122-26-001552-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:13 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CRWD | 5 | 4 - CrowdStrike Holdings, Inc. (0001535527) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1535527/000196827026000017/0001968270-26-000017-index.htm</link>
+<description>Issuer: CrowdStrike Holdings, Inc.. Listing: CRWD / NASDAQ. Filing type: SEC Form 5.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:11 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CRWD | 4 | 4 - CrowdStrike Holdings, Inc. (0001535527) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1535527/000177856426000239/0001778564-26-000239-index.htm</link>
+<description>Issuer: CrowdStrike Holdings, Inc.. Listing: CRWD / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:10 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CRWD | 4 | 4 - CrowdStrike Holdings, Inc. (0001535527) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1535527/000177861026000031/0001778610-26-000031-index.htm</link>
+<description>Issuer: CrowdStrike Holdings, Inc.. Listing: CRWD / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:08 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SNAP | 4 | 4 - Snap Inc (0001564408) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1564408/000119312526508921/0001193125-26-508921-index.htm</link>
+<description>Issuer: Snap Inc. Listing: SNAP / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Thu, 24 Dec 2026 00:00:04 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DTST | 4/A | 4/A - Data Storage Corp (0001419951) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1419951/000173112226001551/0001731122-26-001551-index.htm</link>
+<description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Wed, 23 Dec 2026 23:59:38 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] ILAG | 13D/A | SCHEDULE 13D/A - Intelligent Living Application Group Inc. (0001814963) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1814963/000149315226058247/0001493152-26-058247-index.htm</link>
+<description>Issuer: Intelligent Living Application Group Inc.. Listing: ILAG / NASDAQ. Filing type: SEC Form 13D/A.</description>
+<pubDate>Wed, 23 Dec 2026 23:59:01 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
 <item>
 <title>[China] 301005 | 超捷股份 | 2026年12月23日投资者关系活动记录表</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742064.PDF</link>
-<description>超捷股份</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:46:27 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -17,7 +467,7 @@
 <item>
 <title>[China] 300456 | 赛微电子 | 投资者关系活动记录表</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742065.PDF</link>
-<description>赛微电子</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:37 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -27,7 +477,7 @@
 <item>
 <title>[China] 301066 | 万事利 | 国信证券股份有限公司关于杭州万事利丝绸文化股份有限公司2026年度定期现场检查报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742063.PDF</link>
-<description>万事利</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:36 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -37,7 +487,7 @@
 <item>
 <title>[China] 301616 | 浙江华业 | 董事会议事规则</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742062.PDF</link>
-<description>浙江华业</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:34 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -47,7 +497,7 @@
 <item>
 <title>[China] 301616 | 浙江华业 | 关于董事会完成换届选举及聘任高级管理人员、证券事务代表的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742061.PDF</link>
-<description>浙江华业</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:34 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -57,7 +507,7 @@
 <item>
 <title>[China] 301616 | 浙江华业 | 关于浙江华业塑料机械股份有限公司2026年第三次临时股东会之法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742060.PDF</link>
-<description>浙江华业</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:34 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -67,7 +517,7 @@
 <item>
 <title>[China] 301616 | 浙江华业 | 浙江华业塑料机械股份有限公司2026年第三次临时股东会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742059.PDF</link>
-<description>浙江华业</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:34 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -77,7 +527,7 @@
 <item>
 <title>[China] 301616 | 浙江华业 | 第三届董事会第一次会议决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742058.PDF</link>
-<description>浙江华业</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:45:34 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -87,7 +537,7 @@
 <item>
 <title>[China] 301380 | 挖金客 | 关于签订《片单合作协议》的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742056.PDF</link>
-<description>挖金客</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:42:09 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -97,7 +547,7 @@
 <item>
 <title>[China] 300308 | 中际旭创 | 投资者关系活动记录表</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742057.PDF</link>
-<description>中际旭创</description>
+<description></description>
 <pubDate>Wed, 23 Dec 2026 23:40:28 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -113,6 +563,46 @@
 <classification>Insider transactions</classification>
 <priority>P3</priority>
 <priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 600157 | 永泰能源 | 永泰能源集团股份有限公司关于董事长提议回购公司股份的提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742085.PDF</link>
+<description>永泰能源</description>
+<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 601005 | 重庆钢铁 | 关于董事长提议增加回购公司股份额度的提示性公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742080.PDF</link>
+<description>重庆钢铁</description>
+<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 600022 | 山东钢铁 | 山东钢铁股份有限公司第八届董事会第三十五次会议决议公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742079.PDF</link>
+<description>山东钢铁</description>
+<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 600022 | 山东钢铁 | 山东钢铁股份有限公司关于以集中竞价交易方式回购股份的预案</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-24/1225742078.PDF</link>
+<description>山东钢铁</description>
+<pubDate>Wed, 23 Dec 2026 16:00:00 +0000</pubDate>
+<category>China</category>
+<classification>Dividends &amp; corporate actions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
 </item>
 <item>
 <title>[China] 603061 | 金海通 | 天津金海通半导体设备股份有限公司向不特定对象发行可转换公司债券募集说明书</title>
@@ -915,7 +1405,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] OLOX | 10-Q/A | OLOX | 10-Q/A | OLOX | 10-Q/A | 10-Q/A - OLENOX INDUSTRIES INC. (0001023994)</title>
+<title>[US] OLOX | 10-Q/A | OLOX | 10-Q/A | OLOX | 10-Q/A | OLOX | 10-Q/A | 10-Q/A - OLENOX INDUSTRIES INC. (0001023994)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1023994/0001213900-26-131909.txt</link>
 <description>Issuer: OLENOX INDUSTRIES INC.. Listing: OLOX / NASDAQ. Filing type: SEC Form 10-Q/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -1625,7 +2115,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
+<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-080973.txt</link>
 <description>Issuer: Community West Bancshares. Listing: CWBC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -1635,7 +2125,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
+<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-080975.txt</link>
 <description>Issuer: Community West Bancshares. Listing: CWBC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -1645,7 +2135,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
+<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-080977.txt</link>
 <description>Issuer: Community West Bancshares. Listing: CWBC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -1655,7 +2145,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
+<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-080979.txt</link>
 <description>Issuer: Community West Bancshares. Listing: CWBC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -1665,7 +2155,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
+<title>[US] CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | CWBC | 4/A | 4/A - Community West Bancshares (0001127371)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1127371/0001628280-26-080982.txt</link>
 <description>Issuer: Community West Bancshares. Listing: CWBC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -2275,7 +2765,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] OC | 4/A | OC | 4/A | OC | 4/A | 4/A - Owens Corning (0001370946)</title>
+<title>[US] OC | 4/A | OC | 4/A | OC | 4/A | OC | 4/A | 4/A - Owens Corning (0001370946)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1370946/0001370946-26-000255.txt</link>
 <description>Issuer: Owens Corning. Listing: OC / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -2315,7 +2805,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SBLK | 4/A | SBLK | 4/A | SBLK | 4/A | 4/A - Star Bulk Carriers Corp. (0001386716)</title>
+<title>[US] SBLK | 4/A | SBLK | 4/A | SBLK | 4/A | SBLK | 4/A | 4/A - Star Bulk Carriers Corp. (0001386716)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1386716/0002011929-26-000012.txt</link>
 <description>Issuer: Star Bulk Carriers Corp.. Listing: SBLK / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -2345,7 +2835,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] OPXS | 3/A | OPXS | 3/A | OPXS | 3/A | 3/A - Optex Systems Holdings Inc (0001397016)</title>
+<title>[US] OPXS | 3/A | OPXS | 3/A | OPXS | 3/A | OPXS | 3/A | 3/A - Optex Systems Holdings Inc (0001397016)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1397016/0002170895-26-000004.txt</link>
 <description>Issuer: Optex Systems Holdings Inc. Listing: OPXS / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -3125,7 +3615,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] AZIO | S-1/A | AZIO | S-1/A | AZIO | S-1/A | S-1/A - AZIO AI HOLDINGS, INC. (0001563568)</title>
+<title>[US] AZIO | S-1/A | AZIO | S-1/A | AZIO | S-1/A | AZIO | S-1/A | S-1/A - AZIO AI HOLDINGS, INC. (0001563568)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1563568/0001437749-26-040591.txt</link>
 <description>Issuer: AZIO AI HOLDINGS, INC.. Listing: AZIO / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -3835,7 +4325,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] VREX | 4/A | VREX | 4/A | VREX | 4/A | 4/A - Varex Imaging Corp (0001681622)</title>
+<title>[US] VREX | 4/A | VREX | 4/A | VREX | 4/A | VREX | 4/A | 4/A - Varex Imaging Corp (0001681622)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1681622/0002115578-26-000007.txt</link>
 <description>Issuer: Varex Imaging Corp. Listing: VREX / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -3935,7 +4425,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] RNGR | 8-K/A | RNGR | 8-K/A | RNGR | 8-K/A | 8-K/A - Ranger Energy Services, Inc. (0001699039)</title>
+<title>[US] RNGR | 8-K/A | RNGR | 8-K/A | RNGR | 8-K/A | RNGR | 8-K/A | 8-K/A - Ranger Energy Services, Inc. (0001699039)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1699039/0001628280-26-080857.txt</link>
 <description>Issuer: Ranger Energy Services, Inc.. Listing: RNGR / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -4935,7 +5425,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ALIT | 3/A | ALIT | 3/A | ALIT | 3/A | 3/A - Alight, Inc. / Delaware (0001809104)</title>
+<title>[US] ALIT | 3/A | ALIT | 3/A | ALIT | 3/A | ALIT | 3/A | 3/A - Alight, Inc. / Delaware (0001809104)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1809104/0001628280-26-080953.txt</link>
 <description>Issuer: Alight, Inc. / Delaware. Listing: ALIT / NYSE. Filing type: SEC Form 3/A.</description>
 <pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
@@ -5073,446 +5563,6 @@
 <classification>Material developments</classification>
 <priority>P1</priority>
 <priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] AVX | 4 | 4 - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1826397/0001493152-26-057859.txt</link>
-<description>Issuer: AVAX ONE TECHNOLOGY LTD.. Listing: AVX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] AVX | 4 | 4 - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1826397/0001493152-26-057861.txt</link>
-<description>Issuer: AVAX ONE TECHNOLOGY LTD.. Listing: AVX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] AVX | 4 | 4 - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1826397/0001493152-26-057863.txt</link>
-<description>Issuer: AVAX ONE TECHNOLOGY LTD.. Listing: AVX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] AVX | 4 | 4 - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1826397/0001493152-26-057866.txt</link>
-<description>Issuer: AVAX ONE TECHNOLOGY LTD.. Listing: AVX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] HCWB | S-3 | S-3 - HCW Biologics Inc. (0001828673)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1828673/0001493152-26-057782.txt</link>
-<description>Issuer: HCW Biologics Inc.. Listing: HCWB / NASDAQ. Filing type: SEC Form S-3.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[US] BMNR | DEF 14A | DEF 14A - BITMINE IMMERSION TECHNOLOGIES, INC. (0001829311)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1829311/0001493152-26-057915.txt</link>
-<description>Issuer: BITMINE IMMERSION TECHNOLOGIES, INC.. Listing: BMNR / NYSE. Filing type: SEC Form DEF 14A.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] PHVS | 4 | 4 - Pharvaris N.V. (0001830487)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1830487/0001193125-26-506734.txt</link>
-<description>Issuer: Pharvaris N.V.. Listing: PHVS / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SOC | 8-K | 8-K - Sable Offshore Corp. (0001831481)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1831481/0001831481-26-000127.txt</link>
-<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] HELP | 4 | 4 - Helus Pharma Inc. (0001833141)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1833141/0000950103-26-019690.txt</link>
-<description>Issuer: Helus Pharma Inc.. Listing: HELP / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] HELP | 4 | 4 - Helus Pharma Inc. (0001833141)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1833141/0000950103-26-019691.txt</link>
-<description>Issuer: Helus Pharma Inc.. Listing: HELP / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] INVZ | 6-K | 6-K - Innoviz Technologies Ltd. (0001835654)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1835654/0001178913-26-005818.txt</link>
-<description>Issuer: Innoviz Technologies Ltd.. Listing: INVZ / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BETR | 4 | 4 - Better Home &amp; Finance Holding Co (0001835856)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1835856/0000908834-26-000633.txt</link>
-<description>Issuer: Better Home &amp; Finance Holding Co. Listing: BETR / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] QTEX | 6-K | 6-K - QTREX Quantum Ltd. (0001837493)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1837493/0001185185-26-006181.txt</link>
-<description>Issuer: QTREX Quantum Ltd.. Listing: QTEX / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ZJYL | 6-K | 6-K - Jin Medical International Ltd. (0001837821)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1837821/0001213900-26-131953.txt</link>
-<description>Issuer: Jin Medical International Ltd.. Listing: ZJYL / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BLSM | 4 | 4 - BlossomHill Therapeutics, Inc. (0001839970)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1839970/0002144320-26-000004.txt</link>
-<description>Issuer: BlossomHill Therapeutics, Inc.. Listing: BLSM / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] LUCK | 4 | 4 - Lucky Strike Entertainment Corp (0001840572)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1840572/0001628280-26-080994.txt</link>
-<description>Issuer: Lucky Strike Entertainment Corp. Listing: LUCK / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SOPH | 4 | 4 - SOPHiA GENETICS SA (0001840706)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1840706/0001840706-26-000390.txt</link>
-<description>Issuer: SOPHiA GENETICS SA. Listing: SOPH / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SOPH | 4 | 4 - SOPHiA GENETICS SA (0001840706)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1840706/0001840706-26-000391.txt</link>
-<description>Issuer: SOPHiA GENETICS SA. Listing: SOPH / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SOPH | 4 | 4 - SOPHiA GENETICS SA (0001840706)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1840706/0001840706-26-000392.txt</link>
-<description>Issuer: SOPHiA GENETICS SA. Listing: SOPH / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] HGTY | 4 | 4 - Hagerty, Inc. (0001840776)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1840776/0001999371-26-028333.txt</link>
-<description>Issuer: Hagerty, Inc.. Listing: HGTY / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] KTTA | 4 | 4 - Pasithea Therapeutics Corp. (0001841330)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1841330/0001104659-26-140009.txt</link>
-<description>Issuer: Pasithea Therapeutics Corp.. Listing: KTTA / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] OTLY | 6-K/A | OTLY | 6-K/A | OTLY | 6-K/A | 6-K/A - Oatly Group AB (0001843586)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1843586/0001193125-26-506854.txt</link>
-<description>Issuer: Oatly Group AB. Listing: OTLY / NASDAQ. Filing type: SEC Form 6-K/A.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] OTLY | 6-K | 6-K - Oatly Group AB (0001843586)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1843586/0001843586-26-000030.txt</link>
-<description>Issuer: Oatly Group AB. Listing: OTLY / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ESLA | 8-K | 8-K - Estrella Immunopharma, Inc. (0001844417)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1844417/0001213900-26-131998.txt</link>
-<description>Issuer: Estrella Immunopharma, Inc.. Listing: ESLA / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] ELVA | 40-F | 40-F - Electrovaya Inc. (0001844450)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1844450/0001493152-26-057934.txt</link>
-<description>Issuer: Electrovaya Inc.. Listing: ELVA / NASDAQ. Filing type: SEC Form 40-F.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Financial results</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[US] SLDP | 4 | 4 - Solid Power, Inc. (0001844862)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1844862/0001844862-26-000031.txt</link>
-<description>Issuer: Solid Power, Inc.. Listing: SLDP / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] STKE | 6-K | 6-K - SOL Strategies Inc. (0001846839)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1846839/0001062993-26-006645.txt</link>
-<description>Issuer: SOL Strategies Inc.. Listing: STKE / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] OKLO | 4 | 4 - Oklo Inc. (0001849056)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1849056/0002146790-26-000043.txt</link>
-<description>Issuer: Oklo Inc.. Listing: OKLO / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NEXN | 4 | 4 - Nexxen International Ltd. (0001849396)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1849396/0001178913-26-005852.txt</link>
-<description>Issuer: Nexxen International Ltd.. Listing: NEXN / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] GCO | 8-K | 8-K - GENESCO INC (0000018498)</title>
-<link>https://www.sec.gov/Archives/edgar/data/18498/0001193125-26-506111.txt</link>
-<description>Issuer: GENESCO INC. Listing: GCO / NYSE. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] TRUG | 4 | 4 - TruGolf Holdings, Inc. (0001857086)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1857086/0002159306-26-000002.txt</link>
-<description>Issuer: TruGolf Holdings, Inc.. Listing: TRUG / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] DNUT | 8-K | 8-K - Krispy Kreme, Inc. (0001857154)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1857154/0001857154-26-000060.txt</link>
-<description>Issuer: Krispy Kreme, Inc.. Listing: DNUT / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] AIRE | 8-K | 8-K - reAlpha Tech Corp. (0001859199)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859199/0001213900-26-131975.txt</link>
-<description>Issuer: reAlpha Tech Corp.. Listing: AIRE / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] GLXY | 8-K | 8-K - Galaxy Digital Inc. (0001859392)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859392/0001859392-26-000122.txt</link>
-<description>Issuer: Galaxy Digital Inc.. Listing: GLXY / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] ARQQ | 4 | 4 - Arqit Quantum Inc. (0001859690)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859690/0001859690-26-000205.txt</link>
-<description>Issuer: Arqit Quantum Inc.. Listing: ARQQ / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ARQQ | 4 | 4 - Arqit Quantum Inc. (0001859690)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859690/0001859690-26-000206.txt</link>
-<description>Issuer: Arqit Quantum Inc.. Listing: ARQQ / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ARQQ | 4 | 4 - Arqit Quantum Inc. (0001859690)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859690/0001859690-26-000207.txt</link>
-<description>Issuer: Arqit Quantum Inc.. Listing: ARQQ / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ARQQ | 4 | 4 - Arqit Quantum Inc. (0001859690)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859690/0001859690-26-000208.txt</link>
-<description>Issuer: Arqit Quantum Inc.. Listing: ARQQ / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ARQQ | 4 | 4 - Arqit Quantum Inc. (0001859690)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1859690/0001859690-26-000209.txt</link>
-<description>Issuer: Arqit Quantum Inc.. Listing: ARQQ / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] TVGN | 4 | 4 - Tevogen Inc. (0001860871)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1860871/0001123292-26-001719.txt</link>
-<description>Issuer: Tevogen Inc.. Listing: TVGN / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ECX | 6-K | 6-K - ECARX Holdings Inc. (0001861974)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1861974/0001628280-26-080766.txt</link>
-<description>Issuer: ECARX Holdings Inc.. Listing: ECX / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SFWL | 6-K | 6-K - SHENGFENG DEVELOPMENT Ltd (0001863218)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1863218/0001213900-26-131751.txt</link>
-<description>Issuer: SHENGFENG DEVELOPMENT Ltd. Listing: SFWL / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] INTR | 4 | 4 - Inter &amp; Co, Inc. (0001864163)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1864163/0002070979-26-000343.txt</link>
-<description>Issuer: Inter &amp; Co, Inc.. Listing: INTR / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] FLNC | 4 | 4 - Fluence Energy, Inc. (0001868941)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1868941/0001104659-26-140121.txt</link>
-<description>Issuer: Fluence Energy, Inc.. Listing: FLNC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Wed, 23 Dec 2026 07:50:16 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
 <title>[Nigeria / NGX] HBM NIGERIA PLC (HBMNG) | HBM NIGERIA PLC-CLOSED PERIOD NOTIFICATION</title>
@@ -5655,7 +5705,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] DH | 13D/A | DH | 13D/A | DH | 13D/A | SCHEDULE 13D/A - Definitive Healthcare Corp. (0001861795) (Subject)</title>
+<title>[US] DH | 13D/A | DH | 13D/A | DH | 13D/A | DH | 13D/A | SCHEDULE 13D/A - Definitive Healthcare Corp. (0001861795) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1861795/000119312526507173/0001193125-26-507173-index.htm</link>
 <description>Issuer: Definitive Healthcare Corp.. Listing: DH / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 23 Dec 2026 02:46:06 +0000</pubDate>
@@ -5665,7 +5715,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] DH | 13D/A | DH | 13D/A | DH | 13D/A | SCHEDULE 13D/A - Definitive Healthcare Corp. (0001861795) (Subject)</title>
+<title>[US] DH | 13D/A | DH | 13D/A | DH | 13D/A | DH | 13D/A | SCHEDULE 13D/A - Definitive Healthcare Corp. (0001861795) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1861795/000114036126049301/0001140361-26-049301-index.htm</link>
 <description>Issuer: Definitive Healthcare Corp.. Listing: DH / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Wed, 23 Dec 2026 02:35:16 +0000</pubDate>
@@ -9953,55 +10003,5 @@
 <classification>Regulatory &amp; other</classification>
 <priority>P4</priority>
 <priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 600549 | 厦门钨业 | 厦门钨业2026年限制性股票激励计划授予激励对象名单（修订稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225712954.PDF</link>
-<description></description>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 600549 | 厦门钨业 | 厦门钨业第十届董事会提名与薪酬考核委员会关于公司2026年限制性股票激励计划（草案修订稿）的核查意见</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225712953.PDF</link>
-<description></description>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 600549 | 厦门钨业 | 厦门钨业2026年限制性股票激励计划（草案修订稿）摘要公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225712952.PDF</link>
-<description></description>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 600549 | 厦门钨业 | 厦门钨业2026年限制性股票激励计划实施考核管理办法（修订稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225712951.PDF</link>
-<description></description>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 600549 | 厦门钨业 | 厦门钨业第十届董事会独立董事专门会议第二十次会议决议</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225712950.PDF</link>
-<description></description>
-<pubDate>Mon, 07 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
 </item>
 </channel></rss>
