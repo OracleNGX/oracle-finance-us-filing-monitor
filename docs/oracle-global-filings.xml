@@ -3,7 +3,57 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Fri, 25 Dec 2026 00:08:39 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 05:50:56 +0000</lastBuildDate>
+<item>
+<title>[China] 300015 | 爱尔眼科 | 投资者关系活动记录表</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744993.PDF</link>
+<description>爱尔眼科</description>
+<pubDate>Fri, 25 Dec 2026 03:38:35 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 301235 | 华康洁净 | 关于项目中标及收到中标通知书的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744994.PDF</link>
+<description>华康洁净</description>
+<pubDate>Fri, 25 Dec 2026 03:37:17 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 000930 | 中粮科技 | 关于公开挂牌转让所持子公司吉林中粮生化包装有限公司100%股权的进展暨完成工商变更登记备案的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744992.PDF</link>
+<description>中粮科技</description>
+<pubDate>Fri, 25 Dec 2026 03:37:15 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002815 | 崇达技术 | 关于变更持续督导保荐代表人的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744991.PDF</link>
+<description>崇达技术</description>
+<pubDate>Fri, 25 Dec 2026 03:37:14 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002416 | 爱施德 | 关于涉及诉讼的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744990.PDF</link>
+<description>爱施德</description>
+<pubDate>Thu, 24 Dec 2026 23:46:07 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
 <item>
 <title>[China] 688793 | 倍轻松 | 关于公司部分债务逾期暨股东部分股份被冻结的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-25/1225744969.PDF</link>
@@ -1575,7 +1625,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] TPCS | 4/A | TPCS | 4/A | TPCS | 4/A | 4/A - TECHPRECISION CORP (0001328792)</title>
+<title>[US] TPCS | 4/A | TPCS | 4/A | TPCS | 4/A | TPCS | 4/A | 4/A - TECHPRECISION CORP (0001328792)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1328792/0001104659-26-140680.txt</link>
 <description>Issuer: TECHPRECISION CORP. Listing: TPCS / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1785,7 +1835,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001547.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1795,7 +1845,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001549.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1805,7 +1855,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001551.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1815,7 +1865,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001552.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1825,7 +1875,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001553.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1835,7 +1885,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001554.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1845,7 +1895,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001555.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1855,7 +1905,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001556.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1865,7 +1915,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001557.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1875,7 +1925,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001558.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1885,7 +1935,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001559.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -1895,7 +1945,7 @@
 <priorityLabel>Routine</priorityLabel>
 </item>
 <item>
-<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
+<title>[US] DTST | 4/A | DTST | 4/A | DTST | 4/A | DTST | 4/A | 4/A - Data Storage Corp (0001419951)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1419951/0001731122-26-001560.txt</link>
 <description>Issuer: Data Storage Corp. Listing: DTST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -2115,7 +2165,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] CCM | 20-F/A | CCM | 20-F/A | CCM | 20-F/A | 20-F/A - Concord Medical Services Holdings Ltd (0001472072)</title>
+<title>[US] CCM | 20-F/A | CCM | 20-F/A | CCM | 20-F/A | CCM | 20-F/A | 20-F/A - Concord Medical Services Holdings Ltd (0001472072)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1472072/0001104659-26-140581.txt</link>
 <description>Issuer: Concord Medical Services Holdings Ltd. Listing: CCM / NYSE. Filing type: SEC Form 20-F/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -2295,7 +2345,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] MCHB | 4/A | MCHB | 4/A | MCHB | 4/A | 4/A - Mechanics Bancorp (0001518715)</title>
+<title>[US] MCHB | 4/A | MCHB | 4/A | MCHB | 4/A | MCHB | 4/A | 4/A - Mechanics Bancorp (0001518715)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1518715/0001518715-26-000082.txt</link>
 <description>Issuer: Mechanics Bancorp. Listing: MCHB / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -2675,7 +2725,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] TWST | 4/A | TWST | 4/A | TWST | 4/A | 4/A - Twist Bioscience Corp (0001581280)</title>
+<title>[US] TWST | 4/A | TWST | 4/A | TWST | 4/A | TWST | 4/A | 4/A - Twist Bioscience Corp (0001581280)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1581280/0001214659-26-015767.txt</link>
 <description>Issuer: Twist Bioscience Corp. Listing: TWST / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -2775,7 +2825,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SKYX | 8-K/A | SKYX | 8-K/A | SKYX | 8-K/A | 8-K/A - SKYX Platforms Corp. (0001598981)</title>
+<title>[US] SKYX | 8-K/A | SKYX | 8-K/A | SKYX | 8-K/A | SKYX | 8-K/A | 8-K/A - SKYX Platforms Corp. (0001598981)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1598981/0001493152-26-058223.txt</link>
 <description>Issuer: SKYX Platforms Corp.. Listing: SKYX / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3205,7 +3255,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] ALZN | S-3/A | ALZN | S-3/A | ALZN | S-3/A | S-3/A - Alzamend Neuro, Inc. (0001677077)</title>
+<title>[US] ALZN | S-3/A | ALZN | S-3/A | ALZN | S-3/A | ALZN | S-3/A | S-3/A - Alzamend Neuro, Inc. (0001677077)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1677077/0001214659-26-015774.txt</link>
 <description>Issuer: Alzamend Neuro, Inc.. Listing: ALZN / NASDAQ. Filing type: SEC Form S-3/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3265,7 +3315,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] JUNS | 8-K/A | JUNS | 8-K/A | JUNS | 8-K/A | 8-K/A - JUPITER NEUROSCIENCES, INC. (0001679628)</title>
+<title>[US] JUNS | 8-K/A | JUNS | 8-K/A | JUNS | 8-K/A | JUNS | 8-K/A | 8-K/A - JUPITER NEUROSCIENCES, INC. (0001679628)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1679628/0001493152-26-058190.txt</link>
 <description>Issuer: JUPITER NEUROSCIENCES, INC.. Listing: JUNS / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3635,7 +3685,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] GSHD | 10-K/A | GSHD | 10-K/A | GSHD | 10-K/A | 10-K/A - Goosehead Insurance, Inc. (0001726978)</title>
+<title>[US] GSHD | 10-K/A | GSHD | 10-K/A | GSHD | 10-K/A | GSHD | 10-K/A | 10-K/A - Goosehead Insurance, Inc. (0001726978)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000098.txt</link>
 <description>Issuer: Goosehead Insurance, Inc.. Listing: GSHD / NASDAQ. Filing type: SEC Form 10-K/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3645,7 +3695,7 @@
 <priorityLabel>Significant</priorityLabel>
 </item>
 <item>
-<title>[US] GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | 10-Q/A - Goosehead Insurance, Inc. (0001726978)</title>
+<title>[US] GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | 10-Q/A - Goosehead Insurance, Inc. (0001726978)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000099.txt</link>
 <description>Issuer: Goosehead Insurance, Inc.. Listing: GSHD / NASDAQ. Filing type: SEC Form 10-Q/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3655,7 +3705,7 @@
 <priorityLabel>Significant</priorityLabel>
 </item>
 <item>
-<title>[US] GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | 10-Q/A - Goosehead Insurance, Inc. (0001726978)</title>
+<title>[US] GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | GSHD | 10-Q/A | 10-Q/A - Goosehead Insurance, Inc. (0001726978)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000100.txt</link>
 <description>Issuer: Goosehead Insurance, Inc.. Listing: GSHD / NASDAQ. Filing type: SEC Form 10-Q/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3675,7 +3725,7 @@
 <priorityLabel>Significant</priorityLabel>
 </item>
 <item>
-<title>[US] GSHD | 8-K/A | GSHD | 8-K/A | GSHD | 8-K/A | 8-K/A - Goosehead Insurance, Inc. (0001726978)</title>
+<title>[US] GSHD | 8-K/A | GSHD | 8-K/A | GSHD | 8-K/A | GSHD | 8-K/A | 8-K/A - Goosehead Insurance, Inc. (0001726978)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1726978/0001726978-26-000095.txt</link>
 <description>Issuer: Goosehead Insurance, Inc.. Listing: GSHD / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -3805,7 +3855,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] AIR | 8-K/A | AIR | 8-K/A | AIR | 8-K/A | 8-K/A - AAR CORP (0000001750)</title>
+<title>[US] AIR | 8-K/A | AIR | 8-K/A | AIR | 8-K/A | AIR | 8-K/A | 8-K/A - AAR CORP (0000001750)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1750/0001104659-26-140617.txt</link>
 <description>Issuer: AAR CORP. Listing: AIR / NYSE. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -4515,7 +4565,7 @@
 <priorityLabel>High impact</priorityLabel>
 </item>
 <item>
-<title>[US] ONFO | S-1/A | ONFO | S-1/A | ONFO | S-1/A | S-1/A - Onfolio Holdings, Inc (0001825452)</title>
+<title>[US] ONFO | S-1/A | ONFO | S-1/A | ONFO | S-1/A | ONFO | S-1/A | S-1/A - Onfolio Holdings, Inc (0001825452)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1825452/0001213900-26-132479.txt</link>
 <description>Issuer: Onfolio Holdings, Inc. Listing: ONFO / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -4875,7 +4925,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] KITT | S-1/A | KITT | S-1/A | KITT | S-1/A | S-1/A - Nauticus Robotics, Inc. (0001849820)</title>
+<title>[US] KITT | S-1/A | KITT | S-1/A | KITT | S-1/A | KITT | S-1/A | S-1/A - Nauticus Robotics, Inc. (0001849820)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1849820/0001213900-26-132622.txt</link>
 <description>Issuer: Nauticus Robotics, Inc.. Listing: KITT / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -5185,7 +5235,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | 3/A - SuperX AI Technology Ltd (0001897087)</title>
+<title>[US] SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | 3/A - SuperX AI Technology Ltd (0001897087)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1897087/0001261351-26-000004.txt</link>
 <description>Issuer: SuperX AI Technology Ltd. Listing: SUPX / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Thu, 24 Dec 2026 07:22:34 +0000</pubDate>
@@ -5355,7 +5405,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] XWEL | 13D/A | XWEL | 13D/A | XWEL | 13D/A | SCHEDULE 13D/A - XWELL, Inc. (0001410428) (Subject)</title>
+<title>[US] XWEL | 13D/A | XWEL | 13D/A | XWEL | 13D/A | XWEL | 13D/A | SCHEDULE 13D/A - XWELL, Inc. (0001410428) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1410428/000110465926140709/0001104659-26-140709-index.htm</link>
 <description>Issuer: XWELL, Inc.. Listing: XWEL / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Thu, 24 Dec 2026 02:40:21 +0000</pubDate>
@@ -5665,7 +5715,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | 3/A - SuperX AI Technology Ltd (0001897087) (Issuer)</title>
+<title>[US] SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | SUPX | 3/A | 3/A - SuperX AI Technology Ltd (0001897087) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1897087/000126135126000004/0001261351-26-000004-index.htm</link>
 <description>Issuer: SuperX AI Technology Ltd. Listing: SUPX / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Thu, 24 Dec 2026 01:01:17 +0000</pubDate>
@@ -9953,55 +10003,5 @@
 <classification>Board &amp; governance</classification>
 <priority>P3</priority>
 <priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 300677 | 英科医疗 | 关于公司及子公司提供担保事项的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225713570.PDF</link>
-<description></description>
-<pubDate>Tue, 08 Dec 2026 09:00:09 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 300350 | 华鹏飞 | 关于使用闲置自有资金进行现金管理的进展公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225713527.PDF</link>
-<description></description>
-<pubDate>Tue, 08 Dec 2026 08:52:08 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300989 | 蕾奥规划 | 关于股东协议转让公司股份进展暨签署补充协议的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225713524.PDF</link>
-<description></description>
-<pubDate>Tue, 08 Dec 2026 08:50:10 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 301088 | 戎美股份 | 关于2026年前三季度权益分派实施的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225713493.PDF</link>
-<description></description>
-<pubDate>Tue, 08 Dec 2026 08:48:10 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 300931 | 通用电梯 | 上海市锦天城律师事务所关于通用电梯股份有限公司2024年限制性股票激励计划预留授予部分第一个归属期归属条件成就及作废部分限制性股票相关事项的法律意见书</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-08/1225713479.PDF</link>
-<description></description>
-<pubDate>Tue, 08 Dec 2026 08:48:10 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
 </item>
 </channel></rss>
