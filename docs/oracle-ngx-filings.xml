@@ -3,7 +3,13 @@
 <title>Oracle Finance — NGX Corporate Disclosures</title>
 <link>https://www.ngxgroup.com/exchange/data/corporate-disclosures/</link>
 <description>Verified issuer filings from the official Nigerian Exchange Group disclosures API.</description>
-<lastBuildDate>Fri, 25 Dec 2026 07:21:23 +0000</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 14:58:40 +0000</lastBuildDate>
+<item>
+<title>BRICLINKS AFRICA PLC (BAPLC) | BRICLINKS AFRICA PLC-NOTICE OF CHANGE OF REGISTRAR NGX</title>
+<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48549_BRICLINKS_AFRICA_PLC-NOTICE_OF_CHANGE_OF_REGISTRAR_NGX_CORPORATE_ACTIONS_DECEMBER_2026.pdf</link>
+<description>Corporate Actions | ISIN: NGBAPLC00002</description>
+<pubDate>Fri, 25 Dec 2026 07:55:05 +0000</pubDate>
+</item>
 <item>
 <title>AVA CAPITAL PLC (AVACAP) | AVA CAPITAL PLC-NOTIFICATION OF CLOSED PERIOD</title>
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/48548_AVA_CAPITAL_PLC-NOTIFICATION_OF_CLOSED_PERIOD_CORPORATE_ACTIONS_DECEMBER_2026.pdf</link>
@@ -2997,11 +3003,5 @@
 <link>https://doclib.ngxgroup.com/Financial_NewsDocs/47227_HALDANE_MCCALL_PLC-ANNOUNCEMENT_OF_COMPANY_SECRETARY_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
 <description>Corporate Actions | ISIN: NGHMCALL0004</description>
 <pubDate>Mon, 22 Jun 2026 11:20:02 +0000</pubDate>
-</item>
-<item>
-<title>DEAP CAPITAL MANAGEMENT AND TRUST PLC (DEAPCAP) | DEAP CAPITAL MANAGEMENT AND TRUST PLC-COMPANY NAME CHANGE AND CHANGE OF ADDRESS</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/47224_DEAP_CAPITAL_MANAGEMENT_AND_TRUST_PLC-COMPANY_NAME_CHANGE_AND_CHANGE_OF_ADDRESS_CORPORATE_ACTIONS_JUNE_2026.pdf</link>
-<description>Corporate Actions | ISIN: NGDEAPCAP009</description>
-<pubDate>Mon, 22 Jun 2026 11:20:00 +0000</pubDate>
 </item>
 </channel></rss>
