@@ -1,37 +1,38 @@
 {
-  "retrieved_at_utc": "2026-12-26T02:27:56+00:00",
+  "retrieved_at_utc": "2026-12-29T04:17:26+00:00",
   "source_directories": {
-    "nasdaq_listed_rows": 5586,
-    "other_listed_rows": 7718
+    "nasdaq_listed_rows": 5580,
+    "other_listed_rows": 7719
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
-  "deduplicated_nyse_nasdaq_listings": 8404,
-  "eligible_listed_equity": 5258,
-  "eligible_with_sec_cik": 5254,
-  "eligible_without_sec_cik": 4,
-  "eligible_common_equity": 4944,
-  "eligible_depositary_equity": 314,
-  "manual_review_rows": 0,
-  "excluded_non_common_rows": 3146,
+  "deduplicated_nyse_nasdaq_listings": 8399,
+  "eligible_listed_equity": 5253,
+  "eligible_with_sec_cik": 5248,
+  "eligible_without_sec_cik": 5,
+  "eligible_common_equity": 4940,
+  "eligible_depositary_equity": 313,
+  "manual_review_rows": 4,
+  "excluded_non_common_rows": 3142,
   "eligibility_by_exchange": {
-    "NASDAQ": 3379,
-    "NYSE": 1879
+    "NASDAQ": 3375,
+    "NYSE": 1878
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5254,
-    "NO_SEC_CIK_MAPPING": 4
+    "SEC_CIK_AVAILABLE": 5248,
+    "NO_SEC_CIK_MAPPING": 5
   },
   "sec_mapping_source_counts": {
-    "https://www.sec.gov/files/company_tickers_exchange.json": 5247,
-    "https://www.sec.gov/files/company_tickers.json": 2,
-    "CURATED_REGULATORY_OVERRIDE": 7,
-    "": 2
+    "https://www.sec.gov/files/company_tickers_exchange.json": 5243,
+    "": 3,
+    "CURATED_REGULATORY_OVERRIDE": 7
   },
   "primary_filing_channel_counts": {
-    "SEC_EDGAR": 5252,
+    "SEC_EDGAR": 5247,
     "FDIC": 5,
     "OCC": 1
   },
-  "review_reasons": {},
+  "review_reasons": {
+    "Partnership or when-issued structure requires instrument-level confirmation": 4
+  },
   "coverage_warning": "Exchange-directory universe is not a certified security master. SEC coverage is reported separately; non-SEC-mapped listed equities remain eligible but cannot be monitored through EDGAR until an issuer filing identity is verified."
 }
