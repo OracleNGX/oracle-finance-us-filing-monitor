@@ -1,12 +1,18 @@
 {
-  "checked_at_utc": "2026-12-28T23:07:43+00:00",
+  "checked_at_utc": "2026-12-29T04:38:05+00:00",
   "lookback_calendar_days": 8,
   "dates": [
     {
-      "date": "2026-12-28",
+      "date": "2026-12-29",
       "status": "PENDING_PUBLICATION",
       "http_status": 403,
       "matched_filings": 0
+    },
+    {
+      "date": "2026-12-28",
+      "status": "SUCCESS",
+      "http_status": 200,
+      "matched_filings": 632
     },
     {
       "date": "2026-12-27",
@@ -36,19 +42,13 @@
       "date": "2026-12-23",
       "status": "SUCCESS",
       "http_status": 200,
-      "matched_filings": 709
+      "matched_filings": 706
     },
     {
       "date": "2026-12-22",
       "status": "SUCCESS",
       "http_status": 200,
-      "matched_filings": 785
-    },
-    {
-      "date": "2026-12-21",
-      "status": "SUCCESS",
-      "http_status": 200,
-      "matched_filings": 890
+      "matched_filings": 783
     }
   ],
   "successful_dates": 3,
@@ -56,5 +56,5 @@
   "not_published_dates": 0,
   "pending_publication_dates": 1,
   "non_business_dates": 2,
-  "matched_filings": 2384
+  "matched_filings": 2121
 }
