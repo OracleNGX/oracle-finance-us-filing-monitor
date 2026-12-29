@@ -44,6 +44,12 @@ WATCH_FORMS = {
     if item.strip()
 }
 
+# Official SEC EDGAR closures; add dates only when confirmed by SEC notice.
+SEC_CLOSURES = {
+    "2026-12-24": "SEC EDGAR closed by official year-end announcement",
+    "2026-12-25": "Christmas Day — SEC EDGAR closed",
+}
+
 DATA_DIR.mkdir(parents=True, exist_ok=True)
 DOCS_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -127,6 +133,11 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         if day.weekday() >= 5:
             coverage.append({"date": day.isoformat(), "status": "NON_BUSINESS_DAY", "http_status": None, "matched_filings": 0})
             continue
+        closure_reason = SEC_CLOSURES.get(day.isoformat())
+        if closure_reason:
+            coverage.append({"date": day.isoformat(), "status": "SEC_CLOSED", "http_status": None, "matched_filings": 0, "reason": closure_reason})
+            print(f"SEC EDGAR officially closed: {day.isoformat()} ({closure_reason}); index request skipped.")
+            continue
         quarter = ((day.month - 1) // 3) + 1
         index_url = (
             f"https://www.sec.gov/Archives/edgar/daily-index/{day.year}/"
@@ -184,6 +195,7 @@ def fetch_sec_master_indexes(issuers, lookback_days=7):
         "access_denied_dates": sum(x["status"] == "ACCESS_DENIED" for x in coverage),
         "not_published_dates": sum(x["status"] == "NOT_PUBLISHED" for x in coverage),
         "pending_publication_dates": sum(x["status"] == "PENDING_PUBLICATION" for x in coverage),
+        "sec_closed_dates": sum(x["status"] == "SEC_CLOSED" for x in coverage),
         "non_business_dates": sum(x["status"] == "NON_BUSINESS_DAY" for x in coverage),
         "matched_filings": len(results),
     }, indent=2), encoding="utf-8")
