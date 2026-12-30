@@ -3,7 +3,627 @@
 <title>Oracle Finance — Global Filings Intelligence</title>
 <link>https://github.com/OracleNGX/oracle-finance-us-filing-monitor</link>
 <description>Unified corporate filings stream from US SEC, China CNINFO and Nigeria NGX monitored by Oracle Finance.</description>
-<lastBuildDate>Wed, 30 Dec 2026 01:35:51 +0000</lastBuildDate>
+<lastBuildDate>Wed, 30 Dec 2026 08:38:05 +0000</lastBuildDate>
+<item>
+<title>[US] XPOF | 13D/A | SCHEDULE 13D/A - Xponential Fitness, Inc. (0001802156) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1802156/000092189526003408/0000921895-26-003408-index.htm</link>
+<description>Issuer: Xponential Fitness, Inc.. Listing: XPOF / NYSE. Filing type: SEC Form 13D/A.</description>
+<pubDate>Wed, 30 Dec 2026 01:35:46 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CBLL | 4 | 4 - Ceribell, Inc. (0001861107) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1861107/000119312526513794/0001193125-26-513794-index.htm</link>
+<description>Issuer: Ceribell, Inc.. Listing: CBLL / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:30:03 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] FCHL | 4 | 4 - Fitness Champs Holdings Ltd (0002023796) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2023796/000149315226058638/0001493152-26-058638-index.htm</link>
+<description>Issuer: Fitness Champs Holdings Ltd. Listing: FCHL / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:24:05 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] WULF | 4 | 4 - TERAWULF INC. (0001083301) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1083301/000162828026081454/0001628280-26-081454-index.htm</link>
+<description>Issuer: TERAWULF INC.. Listing: WULF / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:15:56 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] XRPN | 4 | 4 - Evernorth Holdings Inc. (0002092592) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2092592/000114036126049789/0001140361-26-049789-index.htm</link>
+<description>Issuer: Evernorth Holdings Inc.. Listing: XRPN / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:02:09 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NN | 4 | 4 - NEXTNAV INC. (0001865631) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1865631/000155485526002534/0001554855-26-002534-index.htm</link>
+<description>Issuer: NEXTNAV INC.. Listing: NN / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:00:55 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NN | 4 | 4 - NEXTNAV INC. (0001865631) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1865631/000155485526002533/0001554855-26-002533-index.htm</link>
+<description>Issuer: NEXTNAV INC.. Listing: NN / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 01:00:14 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000135716026000004/0001357160-26-000004-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:56:59 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000184612726000004/0001846127-26-000004-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:55:48 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000157529826000003/0001575298-26-000003-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:54:25 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000200021026000009/0002000210-26-000009-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:53:26 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000184551526000009/0001845515-26-000009-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:52:39 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000200022226000011/0002000222-26-000011-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:51:28 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] SOC | 4 | 4 - Sable Offshore Corp. (0001831481) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1831481/000093948526000006/0000939485-26-000006-index.htm</link>
+<description>Issuer: Sable Offshore Corp.. Listing: SOC / NYSE. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:49:56 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] KNTK | 13D/A | SCHEDULE 13D/A - Kinetik Holdings Inc. (0001692787) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1692787/000090514826005456/0000905148-26-005456-index.htm</link>
+<description>Issuer: Kinetik Holdings Inc.. Listing: KNTK / NYSE. Filing type: SEC Form 13D/A.</description>
+<pubDate>Wed, 30 Dec 2026 00:45:53 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NEUP | 4 | 4 - Neuphoria Therapeutics Inc. (0001191070) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1191070/000121390026133676/0001213900-26-133676-index.htm</link>
+<description>Issuer: Neuphoria Therapeutics Inc.. Listing: NEUP / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:35:18 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NEUP | 4 | 4 - Neuphoria Therapeutics Inc. (0001191070) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1191070/000121390026133675/0001213900-26-133675-index.htm</link>
+<description>Issuer: Neuphoria Therapeutics Inc.. Listing: NEUP / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:34:57 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NEUP | 4 | 4 - Neuphoria Therapeutics Inc. (0001191070) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1191070/000121390026133674/0001213900-26-133674-index.htm</link>
+<description>Issuer: Neuphoria Therapeutics Inc.. Listing: NEUP / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:34:33 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NEUP | 4 | 4 - Neuphoria Therapeutics Inc. (0001191070) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1191070/000121390026133673/0001213900-26-133673-index.htm</link>
+<description>Issuer: Neuphoria Therapeutics Inc.. Listing: NEUP / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:34:12 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] NEUP | 4 | 4 - Neuphoria Therapeutics Inc. (0001191070) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1191070/000121390026133672/0001213900-26-133672-index.htm</link>
+<description>Issuer: Neuphoria Therapeutics Inc.. Listing: NEUP / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:33:51 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] EXFY | 4 | 4 - Expensify, Inc. (0001476840) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1476840/000189119726000020/0001891197-26-000020-index.htm</link>
+<description>Issuer: Expensify, Inc.. Listing: EXFY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:32:56 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] EXFY | 4 | 4 - Expensify, Inc. (0001476840) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1476840/000210445626000029/0002104456-26-000029-index.htm</link>
+<description>Issuer: Expensify, Inc.. Listing: EXFY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:32:48 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] EXFY | 4 | 4 - Expensify, Inc. (0001476840) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1476840/000189268226000035/0001892682-26-000035-index.htm</link>
+<description>Issuer: Expensify, Inc.. Listing: EXFY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:32:40 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] EXFY | 4 | 4 - Expensify, Inc. (0001476840) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1476840/000189106126000023/0001891061-26-000023-index.htm</link>
+<description>Issuer: Expensify, Inc.. Listing: EXFY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:32:32 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] EXFY | 4 | 4 - Expensify, Inc. (0001476840) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1476840/000189186226000022/0001891862-26-000022-index.htm</link>
+<description>Issuer: Expensify, Inc.. Listing: EXFY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:32:26 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 公司会计师事务所选聘制度（待股东会审议）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756541.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 公司关于发行股份及支付现金购买资产暨关联交易报告书（草案）（修订稿）修订说明的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756540.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 成都新潮传媒集团股份有限公司审计报告（2024年至2026年9月）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756539.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 国泰海通证券股份有限公司关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产暨关联交易之独立财务顾问报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756538.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 华泰联合证券有限责任公司关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产暨关联交易之独立财务顾问报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756537.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 分众传媒信息技术股份有限公司备考审阅报告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756536.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 独立董事2026年第八次专门会议决议</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756535.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 分众传媒信息技术股份有限公司发行股份及支付现金购买资产暨关联交易报告书（草案）摘要（修订稿）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756534.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 分众传媒信息技术股份有限公司发行股份及支付现金购买资产暨关联交易报告书（草案）（修订稿）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756533.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 立信会计师事务所（特殊普通合伙）关于深圳证券交易所《关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产申请的审核问询函》之回复</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756532.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 国泰海通证券股份有限公司、华泰联合证券有限责任公司关于深圳证券交易所《关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产申请的审核问询函》回复之核查意见</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756531.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 中联资产评估咨询（上海）有限公司关于深圳证券交易所《关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产申请的审核问询函》之回复</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756530.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 北京市通商律师事务所关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产暨关联交易之补充法律意见书（三）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756529.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 分众传媒信息技术股份有限公司关于深圳证券交易所《关于分众传媒信息技术股份有限公司发行股份及支付现金购买资产申请的审核问询函》之回复（修订稿）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756528.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Mergers &amp; acquisitions</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 公司关于延长第一期员工持股计划存续期的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756527.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 公司关于2027年度日常关联交易预计的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756526.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002027 | 分众传媒 | 公司第九届董事会第十七次会议决议公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756525.PDF</link>
+<description>分众传媒</description>
+<pubDate>Wed, 30 Dec 2026 00:18:58 +0000</pubDate>
+<category>China</category>
+<classification>Board &amp; governance</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] CRDO | 4 | 4 - Credo Technology Group Holding Ltd (0001807794) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1807794/000162828026081452/0001628280-26-081452-index.htm</link>
+<description>Issuer: Credo Technology Group Holding Ltd. Listing: CRDO / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:17:53 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DLTR | 4/A | 4/A - DOLLAR TREE, INC. (0000935703) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/935703/000093570326000150/0000935703-26-000150-index.htm</link>
+<description>Issuer: DOLLAR TREE, INC.. Listing: DLTR / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Wed, 30 Dec 2026 00:17:41 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] PAVM | 4 | 4 - PAVmed Inc. (0001624326) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1624326/000110465926141426/0001104659-26-141426-index.htm</link>
+<description>Issuer: PAVmed Inc.. Listing: PAVM / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:09:34 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] LONA | 4 | 144 - LeonaBio, Inc. (0001620463) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1620463/000160483426000010/0001604834-26-000010-index.htm</link>
+<description>Issuer: LeonaBio, Inc.. Listing: LONA / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:07:00 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GYGY | 4 | 4 - Game Your Game Inc. (0002111846) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2111846/000121390026133659/0001213900-26-133659-index.htm</link>
+<description>Issuer: Game Your Game Inc.. Listing: GYGY / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Wed, 30 Dec 2026 00:00:32 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] LFTO | 4 | 4 - Liftoff Mobile, Inc. (0001850351) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1850351/000210830026000006/0002108300-26-000006-index.htm</link>
+<description>Issuer: Liftoff Mobile, Inc.. Listing: LFTO / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:57:59 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] LFTO | 4/A | 4/A - Liftoff Mobile, Inc. (0001850351) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1850351/000210830026000004/0002108300-26-000004-index.htm</link>
+<description>Issuer: Liftoff Mobile, Inc.. Listing: LFTO / NASDAQ. Filing type: SEC Form 4/A.</description>
+<pubDate>Tue, 29 Dec 2026 23:57:28 +0000</pubDate>
+<category>US</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 002547 | *ST春兴 | 关于公司对苏州工业园区卡恩联特科技有限公司应收债权的进展公告（四）</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756515.PDF</link>
+<description>*ST春兴</description>
+<pubDate>Tue, 29 Dec 2026 23:56:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[China] 300450 | 先导智能 | H股公告-翌日披露报表</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756514.PDF</link>
+<description>先导智能</description>
+<pubDate>Tue, 29 Dec 2026 23:56:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
+<item>
+<title>[US] ULCC | 4 | 4 - Frontier Group Holdings, Inc. (0001670076) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1670076/000090445426000671/0000904454-26-000671-index.htm</link>
+<description>Issuer: Frontier Group Holdings, Inc.. Listing: ULCC / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:53:52 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GOW | 4 | 4 - GOWell Energy Technology (0002097702) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2097702/000121390026133654/0001213900-26-133654-index.htm</link>
+<description>Issuer: GOWell Energy Technology. Listing: GOW / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:52:57 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GOW | 4 | 4 - GOWell Energy Technology (0002097702) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2097702/000121390026133653/0001213900-26-133653-index.htm</link>
+<description>Issuer: GOWell Energy Technology. Listing: GOW / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:52:43 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GOW | 4 | 4 - GOWell Energy Technology (0002097702) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2097702/000121390026133652/0001213900-26-133652-index.htm</link>
+<description>Issuer: GOWell Energy Technology. Listing: GOW / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:52:30 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 002130 | 沃尔核材 | 关于控股子公司申请向不特定合格投资者公开发行股票并在北京证券交易所上市的进展公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756516.PDF</link>
+<description>沃尔核材</description>
+<pubDate>Tue, 29 Dec 2026 23:52:18 +0000</pubDate>
+<category>China</category>
+<classification>Capital raising &amp; offers</classification>
+<priority>P2</priority>
+<priorityLabel>Significant</priorityLabel>
+</item>
+<item>
+<title>[US] YARW | 4 | 4 - Yarrow Bioscience, Inc. (0001566044) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1566044/000110465926141424/0001104659-26-141424-index.htm</link>
+<description>Issuer: Yarrow Bioscience, Inc.. Listing: YARW / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:52:12 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] GOW | 4 | 4 - GOWell Energy Technology (0002097702) (Issuer)</title>
+<link>https://www.sec.gov/Archives/edgar/data/2097702/000121390026133651/0001213900-26-133651-index.htm</link>
+<description>Issuer: GOWell Energy Technology. Listing: GOW / NASDAQ. Filing type: SEC Form 4.</description>
+<pubDate>Tue, 29 Dec 2026 23:52:07 +0000</pubDate>
+<category>US</category>
+<classification>Insider transactions</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] ULCC | 13G/A | SCHEDULE 13G/A - Frontier Group Holdings, Inc. (0001670076) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1670076/000090445426000669/0000904454-26-000669-index.htm</link>
+<description>Issuer: Frontier Group Holdings, Inc.. Listing: ULCC / NASDAQ. Filing type: SEC Form 13G/A.</description>
+<pubDate>Tue, 29 Dec 2026 23:49:44 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[US] DFDV | 13D/A | SCHEDULE 13D/A - DeFi Development Corp. (0001805526) (Subject)</title>
+<link>https://www.sec.gov/Archives/edgar/data/1805526/000121390026133649/0001213900-26-133649-index.htm</link>
+<description>Issuer: DeFi Development Corp.. Listing: DFDV / NASDAQ. Filing type: SEC Form 13D/A.</description>
+<pubDate>Tue, 29 Dec 2026 23:48:56 +0000</pubDate>
+<category>US</category>
+<classification>Ownership &amp; control disclosures</classification>
+<priority>P3</priority>
+<priorityLabel>Monitoring</priorityLabel>
+</item>
+<item>
+<title>[China] 300192 | 科德教育 | 关于对外投资进展暨重大诉讼的公告</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756511.PDF</link>
+<description>科德教育</description>
+<pubDate>Tue, 29 Dec 2026 23:42:08 +0000</pubDate>
+<category>China</category>
+<classification>Material developments</classification>
+<priority>P1</priority>
+<priorityLabel>High impact</priorityLabel>
+</item>
+<item>
+<title>[China] 002992 | 宝明科技 | 投资者关系活动记录表</title>
+<link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756512.PDF</link>
+<description>宝明科技</description>
+<pubDate>Tue, 29 Dec 2026 23:40:10 +0000</pubDate>
+<category>China</category>
+<classification>Regulatory &amp; other</classification>
+<priority>P4</priority>
+<priorityLabel>Routine</priorityLabel>
+</item>
 <item>
 <title>[US] NXST | 4 | 4 - NEXSTAR MEDIA GROUP, INC. (0001142417) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1142417/000119312526513282/0001193125-26-513282-index.htm</link>
@@ -57,7 +677,7 @@
 <item>
 <title>[China] 600340 | *ST华幸 | 华夏幸福基业股份有限公司详式权益变动报告书（杭州骋风而今）</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756421.PDF</link>
-<description>*ST华幸</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -67,7 +687,7 @@
 <item>
 <title>[China] 600340 | *ST华幸 | 中天国富证券有限公司关于华夏幸福基业股份有限公司详式权益变动报告书之财务顾问核查意见</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756420.PDF</link>
-<description>*ST华幸</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -77,7 +697,7 @@
 <item>
 <title>[China] 600340 | *ST华幸 | 华夏幸福基业股份有限公司关于股东权益变动暨控股股东及实际控制人拟发生变更的提示性公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756419.PDF</link>
-<description>*ST华幸</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -87,7 +707,7 @@
 <item>
 <title>[China] 600340 | *ST华幸 | 华夏幸福基业股份有限公司简式权益变动报告书（华夏控股）</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756418.PDF</link>
-<description>*ST华幸</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -97,7 +717,7 @@
 <item>
 <title>[China] 600340 | *ST华幸 | 华夏幸福基业股份有限公司简式权益变动报告书（平安人寿）</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756417.PDF</link>
-<description>*ST华幸</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -107,7 +727,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司总经理办公会议事规则</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756399.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -117,7 +737,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司关于以集中竞价交易方式回购公司股份方案的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756398.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Dividends &amp; corporate actions</classification>
@@ -127,7 +747,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司2026年第二次临时股东会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756397.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -137,7 +757,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司董事会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756396.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -147,7 +767,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司产权管理制度</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756395.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -157,7 +777,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 北京市竞天公诚（深圳）律师事务所关于辽宁港口股份有限公司2026年第二次临时股东会的法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756394.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -167,7 +787,7 @@
 <item>
 <title>[China] 601880 | 辽港股份 | 辽宁港口股份有限公司内部审计管理制度</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756393.PDF</link>
-<description>辽港股份</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -177,7 +797,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 安徽天禾律师事务所关于四创电子2026年第三次临时股东会法律意见书</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756385.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -187,7 +807,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 四创电子关于召开2027年第一次临时股东会的通知</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756384.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -197,7 +817,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 四创电子关于公司与控股股东中电博微电子科技有限公司进行资产置换暨关联交易的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756383.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -207,7 +827,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 合肥博微电气科技有限公司审计报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756382.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -217,7 +837,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 合肥博微电气科技有限公司股东全部权益价值资产评估报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756381.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -227,7 +847,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 安徽博微长安电子有限公司审计报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756380.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -237,7 +857,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 安徽博微长安电子有限公司股东全部权益价值资产评估报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756379.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -247,7 +867,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 四创电子八届二十一次董事会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756378.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -257,7 +877,7 @@
 <item>
 <title>[China] 600990 | 四创电子 | 四创电子2026年第三次临时股东会决议公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756377.PDF</link>
-<description>四创电子</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -267,7 +887,7 @@
 <item>
 <title>[China] 603169 | 兰石重装 | 甘肃国投关于对《兰石重装股票交易异常波动问询函》的回函</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756322.PDF</link>
-<description>兰石重装</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Material developments</classification>
@@ -277,7 +897,7 @@
 <item>
 <title>[China] 603169 | 兰石重装 | 兰石集团关于对兰石重装股票异常波动的问询函的回函</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756321.PDF</link>
-<description>兰石重装</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Material developments</classification>
@@ -287,7 +907,7 @@
 <item>
 <title>[China] 603169 | 兰石重装 | 兰石重装股票交易异常波动公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756320.PDF</link>
-<description>兰石重装</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -297,7 +917,7 @@
 <item>
 <title>[China] 601777 | 千里科技 | 重庆千里科技股份有限公司关于控股股东满江红基金延长存续期进展的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756291.PDF</link>
-<description>千里科技</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -307,7 +927,7 @@
 <item>
 <title>[China] 600196 | 复星医药 | 复星医药关于控股子公司药品拟中选集中带量采购（单克隆抗体类）的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756268.PDF</link>
-<description>复星医药</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -317,7 +937,7 @@
 <item>
 <title>[China] 603516 | 淳中科技 | 北京淳中科技股份有限公司关于上海证券交易所对公司关联交易事项的问询函的回复公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756260.PDF</link>
-<description>淳中科技</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Material developments</classification>
@@ -327,7 +947,7 @@
 <item>
 <title>[China] 000929 | 兰州黄河 | 关于2027年度高级管理人员薪酬方案的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756252.PDF</link>
-<description>兰州黄河</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Board &amp; governance</classification>
@@ -337,7 +957,7 @@
 <item>
 <title>[China] 000929 | 兰州黄河 | 募集资金管理制度</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756251.PDF</link>
-<description>兰州黄河</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Capital raising &amp; offers</classification>
@@ -347,7 +967,7 @@
 <item>
 <title>[China] 000929 | 兰州黄河 | 关于认购对象及其一致行动人承诺特定期间不减持公司股票的公告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-30/1225756250.PDF</link>
-<description>兰州黄河</description>
+<description></description>
 <pubDate>Tue, 29 Dec 2026 16:00:00 +0000</pubDate>
 <category>China</category>
 <classification>Regulatory &amp; other</classification>
@@ -2515,7 +3135,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BNC | 4/A | BNC | 4/A | BNC | 4/A | BNC | 4/A | 4/A - BNB Standard Corp (0001482541)</title>
+<title>[US] BNC | 4/A | BNC | 4/A | BNC | 4/A | BNC | 4/A | BNC | 4/A | 4/A - BNB Standard Corp (0001482541)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1482541/0000921895-26-003402.txt</link>
 <description>Issuer: BNB Standard Corp. Listing: BNC / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
@@ -2805,7 +3425,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ISPC | S-1/A | ISPC | S-1/A | ISPC | S-1/A | ISPC | S-1/A | S-1/A - iSpecimen Inc. (0001558569)</title>
+<title>[US] ISPC | S-1/A | ISPC | S-1/A | ISPC | S-1/A | ISPC | S-1/A | ISPC | S-1/A | S-1/A - iSpecimen Inc. (0001558569)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1558569/0001213900-26-133161.txt</link>
 <description>Issuer: iSpecimen Inc.. Listing: ISPC / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
@@ -3215,7 +3835,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] AVRX | 3/A | AVRX | 3/A | AVRX | 3/A | AVRX | 3/A | 3/A - Avere Therapeutics, Inc. (0001661059)</title>
+<title>[US] AVRX | 3/A | AVRX | 3/A | AVRX | 3/A | AVRX | 3/A | AVRX | 3/A | 3/A - Avere Therapeutics, Inc. (0001661059)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1661059/0001193125-26-509212.txt</link>
 <description>Issuer: Avere Therapeutics, Inc.. Listing: AVRX / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
@@ -3865,7 +4485,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] BSVN | S-3/A | BSVN | S-3/A | BSVN | S-3/A | BSVN | S-3/A | S-3/A - Bank7 Corp. (0001746129)</title>
+<title>[US] BSVN | S-3/A | BSVN | S-3/A | BSVN | S-3/A | BSVN | S-3/A | BSVN | S-3/A | S-3/A - Bank7 Corp. (0001746129)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1746129/0001140361-26-049664.txt</link>
 <description>Issuer: Bank7 Corp.. Listing: BSVN / NASDAQ. Filing type: SEC Form S-3/A.</description>
 <pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
@@ -4435,7 +5055,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] AVX | 4/A | AVX | 4/A | AVX | 4/A | AVX | 4/A | 4/A - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
+<title>[US] AVX | 4/A | AVX | 4/A | AVX | 4/A | AVX | 4/A | AVX | 4/A | 4/A - AVAX ONE TECHNOLOGY LTD. (0001826397)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1826397/0001493152-26-058277.txt</link>
 <description>Issuer: AVAX ONE TECHNOLOGY LTD.. Listing: AVX / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
@@ -4885,406 +5505,6 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] PMEC | 4 | 4 - Primech Holdings Ltd (0001891944)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1891944/0001213900-26-132703.txt</link>
-<description>Issuer: Primech Holdings Ltd. Listing: PMEC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] PMEC | 4 | 4 - Primech Holdings Ltd (0001891944)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1891944/0001213900-26-132711.txt</link>
-<description>Issuer: Primech Holdings Ltd. Listing: PMEC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] PMEC | 4 | 4 - Primech Holdings Ltd (0001891944)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1891944/0001213900-26-132722.txt</link>
-<description>Issuer: Primech Holdings Ltd. Listing: PMEC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] PMEC | 4 | 4 - Primech Holdings Ltd (0001891944)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1891944/0001213900-26-132725.txt</link>
-<description>Issuer: Primech Holdings Ltd. Listing: PMEC / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] MSS | 8-K | 8-K - Maison Solutions Inc. (0001892292)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1892292/0001213900-26-133086.txt</link>
-<description>Issuer: Maison Solutions Inc.. Listing: MSS / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] MSS | 8-K | 8-K - Maison Solutions Inc. (0001892292)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1892292/0001213900-26-133097.txt</link>
-<description>Issuer: Maison Solutions Inc.. Listing: MSS / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] CMND | 6-K | 6-K - Clearmind Medicine Inc. (0001892500)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1892500/0001213900-26-132763.txt</link>
-<description>Issuer: Clearmind Medicine Inc.. Listing: CMND / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENGY | 8-K | 8-K - Expion Energy, Inc. (0001894954)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1894954/0001903596-26-000463.txt</link>
-<description>Issuer: Expion Energy, Inc.. Listing: ENGY / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081251.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081270.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081277.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081302.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081317.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] IPX | 4 | 4 - IPERIONX Ltd (0001898601)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898601/0001628280-26-081323.txt</link>
-<description>Issuer: IPERIONX Ltd. Listing: IPX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] MOB | 6-K | 6-K - Mobilicom Ltd (0001898643)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1898643/0001213900-26-132767.txt</link>
-<description>Issuer: Mobilicom Ltd. Listing: MOB / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] UCFI | 8-K | 8-K - CN Healthy Food Tech Group Corp. (0001901203)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901203/0001213900-26-133017.txt</link>
-<description>Issuer: CN Healthy Food Tech Group Corp.. Listing: UCFI / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] BRNX | 4 | 4 - BRENX LTD. (0001901215)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132925.txt</link>
-<description>Issuer: BRENX LTD.. Listing: BRNX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BRNX | 4 | 4 - BRENX LTD. (0001901215)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132926.txt</link>
-<description>Issuer: BRENX LTD.. Listing: BRNX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] BRNX | 4 | 4 - BRENX LTD. (0001901215)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901215/0001213900-26-132927.txt</link>
-<description>Issuer: BRENX LTD.. Listing: BRNX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NYAX | 4 | 4 - Nayax Ltd. (0001901279)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901279/0001976408-26-001077.txt</link>
-<description>Issuer: Nayax Ltd.. Listing: NYAX / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NYAX | 6-K | 6-K - Nayax Ltd. (0001901279)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901279/0001178913-26-005882.txt</link>
-<description>Issuer: Nayax Ltd.. Listing: NYAX / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NYAX | 6-K | 6-K - Nayax Ltd. (0001901279)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1901279/0001178913-26-005899.txt</link>
-<description>Issuer: Nayax Ltd.. Listing: NYAX / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] AFRI | 6-K | 6-K - Forafric Global PLC (0001903870)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1903870/0001493152-26-058319.txt</link>
-<description>Issuer: Forafric Global PLC. Listing: AFRI / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] MIRA | 8-K | 8-K - MIRA PHARMACEUTICALS, INC. (0001904286)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1904286/0001493152-26-058327.txt</link>
-<description>Issuer: MIRA PHARMACEUTICALS, INC.. Listing: MIRA / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] INTJ | 6-K | 6-K - Intelligent Group Ltd (0001916416)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1916416/0001213900-26-132807.txt</link>
-<description>Issuer: Intelligent Group Ltd. Listing: INTJ / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ASST | 8-K | 8-K - Strive, Inc. (0001920406)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1920406/0001628280-26-081212.txt</link>
-<description>Issuer: Strive, Inc.. Listing: ASST / NASDAQ. Filing type: SEC Form 8-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[US] LANV | 6-K | 6-K - Lanvin Group Holdings Ltd (0001922097)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922097/0001104659-26-140994.txt</link>
-<description>Issuer: Lanvin Group Holdings Ltd. Listing: LANV / NYSE. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4/A | ENLT | 4/A | ENLT | 4/A | ENLT | 4/A | 4/A - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001081.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4/A.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4/A | ENLT | 4/A | ENLT | 4/A | ENLT | 4/A | 4/A - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001082.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4/A.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001070.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001071.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001072.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001073.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001074.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] ENLT | 4 | 4 - Enlight Renewable Energy Ltd. (0001922641)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1922641/0001976408-26-001076.txt</link>
-<description>Issuer: Enlight Renewable Energy Ltd.. Listing: ENLT / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] NNE | 4 | 4 - Nano Nuclear Energy Inc. (0001923891)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1923891/0001493152-26-058473.txt</link>
-<description>Issuer: Nano Nuclear Energy Inc.. Listing: NNE / NASDAQ. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] GDHG | 6-K | 6-K - GOLDEN HEAVEN GROUP HOLDINGS LTD. (0001928340)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1928340/0001213900-26-133124.txt</link>
-<description>Issuer: GOLDEN HEAVEN GROUP HOLDINGS LTD.. Listing: GDHG / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] SLMT | 6-K | 6-K - Solmate Infrastructure PLC (0001939965)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1939965/0001213900-26-133089.txt</link>
-<description>Issuer: Solmate Infrastructure PLC. Listing: SLMT / NASDAQ. Filing type: SEC Form 6-K.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Foreign issuer disclosures</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] RBRK | 4 | 4 - Rubrik, Inc. (0001943896)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1943896/0001685768-26-000005.txt</link>
-<description>Issuer: Rubrik, Inc.. Listing: RBRK / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[US] RBRK | 4 | 4 - Rubrik, Inc. (0001943896)</title>
-<link>https://www.sec.gov/Archives/edgar/data/1943896/0002019143-26-000031.txt</link>
-<description>Issuer: Rubrik, Inc.. Listing: RBRK / NYSE. Filing type: SEC Form 4.</description>
-<pubDate>Tue, 29 Dec 2026 04:38:03 +0000</pubDate>
-<category>US</category>
-<classification>Insider transactions</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
 <title>[China] 001221 | 悍高集团 | 悍高集团股份有限公司最近三年的财务报告及其审计报告以及最近一期的财务报告</title>
 <link>https://static.cninfo.com.cn/finalpage/2026-12-29/1225753011.PDF</link>
 <description></description>
@@ -5445,7 +5665,7 @@
 <priorityLabel>Monitoring</priorityLabel>
 </item>
 <item>
-<title>[US] ELRY | 13D/A | ELRY | 13D/A | ELRY | 13D/A | ELRY | 13D/A | SCHEDULE 13D/A - Elroy Air, Inc. (0002088805) (Subject)</title>
+<title>[US] ELRY | 13D/A | ELRY | 13D/A | ELRY | 13D/A | ELRY | 13D/A | ELRY | 13D/A | SCHEDULE 13D/A - Elroy Air, Inc. (0002088805) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2088805/000121390026133288/0001213900-26-133288-index.htm</link>
 <description>Issuer: Elroy Air, Inc.. Listing: ELRY / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Tue, 29 Dec 2026 02:08:29 +0000</pubDate>
@@ -9783,225 +10003,5 @@
 <classification>Board &amp; governance</classification>
 <priority>P3</priority>
 <priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 002024 | ST易购 | 关于公司股票存在可能因股价低于面值被终止上市的风险提示公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-22/1225737656.PDF</link>
-<description></description>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Material developments</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 600569 | 安阳钢铁 | 安阳钢铁股份有限公司关于动产浮动抵押购买进口铁矿石的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-22/1225737654.PDF</link>
-<description></description>
-<pubDate>Mon, 21 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[Nigeria / NGX] GUINNESS NIGERIA PLC (GUINNESS) | GUINNESS NIGERIA PLC-GUINNESS NIGERIA PLC. - NOTICE OF CHANGE OF EXECUTIVE DIRECTOR</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48529_GUINNESS_NIGERIA_PLC-GUINNESS_NIGERIA_PLC._-_NOTICE_OF_CHANGE_OF_EXECUTIVE_DIRECTOR_CORPORATE_ACTIONS_DECEMBER_2026.pdf</link>
-<description>Corporate Actions | ISIN: NGGUINNESS07</description>
-<pubDate>Mon, 21 Dec 2026 14:25:03 +0000</pubDate>
-<category>Nigeria / NGX</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[Nigeria / NGX] MTN Nigeria Communications Plc (MTNN) | MTN NIGERIA COMMUNICATIONS PLC- NOTICES OF BOARD MEETING (BM) - NOTICE</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/48527_MTN_NIGERIA_COMMUNICATIONS_PLC-_NOTICES_OF_BOARD_MEETING_(BM)_-_NOTICE_BOARD_MEETING_(BM)_DECEMBER_2026.pdf</link>
-<description>Board Meeting (BM) | ISIN: NGMTNN000002</description>
-<pubDate>Mon, 21 Dec 2026 08:45:07 +0000</pubDate>
-<category>Nigeria / NGX</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[Nigeria / NGX] TRANS-NATIONWIDE EXPRESS PLC. (TRANSEXPR) | TRANS-NATIONWIDE EXPRESS PLC. EARNINGFORCAST</title>
-<link>https://doclib.ngxgroup.com/Financial_NewsDocs/171_TRANEX_FIRST_QUARTER_FORECAST_.pdf</link>
-<description>EarningForcast | ISIN: NGTRANSEXPR4</description>
-<pubDate>Wed, 09 Dec 2026 19:15:04 +0000</pubDate>
-<category>Nigeria / NGX</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 900948 | 伊泰Ｂ股 | 内蒙古伊泰煤炭股份有限公司关于与内蒙古伊泰财务有限公司续签《金融服务框架协议》暨关联交易的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717602.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 900948 | 伊泰Ｂ股 | 内蒙古伊泰煤炭股份有限公司关于放弃对内蒙古伊泰广联煤化有限责任公司70%股权行使优先购买权暨关联交易的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717601.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 900948 | 伊泰Ｂ股 | 内蒙古伊泰煤炭股份有限公司关于预计2027-2029年度日常关联交易上限的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717600.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 900948 | 伊泰Ｂ股 | 内蒙古伊泰煤炭股份有限公司关于召开2026年第四次临时股东会的通知</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717599.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 900948 | 伊泰Ｂ股 | 内蒙古伊泰煤炭股份有限公司第十届董事会第四次会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717598.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603843 | *ST正平 | 正平股份第五届董事会第二十四次（临时）会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717573.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603843 | *ST正平 | 正平股份关于董事会换届选举的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717572.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603843 | *ST正平 | 正平股份独立董事提名人声明及候选人声明公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717571.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603843 | *ST正平 | 正平股份2026年第一次临时股东会通知</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717570.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603468 | 津富士达 | 第二届董事会第十次会议决议公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717559.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Board &amp; governance</classification>
-<priority>P3</priority>
-<priorityLabel>Monitoring</priorityLabel>
-</item>
-<item>
-<title>[China] 603468 | 津富士达 | 未来三年(2026年度-2028年度)股东分红回报规划</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717558.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Dividends &amp; corporate actions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 603468 | 津富士达 | 中泰证券股份有限公司关于天津富士达自行车工业股份有限公司使用募集资金置换预先投入募投项目及已支付发行费用的自筹资金的核查意见</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717557.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 603468 | 津富士达 | 关于使用募集资金置换预先投入募投项目及已支付发行费用的自筹资金的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717556.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Capital raising &amp; offers</classification>
-<priority>P2</priority>
-<priorityLabel>Significant</priorityLabel>
-</item>
-<item>
-<title>[China] 601319 | 中国人保 | 中国人保关于向特定对象发行A股股票申请获得中国证券监督管理委员会同意注册批复的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717553.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 601319 | 中国人保 | 中国人保向特定对象发行A股股票募集说明书（注册稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717552.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Regulatory &amp; other</classification>
-<priority>P4</priority>
-<priorityLabel>Routine</priorityLabel>
-</item>
-<item>
-<title>[China] 600323 | 瀚蓝环境 | 关于发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（三次修订稿）修订说明的公告</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717541.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Mergers &amp; acquisitions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
-</item>
-<item>
-<title>[China] 600323 | 瀚蓝环境 | 瀚蓝环境股份有限公司发行股份及支付现金购买资产并募集配套资金暨关联交易报告书（三次修订稿）</title>
-<link>https://static.cninfo.com.cn/finalpage/2026-12-10/1225717540.PDF</link>
-<description></description>
-<pubDate>Wed, 09 Dec 2026 16:00:00 +0000</pubDate>
-<category>China</category>
-<classification>Mergers &amp; acquisitions</classification>
-<priority>P1</priority>
-<priorityLabel>High impact</priorityLabel>
 </item>
 </channel></rss>
