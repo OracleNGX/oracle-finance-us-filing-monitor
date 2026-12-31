@@ -1,5 +1,5 @@
 {
-  "checked_at_utc": "2026-12-31T02:55:17+00:00",
+  "checked_at_utc": "2026-12-31T09:59:12+00:00",
   "lookback_calendar_days": 8,
   "dates": [
     {
@@ -10,15 +10,15 @@
     },
     {
       "date": "2026-12-30",
-      "status": "ACCESS_DENIED",
-      "http_status": 403,
-      "matched_filings": 0
+      "status": "SUCCESS",
+      "http_status": 200,
+      "matched_filings": 446
     },
     {
       "date": "2026-12-29",
-      "status": "ACCESS_DENIED",
-      "http_status": 403,
-      "matched_filings": 0
+      "status": "SUCCESS",
+      "http_status": 200,
+      "matched_filings": 498
     },
     {
       "date": "2026-12-28",
@@ -53,11 +53,11 @@
       "reason": "SEC EDGAR closed by official year-end announcement"
     }
   ],
-  "successful_dates": 1,
-  "access_denied_dates": 2,
+  "successful_dates": 3,
+  "access_denied_dates": 0,
   "not_published_dates": 0,
   "pending_publication_dates": 1,
   "sec_closed_dates": 2,
   "non_business_dates": 2,
-  "matched_filings": 638
+  "matched_filings": 1582
 }
