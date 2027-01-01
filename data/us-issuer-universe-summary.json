@@ -1,32 +1,32 @@
 {
-  "retrieved_at_utc": "2026-12-31T02:51:32+00:00",
+  "retrieved_at_utc": "2027-01-01T02:56:52+00:00",
   "source_directories": {
-    "nasdaq_listed_rows": 5577,
+    "nasdaq_listed_rows": 5578,
     "other_listed_rows": 7717
   },
   "listing_scope": "Nasdaq-listed directory plus NYSE rows from Nasdaq Other Listed directory (Exchange=N)",
-  "deduplicated_nyse_nasdaq_listings": 8394,
-  "eligible_listed_equity": 5253,
-  "eligible_with_sec_cik": 5251,
+  "deduplicated_nyse_nasdaq_listings": 8395,
+  "eligible_listed_equity": 5254,
+  "eligible_with_sec_cik": 5252,
   "eligible_without_sec_cik": 2,
-  "eligible_common_equity": 4940,
+  "eligible_common_equity": 4941,
   "eligible_depositary_equity": 313,
   "manual_review_rows": 4,
   "excluded_non_common_rows": 3137,
   "eligibility_by_exchange": {
-    "NASDAQ": 3376,
+    "NASDAQ": 3377,
     "NYSE": 1877
   },
   "sec_coverage_by_status": {
-    "SEC_CIK_AVAILABLE": 5251,
+    "SEC_CIK_AVAILABLE": 5252,
     "NO_SEC_CIK_MAPPING": 2
   },
   "sec_mapping_source_counts": {
-    "https://www.sec.gov/files/company_tickers_exchange.json": 5246,
+    "https://www.sec.gov/files/company_tickers_exchange.json": 5247,
     "CURATED_REGULATORY_OVERRIDE": 7
   },
   "primary_filing_channel_counts": {
-    "SEC_EDGAR": 5247,
+    "SEC_EDGAR": 5248,
     "FDIC": 5,
     "OCC": 1
   },
