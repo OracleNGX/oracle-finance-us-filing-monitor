@@ -1,12 +1,18 @@
 {
-  "checked_at_utc": "2026-12-31T22:51:31+00:00",
+  "checked_at_utc": "2027-01-01T03:26:08+00:00",
   "lookback_calendar_days": 8,
   "dates": [
     {
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "status": "PENDING_PUBLICATION",
       "http_status": 403,
       "matched_filings": 0
+    },
+    {
+      "date": "2026-12-31",
+      "status": "SUCCESS",
+      "http_status": 200,
+      "matched_filings": 508
     },
     {
       "date": "2026-12-30",
@@ -44,20 +50,13 @@
       "http_status": null,
       "matched_filings": 0,
       "reason": "Christmas Day \u2014 SEC EDGAR closed"
-    },
-    {
-      "date": "2026-12-24",
-      "status": "SEC_CLOSED",
-      "http_status": null,
-      "matched_filings": 0,
-      "reason": "SEC EDGAR closed by official year-end announcement"
     }
   ],
-  "successful_dates": 3,
+  "successful_dates": 4,
   "access_denied_dates": 0,
   "not_published_dates": 0,
   "pending_publication_dates": 1,
-  "sec_closed_dates": 2,
+  "sec_closed_dates": 1,
   "non_business_dates": 2,
-  "matched_filings": 1582
+  "matched_filings": 2090
 }
