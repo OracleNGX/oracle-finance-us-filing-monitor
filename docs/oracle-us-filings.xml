@@ -4,7 +4,7 @@
 <title>Oracle Finance — US Market Filings</title>
 <link>https://www.sec.gov/</link>
 <description>SEC filing alerts for SEC-mapped NYSE and Nasdaq issuers monitored by Oracle Finance.</description>
-<lastBuildDate>Fri, 01 Jan 2027 03:26:08 +0000</lastBuildDate>
+<lastBuildDate>Fri, 01 Jan 2027 11:36:22 +0000</lastBuildDate>
 <item>
 <title>SHAZ | 4 | 4 - SharonAI Holdings Inc. (0002068385) (Issuer)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2068385/000149315226059150/0001493152-26-059150-index.htm</link>
@@ -90,7 +90,7 @@
 <pubDate>Fri, 01 Jan 2027 01:10:58 +0000</pubDate>
 </item>
 <item>
-<title>SNES | 13D/A | SCHEDULE 13D/A - SenesTech, Inc. (0001680378) (Subject)</title>
+<title>SNES | 13D/A | SNES | 13D/A | SCHEDULE 13D/A - SenesTech, Inc. (0001680378) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1680378/000173112226001612/0001731122-26-001612-index.htm</link>
 <description>Issuer: SenesTech, Inc.. Listing: SNES / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 01 Jan 2027 01:09:38 +0000</pubDate>
@@ -120,7 +120,7 @@
 <pubDate>Fri, 01 Jan 2027 01:01:17 +0000</pubDate>
 </item>
 <item>
-<title>AGLT | 13D/A | SCHEDULE 13D/A - Agility Robotics, Inc. (0002074973) (Subject)</title>
+<title>AGLT | 13D/A | AGLT | 13D/A | SCHEDULE 13D/A - Agility Robotics, Inc. (0002074973) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2074973/000121390026134695/0001213900-26-134695-index.htm</link>
 <description>Issuer: Agility Robotics, Inc.. Listing: AGLT / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 01 Jan 2027 01:00:36 +0000</pubDate>
@@ -138,7 +138,7 @@
 <pubDate>Fri, 01 Jan 2027 00:59:40 +0000</pubDate>
 </item>
 <item>
-<title>TVGN | 13D/A | SCHEDULE 13D/A - Tevogen Inc. (0001860871) (Subject)</title>
+<title>TVGN | 13D/A | TVGN | 13D/A | SCHEDULE 13D/A - Tevogen Inc. (0001860871) (Subject)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1860871/000112329226001736/0001123292-26-001736-index.htm</link>
 <description>Issuer: Tevogen Inc.. Listing: TVGN / NASDAQ. Filing type: SEC Form 13D/A.</description>
 <pubDate>Fri, 01 Jan 2027 00:47:30 +0000</pubDate>
@@ -810,7 +810,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>UA, UAA | 3/A | 3/A - Under Armour, Inc. (0001336917)</title>
+<title>UA, UAA | 3/A | UA, UAA | 3/A | 3/A - Under Armour, Inc. (0001336917)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1336917/0001193125-26-515836.txt</link>
 <description>Issuer: Under Armour, Inc.. Listing: UA, UAA / NYSE. Filing type: SEC Form 3/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -834,7 +834,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>KUST | S-1/A | S-1/A - KUSTOM ENTERTAINMENT, INC. (0001342958)</title>
+<title>KUST | S-1/A | KUST | S-1/A | S-1/A - KUSTOM ENTERTAINMENT, INC. (0001342958)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1342958/0001493152-26-058927.txt</link>
 <description>Issuer: KUSTOM ENTERTAINMENT, INC.. Listing: KUST / NASDAQ. Filing type: SEC Form S-1/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -1128,7 +1128,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>GNL | 4/A | 4/A - Global Net Lease, Inc. (0001526113)</title>
+<title>GNL | 4/A | GNL | 4/A | 4/A - Global Net Lease, Inc. (0001526113)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1526113/0000950142-26-003409.txt</link>
 <description>Issuer: Global Net Lease, Inc.. Listing: GNL / NYSE. Filing type: SEC Form 4/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -1608,7 +1608,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>SRL | 20-F/A | 20-F/A - Scully Royalty Ltd. (0000016859)</title>
+<title>SRL | 20-F/A | SRL | 20-F/A | 20-F/A - Scully Royalty Ltd. (0000016859)</title>
 <link>https://www.sec.gov/Archives/edgar/data/16859/0001104659-26-141791.txt</link>
 <description>Issuer: Scully Royalty Ltd.. Listing: SRL / NYSE. Filing type: SEC Form 20-F/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -1836,7 +1836,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>SY | 20-F/A | 20-F/A - So-Young International Inc. (0001758530)</title>
+<title>SY | 20-F/A | SY | 20-F/A | 20-F/A - So-Young International Inc. (0001758530)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1758530/0001104659-26-141797.txt</link>
 <description>Issuer: So-Young International Inc.. Listing: SY / NASDAQ. Filing type: SEC Form 20-F/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2046,7 +2046,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>VEEA | 8-K/A | 8-K/A - VEEA INC. (0001840317)</title>
+<title>VEEA | 8-K/A | VEEA | 8-K/A | 8-K/A - VEEA INC. (0001840317)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1840317/0001213900-26-134568.txt</link>
 <description>Issuer: VEEA INC.. Listing: VEEA / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2124,7 +2124,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>INDP | 8-K/A | 8-K/A - Indaptus Therapeutics, Inc. (0001857044)</title>
+<title>INDP | 8-K/A | INDP | 8-K/A | 8-K/A - Indaptus Therapeutics, Inc. (0001857044)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1857044/0001493152-26-058977.txt</link>
 <description>Issuer: Indaptus Therapeutics, Inc.. Listing: INDP / NASDAQ. Filing type: SEC Form 8-K/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2418,7 +2418,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>PODC | S-3/A | S-3/A - PodcastOne, Inc. (0001940177)</title>
+<title>PODC | S-3/A | PODC | S-3/A | S-3/A - PodcastOne, Inc. (0001940177)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1940177/0001213900-26-134648.txt</link>
 <description>Issuer: PodcastOne, Inc.. Listing: PODC / NASDAQ. Filing type: SEC Form S-3/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2502,7 +2502,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>NIVF | 6-K/A | 6-K/A - NewGen Global Ltd (0001981662)</title>
+<title>NIVF | 6-K/A | NIVF | 6-K/A | 6-K/A - NewGen Global Ltd (0001981662)</title>
 <link>https://www.sec.gov/Archives/edgar/data/1981662/0001213900-26-134215.txt</link>
 <description>Issuer: NewGen Global Ltd. Listing: NIVF / NASDAQ. Filing type: SEC Form 6-K/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2616,19 +2616,19 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>KBSX | 3/A | 3/A - FST Corp. (0002014254)</title>
+<title>KBSX | 3/A | KBSX | 3/A | 3/A - FST Corp. (0002014254)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2014254/0001213900-26-134243.txt</link>
 <description>Issuer: FST Corp.. Listing: KBSX / NASDAQ. Filing type: SEC Form 3/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>KBSX | 4/A | 4/A - FST Corp. (0002014254)</title>
+<title>KBSX | 4/A | KBSX | 4/A | 4/A - FST Corp. (0002014254)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2014254/0001213900-26-134245.txt</link>
 <description>Issuer: FST Corp.. Listing: KBSX / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>KBSX | 4/A | 4/A - FST Corp. (0002014254)</title>
+<title>KBSX | 4/A | KBSX | 4/A | 4/A - FST Corp. (0002014254)</title>
 <link>https://www.sec.gov/Archives/edgar/data/2014254/0001213900-26-134246.txt</link>
 <description>Issuer: FST Corp.. Listing: KBSX / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
@@ -2994,7 +2994,7 @@
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
 </item>
 <item>
-<title>MU | 4/A | 4/A - MICRON TECHNOLOGY INC (0000723125)</title>
+<title>MU | 4/A | MU | 4/A | 4/A - MICRON TECHNOLOGY INC (0000723125)</title>
 <link>https://www.sec.gov/Archives/edgar/data/723125/0001354116-26-000006.txt</link>
 <description>Issuer: MICRON TECHNOLOGY INC. Listing: MU / NASDAQ. Filing type: SEC Form 4/A.</description>
 <pubDate>Fri, 01 Jan 2027 03:26:08 +0000</pubDate>
